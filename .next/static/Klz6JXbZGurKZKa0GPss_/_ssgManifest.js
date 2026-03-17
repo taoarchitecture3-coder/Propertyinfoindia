@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fcities\u002F[city]","\u002Fcities\u002F[city]\u002Fconstruction-cost","\u002Fproperty-guides\u002F[slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()

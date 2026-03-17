@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/tools/layout,_N_T_/tools/legal-document-generator/layout,_N_T_/tools/legal-document-generator/page,_N_T_/tools/legal-document-generator"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/tools/legal-document-generator/__PAGE__",
+    "/tools/legal-document-generator",
+    "/tools",
+    "/_index",
+    "/_head"
+  ]
+}

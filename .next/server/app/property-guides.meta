@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/property-guides/layout,_N_T_/property-guides/page,_N_T_/property-guides"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/property-guides/__PAGE__",
+    "/property-guides",
+    "/_index",
+    "/_head"
+  ]
+}

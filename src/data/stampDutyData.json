@@ -1,0 +1,124 @@
+{
+  "states": [
+    {
+      "state": "Maharashtra",
+      "stampDutyMale": 7,
+      "stampDutyFemale": 6,
+      "registrationFee": 1,
+      "registrationFeeCap": 30000,
+      "capital": "Mumbai"
+    },
+    {
+      "state": "Karnataka",
+      "stampDutyMale": 5,
+      "stampDutyFemale": 5,
+      "registrationFee": 1,
+      "registrationFeeCap": 100000000,
+      "capital": "Bengaluru"
+    },
+    {
+      "state": "Tamil Nadu",
+      "stampDutyMale": 7,
+      "stampDutyFemale": 7,
+      "registrationFee": 4,
+      "registrationFeeCap": 100000000,
+      "capital": "Chennai"
+    },
+    {
+      "state": "Delhi",
+      "stampDutyMale": 6,
+      "stampDutyFemale": 4,
+      "registrationFee": 1,
+      "registrationFeeCap": 100000000,
+      "capital": "New Delhi"
+    },
+    {
+      "state": "Telangana",
+      "stampDutyMale": 7,
+      "stampDutyFemale": 7,
+      "registrationFee": 0.5,
+      "registrationFeeCap": 100000000,
+      "capital": "Hyderabad"
+    },
+    {
+      "state": "Gujarat",
+      "stampDutyMale": 4.9,
+      "stampDutyFemale": 3.9,
+      "registrationFee": 1,
+      "registrationFeeCap": 100000000,
+      "capital": "Gandhinagar"
+    },
+    {
+      "state": "West Bengal",
+      "stampDutyMale": 7,
+      "stampDutyFemale": 7,
+      "registrationFee": 1.1,
+      "registrationFeeCap": 100000000,
+      "capital": "Kolkata"
+    },
+    {
+      "state": "Uttar Pradesh",
+      "stampDutyMale": 7,
+      "stampDutyFemale": 6,
+      "registrationFee": 1,
+      "registrationFeeCap": 20000,
+      "capital": "Lucknow"
+    },
+    {
+      "state": "Rajasthan",
+      "stampDutyMale": 6,
+      "stampDutyFemale": 5,
+      "registrationFee": 1,
+      "registrationFeeCap": 100000000,
+      "capital": "Jaipur"
+    },
+    {
+      "state": "Madhya Pradesh",
+      "stampDutyMale": 7.5,
+      "stampDutyFemale": 7.5,
+      "registrationFee": 1,
+      "registrationFeeCap": 100000000,
+      "capital": "Bhopal"
+    },
+    {
+      "state": "Andhra Pradesh",
+      "stampDutyMale": 6.5,
+      "stampDutyFemale": 6.5,
+      "registrationFee": 1,
+      "registrationFeeCap": 100000000,
+      "capital": "Amaravati"
+    },
+    {
+      "state": "Kerala",
+      "stampDutyMale": 8,
+      "stampDutyFemale": 8,
+      "registrationFee": 2,
+      "registrationFeeCap": 100000000,
+      "capital": "Thiruvananthapuram"
+    },
+    {
+      "state": "Punjab",
+      "stampDutyMale": 6,
+      "stampDutyFemale": 3,
+      "registrationFee": 1,
+      "registrationFeeCap": 100000000,
+      "capital": "Chandigarh"
+    },
+    {
+      "state": "Haryana",
+      "stampDutyMale": 7,
+      "stampDutyFemale": 5,
+      "registrationFee": 1,
+      "registrationFeeCap": 50000,
+      "capital": "Chandigarh"
+    },
+    {
+      "state": "Odisha",
+      "stampDutyMale": 5,
+      "stampDutyFemale": 4,
+      "registrationFee": 2,
+      "registrationFeeCap": 100000000,
+      "capital": "Bhubaneswar"
+    }
+  ]
+}

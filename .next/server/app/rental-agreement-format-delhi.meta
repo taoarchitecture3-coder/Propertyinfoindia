@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/rental-agreement-format-delhi/layout,_N_T_/rental-agreement-format-delhi/page,_N_T_/rental-agreement-format-delhi"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/rental-agreement-format-delhi/__PAGE__",
+    "/rental-agreement-format-delhi",
+    "/_index",
+    "/_head"
+  ]
+}

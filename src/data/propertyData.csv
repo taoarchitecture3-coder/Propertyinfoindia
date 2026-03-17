@@ -1,0 +1,19 @@
+City,State,CostLow,CostHigh,LabourPct,MaterialPct,StampDutyM,StampDutyF,RegFeePercent,RegFeeCap
+Pune,Maharashtra,1600,2300,35,65,7,6,1,30000
+Mumbai,Maharashtra,2000,3500,35,65,7,6,1,30000
+Bengaluru,Karnataka,1800,2800,35,65,5,3,1,25000
+Chennai,Tamil Nadu,1700,2500,35,65,7,7,1,40000
+Delhi,Delhi,1900,3200,35,65,6,4,1,25000
+Hyderabad,Telangana,1650,2400,35,65,5,5,0.5,20000
+Ahmedabad,Gujarat,1500,2200,35,65,4.9,4.9,1,25000
+Kolkata,West Bengal,1400,2100,35,65,6,6,1.1,25000
+Surat,Gujarat,1450,2150,35,65,4.9,4.9,1,25000
+Pimpri-Chinchwad,Maharashtra,1550,2250,35,65,7,6,1,30000
+Lucknow,Uttar Pradesh,1300,1900,35,65,7,4,1,25000
+Jaipur,Rajasthan,1400,2000,35,65,6,5,1,25000
+Bhopal,Madhya Pradesh,1350,1950,35,65,7.5,7.5,1,25000
+Amaravati,Andhra Pradesh,1500,2200,35,65,5,5,1,20000
+Thiruvananthapuram,Kerala,1600,2400,35,65,8,8,1,25000
+Chandigarh,Punjab,1800,2600,35,65,6,6,1,25000
+Chandigarh,Haryana,1800,2600,35,65,7,5,1,25000
+Bhubaneswar,Odisha,1400,2000,35,65,5,5,1,20000

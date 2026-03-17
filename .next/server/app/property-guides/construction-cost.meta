@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/property-guides/layout,_N_T_/property-guides/construction-cost/layout,_N_T_/property-guides/construction-cost/page,_N_T_/property-guides/construction-cost"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/property-guides/construction-cost/__PAGE__",
+    "/property-guides/construction-cost",
+    "/property-guides",
+    "/_index",
+    "/_head"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/legal-templates/layout,_N_T_/legal-templates/property-sale-agreement-template/layout,_N_T_/legal-templates/property-sale-agreement-template/page,_N_T_/legal-templates/property-sale-agreement-template"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/legal-templates/property-sale-agreement-template/__PAGE__",
+    "/legal-templates/property-sale-agreement-template",
+    "/legal-templates",
+    "/_index",
+    "/_head"
+  ]
+}

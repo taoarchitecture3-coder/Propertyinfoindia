@@ -1,0 +1,2895 @@
+{
+  "last_verified": "2026-03",
+  "city_insights": [
+    {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "avg_cost": 2150,
+      "cost_range": "\u20b91800 - \u20b92500",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "high",
+      "sources": [
+        "Bajaj Finserv",
+        "NoBroker",
+        "Regional contractor reports"
+      ],
+      "market_insights": [
+        "Strong demand driven by IT/ITeS hubs (Hinjewadi, Baner, Kharadi) and steady job growth \u2014 good for mid-term capital appreciation.",
+        "Ongoing infra (metro extensions, ring roads) supports suburban growth; peripheral areas often offer better value for new builds.",
+        "Construction activity is robust \u2014 reliable availability of contractors but expect higher costs for premium materials and finishes.",
+        "Typical buyers: young professionals and middle-income families. Rental demand is healthy in tech corridors.",
+        "Investment tip: favor areas near established IT micro-hubs and upcoming metro stations; verify land title and development plan before purchase."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/property-guides/construction-cost-per-sq-ft",
+        "/cities/pune/construction-cost"
+      ]
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "avg_cost": 3500,
+      "cost_range": "\u20b92700 - \u20b94300",
+      "material_percent": 64,
+      "labor_percent": 36,
+      "confidence": "high",
+      "sources": [
+        "ConstructionEstimatorIndia",
+        "MemberOfArchitecture"
+      ],
+      "market_insights": [
+        "Very high construction costs due to expensive land, limited availability, and higher contractor margins in city limits.",
+        "Demand is concentrated in established suburbs, transit-oriented corridors and business districts; redevelopment and small-unit demand remain strong.",
+        "Regulatory complexity and approvals can lengthen timelines \u2014 plan for longer lead times and higher contingency budgets.",
+        "Investor profile: long-term capital appreciation plays; rental yields are moderate compared to cost base.",
+        "Investment tip: prioritize projects with clear approvals or redevelopment schemes; peripheral nodes (Navi Mumbai, Panvel) can offer better entry valuations."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/mumbai/construction-cost"
+      ]
+    },
+    {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "avg_cost": 2200,
+      "cost_range": "\u20b91850 - \u20b92550",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "high",
+      "sources": [
+        "Bajaj Finserv",
+        "NoBroker"
+      ],
+      "market_insights": [
+        "Construction demand remains strong driven by the IT sector and new tech parks; suburbs near Outer Ring Road and Sarjapur see high activity.",
+        "Labour and material availability are good; cost variation across micro-markets can be significant \u2014 premium finishes raise per-sqft quickly.",
+        "Good rental demand from professionals; investors seeking rental income find steady occupancy in tech corridors.",
+        "Planning approvals can be moderate; utility connectivity (water) sometimes a constraint for new peripheral developments.",
+        "Investment tip: smaller, ready-to-move projects near tech hubs perform better for rentals than new build projects far outside the city."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/bengaluru/construction-cost"
+      ]
+    },
+    {
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "avg_cost": 2550,
+      "cost_range": "\u20b92100 - \u20b93000",
+      "material_percent": 67,
+      "labor_percent": 33,
+      "confidence": "high",
+      "sources": [
+        "Impact Homes",
+        "Bajaj Finserv"
+      ],
+      "market_insights": [
+        "Stable construction market with balanced demand from manufacturing, IT and port-related activity (OMR, SIPCOT corridors).",
+        "Coastal considerations and flood-prone zones affect site selection \u2014 foundation costs can be higher in low-lying areas.",
+        "Labour and local material procurement are reliable; premium neighbourhoods command higher per-sqft rates.",
+        "Buyer profile: mix of local families and professionals; long-term appreciation driven by infrastructure projects and port/logistics expansion.",
+        "Investment tip: check soil/flood risk and prefer higher ground or well-approved layouts for new construction."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/chennai/construction-cost"
+      ]
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "avg_cost": 2750,
+      "cost_range": "\u20b92200 - \u20b93300",
+      "material_percent": 64,
+      "labor_percent": 36,
+      "confidence": "high",
+      "sources": [
+        "Bajaj Finserv",
+        "ConstructionEstimatorIndia"
+      ],
+      "market_insights": [
+        "High demand across residential and rental segments; NCR suburbs (Noida, Ghaziabad, Gurugram) diversify options and price tiers.",
+        "Regulatory approvals and stamp duty rules vary across NCR jurisdictions \u2014 buyers must check local fees and registration rules.",
+        "Construction costs are elevated in central zones; peripheral townships offer lower build costs per sq ft.",
+        "Investor profile: both end-users and investors \u2014 good for medium-term hold if near transit and employment hubs.",
+        "Investment tip: validate approvals (layout, occupancy) and local municipal rules; consider NCR micro-markets for value purchases."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/delhi/construction-cost"
+      ]
+    },
+    {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "avg_cost": 2450,
+      "cost_range": "\u20b91700 - \u20b92800",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "high",
+      "sources": [
+        "NoBroker Hyderabad Construction Guide"
+      ],
+      "market_insights": [
+        "Strong IT/tech-driven growth with rising interest in peripheral IT corridors; demand for quality housing and gated communities.",
+        "Construction supply is healthy; material availability is good and labour rates competitive versus larger metros.",
+        "Local infrastructure projects (ORR, metro) support suburban expansion and price appreciation in connected zones.",
+        "Buyer profile: professionals and investors seeking rental yield near IT clusters.",
+        "Investment tip: target localities with connectivity to HITEC City and new metro corridors for better liquidity."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/hyderabad/construction-cost"
+      ]
+    },
+    {
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "avg_cost": 2050,
+      "cost_range": "\u20b91500 - \u20b92600",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "high",
+      "sources": [
+        "NoBroker Ahmedabad Construction Cost"
+      ],
+      "market_insights": [
+        "Strong industrial and commercial activity supports steady housing demand; peripheral industrial townships drive mid-market growth.",
+        "Relatively affordable compared to metros; good contractor availability and lower premium on finishes.",
+        "Local investor interest for rental yields is moderate; growth tied to industrial expansion and local infrastructure.",
+        "Buyer profile: owner-occupiers and small investors seeking value buys outside core city.",
+        "Investment tip: favor areas near SEZs and industrial corridors for stable demand and better resale potential."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/ahmedabad/construction-cost"
+      ]
+    },
+    {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "avg_cost": 2200,
+      "cost_range": "\u20b91600 - \u20b92800",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "sources": [
+        "SquareYards",
+        "Regional market reports"
+      ],
+      "market_insights": [
+        "Mature market with stable demand in core city; new developments concentrated in peripheral belts (Howrah, Rajarhat).",
+        "Price growth is moderate; buyers prefer established localities with good civic services.",
+        "Construction costs vary widely by zone due to heritage/old-city constraints and soil conditions in some areas.",
+        "Buyer profile: end-users and long-term local investors; rental demand is steady in student/working neighborhoods.",
+        "Investment tip: verify groundwater/flooding risks and prefer well-connected peripheral pockets for new builds."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/kolkata/construction-cost"
+      ]
+    },
+    {
+      "city": "Surat",
+      "state": "Gujarat",
+      "avg_cost": 1800,
+      "cost_range": "\u20b91400 - \u20b92200",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "Property.TodayPriceRates",
+        "Regional contractor reports"
+      ],
+      "market_insights": [
+        "Strong local economy (textiles/diamond industry) supports steady residential demand and affordable construction costs.",
+        "Peripheral expansions and township projects offer good value for home builders.",
+        "Construction labour and materials are relatively affordable versus major metros.",
+        "Buyer profile: local families and small investors focused on owner-occupation.",
+        "Investment tip: consider newly planned township projects for better amenities and resale value."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/surat/construction-cost"
+      ]
+    },
+    {
+      "city": "Pimpri-Chinchwad",
+      "state": "Maharashtra",
+      "avg_cost": 1900,
+      "cost_range": "\u20b91600 - \u20b92200",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "sources": [
+        "Regional Maharashtra contractor estimates"
+      ],
+      "market_insights": [
+        "Industrial and manufacturing base drives demand for owner-occupied housing and rental from workers and engineers.",
+        "Better value compared to core Pune city but strong connectivity to Pune industrial zones raises demand.",
+        "Construction activity steady with many developer-led mid-segment projects.",
+        "Buyer profile: middle-income families and employees working in manufacturing/automotive sectors.",
+        "Investment tip: prioritize developments near transport corridors and established industrial hubs for stable rental demand."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/pimpri-chinchwad/construction-cost"
+      ]
+    },
+    {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "avg_cost": 1800,
+      "cost_range": "\u20b91400 - \u20b92200",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "ConstructionEstimatorIndia"
+      ],
+      "market_insights": [
+        "Tourism and growing urbanization drive selective demand for quality housing; affordability remains an advantage versus metros.",
+        "Construction costs moderate, but foundation and finishes can vary by locality.",
+        "Growing infrastructure and ring-road projects support city expansion.",
+        "Buyer profile: mix of local owner-occupiers and second-home buyers from nearby states.",
+        "Investment tip: check for municipal approvals and prefer projects with good road and civic connectivity."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/jaipur/construction-cost"
+      ]
+    },
+    {
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "avg_cost": 1700,
+      "cost_range": "\u20b91300 - \u20b92100",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "ConstructionEstimatorIndia",
+        "Local guides"
+      ],
+      "market_insights": [
+        "Administrative and education sector expansion increases demand for housing; affordability is a key attraction.",
+        "Construction supply is available and material costs are moderate; project timelines generally predictable.",
+        "Buyer profile: local families and government employees seeking stable home purchases.",
+        "Investment tip: look for micro-markets with improving civic amenities for better resale."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/lucknow/construction-cost"
+      ]
+    },
+    {
+      "city": "Bhopal",
+      "state": "Madhya Pradesh",
+      "avg_cost": 1625,
+      "cost_range": "\u20b91400 - \u20b91850",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "sources": [
+        "Regional builder estimates"
+      ],
+      "market_insights": [
+        "Stable, mid-sized market with steady demand from local populations; infrastructure projects provide occasional uplift.",
+        "Construction costs are on the lower side compared to metros, making owner-built homes affordable.",
+        "Buyer profile: owner-occupiers and small investors focusing on long-term holdings.",
+        "Investment tip: focus on well-planned residential pockets rather than isolated peripheral lots."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/bhopal/construction-cost"
+      ]
+    },
+    {
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "avg_cost": 1775,
+      "cost_range": "\u20b91500 - \u20b92050",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "sources": [
+        "Regional Maharashtra Construction Estimates"
+      ],
+      "market_insights": [
+        "Strategic logistics and proposed industrial corridor projects improve medium-term prospects for real estate.",
+        "Construction costs remain moderate; developer activity increasing in select growth corridors.",
+        "Buyer profile: local investors and end users; rental demand concentrated near transit and educational hubs.",
+        "Investment tip: monitor announced infrastructure projects (logistics/expressways) for upward price movement."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/nagpur/construction-cost"
+      ]
+    },
+    {
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "avg_cost": 1725,
+      "cost_range": "\u20b91500 - \u20b91950",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "sources": [
+        "Property.today",
+        "Regional data"
+      ],
+      "market_insights": [
+        "Commercial and educational growth supports residential demand; relatively affordable construction costs.",
+        "Developer activity in planned localities offers improved living amenities and gives better resale prospects.",
+        "Buyer profile: middle-income owner-occupiers and small investors.",
+        "Investment tip: prefer developments with basic civic infrastructure (water, drainage) confirmed."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/indore/construction-cost"
+      ]
+    },
+    {
+      "city": "Thane",
+      "state": "Maharashtra",
+      "avg_cost": 2450,
+      "cost_range": "\u20b92100 - \u20b92800",
+      "material_percent": 64,
+      "labor_percent": 36,
+      "confidence": "high",
+      "sources": [
+        "Mumbai Metropolitan Contractor Benchmarks",
+        "ConstructionEstimatorIndia"
+      ],
+      "market_insights": [
+        "Strong spillover demand from Mumbai with major suburban growth; Thane is now a significant residential hub.",
+        "Connectivity improvements (bridges, suburban rail) fuel new project launches and higher per-sqft rates.",
+        "Buyer profile: families moving out of core Mumbai seeking larger units; rental demand from mid-income households.",
+        "Investment tip: look for projects with good transit connectivity to Mumbai and established civic services."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/thane/construction-cost"
+      ]
+    },
+    {
+      "city": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "avg_cost": 1825,
+      "cost_range": "\u20b91500 - \u20b92150",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "Regional builder reports"
+      ],
+      "market_insights": [
+        "Port, logistics and industrial activities support demand; coastal location also affects project design and foundation costs.",
+        "Steady demand from local workers and mid-segment buyers; peripheral expansions are common for larger plots.",
+        "Buyer profile: owner-occupiers and investors tied to port/industry employment.",
+        "Investment tip: account for coastal regulations and site drainage/foundation considerations when planning builds."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/visakhapatnam/construction-cost"
+      ]
+    },
+    {
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "avg_cost": 1950,
+      "cost_range": "\u20b91750 - \u20b92150",
+      "material_percent": 67,
+      "labor_percent": 33,
+      "confidence": "medium",
+      "sources": [
+        "Tamil Nadu builder guides"
+      ],
+      "market_insights": [
+        "Diverse economic base (textiles, engineering) provides steady housing demand and decent rental markets.",
+        "Costs are moderate with good contractor availability \u2014 premium finishes push per-sqft higher.",
+        "Buyer profile: local professionals and investors seeking stable rental returns.",
+        "Investment tip: target well-connected localities with established amenities for better resale."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/coimbatore/construction-cost"
+      ]
+    },
+    {
+      "city": "Patna",
+      "state": "Bihar",
+      "avg_cost": 1725,
+      "cost_range": "\u20b91500 - \u20b91950",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "sources": [
+        "Regional construction guides"
+      ],
+      "market_insights": [
+        "Growing administrative and education sector supports residential needs; affordability remains a key selling point.",
+        "Construction and material supply are reasonable but skilled contractor availability can vary by zone.",
+        "Buyer profile: local families and first-time homeowners.",
+        "Investment tip: verify local approvals and prefer developments with basic civic infrastructure in place."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/patna/construction-cost"
+      ]
+    },
+    {
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "avg_cost": 1700,
+      "cost_range": "\u20b91500 - \u20b91900",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "Property.today",
+        "Yojo"
+      ],
+      "market_insights": [
+        "Industrial and educational hubs create steady local demand; construction costs are generally affordable.",
+        "Peripheral townships and SEZ-linked areas see higher developer interest and better amenities.",
+        "Buyer profile: owner-occupiers seeking mid-segment housing.",
+        "Investment tip: focus on established micro-markets near industrial clusters for easier rentals."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/vadodara/construction-cost"
+      ]
+    },
+    {
+      "city": "Ghaziabad",
+      "state": "Uttar Pradesh",
+      "avg_cost": 2000,
+      "cost_range": "\u20b91700 - \u20b92300",
+      "material_percent": 64,
+      "labor_percent": 36,
+      "confidence": "medium",
+      "sources": [
+        "NCR construction guides"
+      ],
+      "market_insights": [
+        "Part of the larger NCR; strong commuting population and ongoing infrastructure development (roads, metro).",
+        "Construction rates higher near transit and commercial corridors; peripheral pockets remain more affordable.",
+        "Buyer profile: commuters to Delhi/NCR and middle-income owner-occupiers.",
+        "Investment tip: projects close to metro stations or major highways have better rental and resale prospects."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/ghaziabad/construction-cost"
+      ]
+    },
+    {
+      "city": "Ludhiana",
+      "state": "Punjab",
+      "avg_cost": 1850,
+      "cost_range": "\u20b91650 - \u20b92050",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "sources": [
+        "Punjab builder reports"
+      ],
+      "market_insights": [
+        "Industrial and manufacturing economy supports steady demand for residential and small industrial housing.",
+        "Construction costs are moderate; quality contractors are available locally for typical residential projects.",
+        "Buyer profile: local owner-occupiers and family buyers; rental demand concentrated near trade zones.",
+        "Investment tip: check local market for areas with consistent civic services to reduce construction delays."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/ludhiana/construction-cost"
+      ]
+    },
+    {
+      "city": "Agra",
+      "state": "Uttar Pradesh",
+      "avg_cost": 1650,
+      "cost_range": "\u20b91400 - \u20b91900",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "Regional estimators"
+      ],
+      "market_insights": [
+        "Tourism and historical importance sustain niche rental markets; broader residential demand is price-sensitive.",
+        "Construction costs remain affordable; foundation and finish costs depend on local material sourcing.",
+        "Buyer profile: local home buyers and investors targeting affordable segments.",
+        "Investment tip: consider areas with steady infrastructure and tourism support for short-term rental prospects."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/agra/construction-cost"
+      ]
+    },
+    {
+      "city": "Nashik",
+      "state": "Maharashtra",
+      "avg_cost": 1750,
+      "cost_range": "\u20b91500 - \u20b92000",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "sources": [
+        "Regional Maharashtra estimates"
+      ],
+      "market_insights": [
+        "Growing industrial and wine industries drive local employment and housing need; good value for owner-built homes.",
+        "Construction costs moderate with increasing developer interest in well-located projects.",
+        "Buyer profile: families and local professionals seeking affordable housing.",
+        "Investment tip: monitor connectivity improvements to Pune/Mumbai which can uplift select corridors."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/nashik/construction-cost"
+      ]
+    },
+    {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "avg_cost": 1950,
+      "cost_range": "\u20b91700 - \u20b92200",
+      "material_percent": 64,
+      "labor_percent": 36,
+      "confidence": "medium",
+      "sources": [
+        "NCR construction reports"
+      ],
+      "market_insights": [
+        "NCR satellite city with strong industrial and manufacturing presence; price sensitivity but steady demand from commuters.",
+        "Infrastructure projects (expressways/metro links) influence future appreciation.",
+        "Buyer profile: commuters and industrial workers; rental demand is steady in established sectors.",
+        "Investment tip: favour projects with easy expressway/metro access for better liquidity."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/faridabad/construction-cost"
+      ]
+    },
+    {
+      "city": "Meerut",
+      "state": "Uttar Pradesh",
+      "avg_cost": 1700,
+      "cost_range": "\u20b91500 - \u20b91900",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "UP builder estimates"
+      ],
+      "market_insights": [
+        "Close to NCR belt \u2014 commuting and local industrial employment drive housing demand.",
+        "Construction costs fairly affordable; quality and approvals vary across pockets.",
+        "Buyer profile: local families and commuters to NCR.",
+        "Investment tip: check for road and metro connectivity improvements that may drive price gains."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/meerut/construction-cost"
+      ]
+    },
+    {
+      "city": "Rajkot",
+      "state": "Gujarat",
+      "avg_cost": 1700,
+      "cost_range": "\u20b91500 - \u20b91900",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "Gujarat construction guides"
+      ],
+      "market_insights": [
+        "Industrial and trade activity supports mid-segment residential demand; construction costs remain competitive.",
+        "Buyer profile: local owner-occupiers and small investors seeking affordable units.",
+        "Investment tip: target areas with improving civic infrastructure and proximity to industrial zones."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/rajkot/construction-cost"
+      ]
+    },
+    {
+      "city": "Kalyan-Dombivli",
+      "state": "Maharashtra",
+      "avg_cost": 2200,
+      "cost_range": "\u20b92000 - \u20b92400",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "sources": [
+        "Mumbai metro region data"
+      ],
+      "market_insights": [
+        "Part of Mumbai metropolitan belt \u2014 strong commuter demand and improving civic projects influence prices.",
+        "Construction costs are higher than average for Maharashtra due to metro-region premiums.",
+        "Buyer profile: commuters to Mumbai and mid-income owner-occupiers.",
+        "Investment tip: prefer projects with solid transit links and approved layouts for resale liquidity."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/kalyan-dombivli/construction-cost"
+      ]
+    },
+    {
+      "city": "Vasai-Virar",
+      "state": "Maharashtra",
+      "avg_cost": 2100,
+      "cost_range": "\u20b91900 - \u20b92300",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "sources": [
+        "Mumbai region construction estimates"
+      ],
+      "market_insights": [
+        "Rapid suburbanization with many new housing projects aimed at commuters; good price appreciation potential if connectivity improves.",
+        "Construction costs moderate-to-high depending on locality; premium areas near rail/road hubs cost more.",
+        "Buyer profile: Mumbai commuters and first-time home buyers.",
+        "Investment tip: focus on well-connected localities with developer backing to reduce risk."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/vasai-virar/construction-cost"
+      ]
+    },
+    {
+      "city": "Varanasi",
+      "state": "Uttar Pradesh",
+      "avg_cost": 1775,
+      "cost_range": "\u20b91500 - \u20b92050",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "Regional estimators"
+      ],
+      "market_insights": [
+        "Cultural and pilgrimage-driven demand creates niche short-term rental opportunities; general residential demand is moderate.",
+        "Construction costs reasonable; site constraints in old city zones can increase costs.",
+        "Buyer profile: local owner-occupiers and buyers seeking heritage-area rentals.",
+        "Investment tip: be cautious with heritage/old-city projects and verify permissions and heritage restrictions."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/varanasi/construction-cost"
+      ]
+    },
+    {
+      "city": "Srinagar",
+      "state": "Jammu and Kashmir",
+      "avg_cost": 1950,
+      "cost_range": "\u20b91700 - \u20b92200",
+      "material_percent": 64,
+      "labor_percent": 36,
+      "confidence": "medium",
+      "sources": [
+        "Regional market reports"
+      ],
+      "market_insights": [
+        "Tourism and local government employment shape property demand; construction must account for climate and seismic factors.",
+        "Higher foundation and weatherproofing costs may apply; logistics can affect material availability and price.",
+        "Buyer profile: local buyers and seasonal rental owners (tourism).",
+        "Investment tip: account for higher logistic and weatherproofing costs; verify local building codes for hill/coastal zones."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/srinagar/construction-cost"
+      ]
+    },
+    {
+      "city": "Chhatrapati Sambhajinagar",
+      "state": "Maharashtra",
+      "avg_cost": 1700,
+      "cost_range": "\u20b91450 - \u20b91950",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "sources": [
+        "Maharashtra regional builder reports"
+      ],
+      "market_insights": [
+        "Growing industrial/transport connectivity fuels local residential demand; affordability is an advantage for owner-builders.",
+        "Construction supply and contractor experience are improving with regional growth.",
+        "Buyer profile: local families and industrial employees.",
+        "Investment tip: check for municipal development plans and industrial corridor connectivity for appreciation signals."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/chhatrapati-sambhajinagar/construction-cost"
+      ]
+    },
+    {
+      "city": "Dhanbad",
+      "state": "Jharkhand",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91350 - \u20b91750",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "Eastern India builder reports"
+      ],
+      "market_insights": [
+        "Industrial and mining activity sustains local housing demand; modest rental markets near industrial zones.",
+        "Construction costs are on the lower side but project viability depends on industrial employment trends.",
+        "Buyer profile: local workers and families seeking affordable housing.",
+        "Investment tip: focus on stable neighbourhoods close to civic services rather than isolated peripheral lots."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/dhanbad/construction-cost"
+      ]
+    },
+    {
+      "city": "Amritsar",
+      "state": "Punjab",
+      "avg_cost": 1775,
+      "cost_range": "\u20b91550 - \u20b92000",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "sources": [
+        "Punjab construction guides"
+      ],
+      "market_insights": [
+        "Tourism (religious) and local trade support rental demand in prime zones; residential demand remains moderate and locally driven.",
+        "Construction costs moderate; foundation and finishes depend on site and design choices.",
+        "Buyer profile: owner-occupiers and small investors targeting central neighbourhoods.",
+        "Investment tip: evaluate tourist demand pockets for short-term rentals but verify local regulations for such use."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/amritsar/construction-cost"
+      ]
+    },
+    {
+      "city": "Navi Mumbai",
+      "state": "Maharashtra",
+      "avg_cost": 2550,
+      "cost_range": "\u20b92200 - \u20b92900",
+      "material_percent": 64,
+      "labor_percent": 36,
+      "confidence": "high",
+      "sources": [
+        "Mumbai region construction guides"
+      ],
+      "market_insights": [
+        "Planned city with strong growth potential due to infrastructure investments and new business hubs; often preferred for better-planned projects.",
+        "Construction quality expectations are high; premium finishes and planned township amenities command higher per-sqft.",
+        "Buyer profile: families and professionals seeking better planned communities than central Mumbai.",
+        "Investment tip: projects in well-planned nodes (Panvel, Vashi extensions) can have better long-term liquidity."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/navi-mumbai/construction-cost"
+      ]
+    },
+    {
+      "city": "Allahabad (Prayagraj)",
+      "state": "Uttar Pradesh",
+      "avg_cost": 1700,
+      "cost_range": "\u20b91400 - \u20b92000",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "Regional construction guides"
+      ],
+      "market_insights": [
+        "Administrative and educational activities support local housing demand; affordability is a core advantage.",
+        "Construction costs are moderate and favor owner-built projects; developer activity tends to be localized.",
+        "Buyer profile: local families and government employees.",
+        "Investment tip: focus on well-connected localities and check for long-term civic improvements."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/allahabad/construction-cost"
+      ]
+    },
+    {
+      "city": "Ranchi",
+      "state": "Jharkhand",
+      "avg_cost": 1700,
+      "cost_range": "\u20b91450 - \u20b91950",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "sources": [
+        "Regional contractor reports"
+      ],
+      "market_insights": [
+        "State capital with administrative demand and moderate growth in residential projects.",
+        "Construction costs reasonable; skilled contractor availability can vary by micro-market.",
+        "Buyer profile: local professionals and government employees.",
+        "Investment tip: prefer projects near civic hubs and educational institutions for stable demand."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/ranchi/construction-cost"
+      ]
+    },
+    {
+      "city": "Howrah",
+      "state": "West Bengal",
+      "avg_cost": 1650,
+      "cost_range": "\u20b91400 - \u20b91900",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "sources": [
+        "Regional estimates"
+      ],
+      "market_insights": [
+        "Adjacency to Kolkata generates commuter and industrial housing demand; old town constraints affect project types.",
+        "Construction costs moderate but zoning and legacy infrastructure can complicate new projects.",
+        "Buyer profile: local owner-occupiers and commuters to Kolkata.",
+        "Investment tip: look for projects with reliable access to transit and civic services."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/howrah/construction-cost"
+      ]
+    },
+    {
+      "city": "Jabalpur",
+      "state": "Madhya Pradesh",
+      "avg_cost": 1575,
+      "cost_range": "\u20b91350 - \u20b91800",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "sources": [
+        "Regional estimators"
+      ],
+      "market_insights": [
+        "Regional administration and defense establishments support local housing needs; affordability remains key.",
+        "Construction costs are moderate and well-suited for owner-builder projects.",
+        "Buyer profile: local families and government employees.",
+        "Investment tip: prefer well-serviced developments rather than isolated peripheral lots."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/jabalpur/construction-cost"
+      ]
+    },
+    {
+      "city": "Gwalior",
+      "state": "Madhya Pradesh",
+      "avg_cost": 1575,
+      "cost_range": "\u20b91350 - \u20b91800",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "sources": [
+        "Regional estimates"
+      ],
+      "market_insights": [
+        "Stable provincial market with moderate demand and affordable construction costs.",
+        "Buyer profile: local owner-occupiers and families focusing on long-term residency.",
+        "Investment tip: look for pockets with improving civic amenities and schools for better resale."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/gwalior/construction-cost"
+      ]
+    },
+    {
+      "city": "Vijayawada",
+      "state": "Andhra Pradesh",
+      "avg_cost": 1850,
+      "cost_range": "\u20b91550 - \u20b92150",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "Regional estimators"
+      ],
+      "market_insights": [
+        "Transport and logistics hub with steady demand for residential and commercial space; infrastructure projects support growth.",
+        "Construction costs moderate and dependent on location and proximity to civic hubs.",
+        "Buyer profile: local professionals and investors tied to transport and trade sectors.",
+        "Investment tip: evaluate connectivity to major roads and upcoming civic projects for appreciation potential."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/vijayawada/construction-cost"
+      ]
+    },
+    {
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "avg_cost": 1700,
+      "cost_range": "\u20b91450 - \u20b91950",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "Regional estimates"
+      ],
+      "market_insights": [
+        "Regional hub with tourism and trade activity; demand is localized and price-sensitive.",
+        "Construction costs are moderate; new projects are often concentrated in planned extensions.",
+        "Buyer profile: local families and investors seeking value purchases.",
+        "Investment tip: prefer projects with clear approvals and established road connectivity."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/jodhpur/construction-cost"
+      ]
+    },
+    {
+      "city": "Madurai",
+      "state": "Tamil Nadu",
+      "avg_cost": 1800,
+      "cost_range": "\u20b91500 - \u20b92100",
+      "material_percent": 67,
+      "labor_percent": 33,
+      "confidence": "medium",
+      "sources": [
+        "Regional builders"
+      ],
+      "market_insights": [
+        "Cultural and educational hub with steady end-user demand; construction costs moderate.",
+        "Buyer profile: local owner-occupiers and small investors.",
+        "Investment tip: look for projects close to established neighbourhoods and civic amenities."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/madurai/construction-cost"
+      ]
+    },
+    {
+      "city": "Raipur",
+      "state": "Chhattisgarh",
+      "avg_cost": 1625,
+      "cost_range": "\u20b91400 - \u20b91850",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "sources": [
+        "Regional estimators"
+      ],
+      "market_insights": [
+        "State capital with administrative growth and steady local housing demand; affordability is an advantage.",
+        "Construction costs are moderate; developer-driven projects often focused near civic centres.",
+        "Buyer profile: local families and government employees.",
+        "Investment tip: prefer projects in well-serviced localities to ensure resale and rental demand."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/raipur/construction-cost"
+      ]
+    },
+    {
+      "city": "Kota",
+      "state": "Rajasthan",
+      "avg_cost": 1625,
+      "cost_range": "\u20b91400 - \u20b91850",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "Regional estimators"
+      ],
+      "market_insights": [
+        "Education and coaching industry drive rental demand in student zones; residential demand otherwise moderate.",
+        "Construction costs affordable; demand concentrated near education hubs.",
+        "Buyer profile: investors targeting student rentals and local families.",
+        "Investment tip: student rental pockets can offer steady occupancy but check regulations and local management."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/kota/construction-cost"
+      ]
+    },
+    {
+      "city": "Chandigarh",
+      "state": "Chandigarh",
+      "avg_cost": 2100,
+      "cost_range": "\u20b91800 - \u20b92400",
+      "material_percent": 64,
+      "labor_percent": 36,
+      "confidence": "high",
+      "sources": [
+        "Regional construction data",
+        "Planning authority reports"
+      ],
+      "market_insights": [
+        "Planned city with premium civic infrastructure; steady demand from professionals and government employees.",
+        "Construction costs higher than many Tier-2 cities due to planning standards and expectations on finishes.",
+        "Buyer profile: stable, middle-to-upper income families seeking quality neighborhoods.",
+        "Investment tip: projects with clear planning authority approvals and quality amenities command better long-term value."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/chandigarh/construction-cost"
+      ]
+    },
+    {
+      "city": "Guwahati",
+      "state": "Assam",
+      "avg_cost": 1875,
+      "cost_range": "\u20b91500 - \u20b92250",
+      "material_percent": 64,
+      "labor_percent": 36,
+      "confidence": "medium",
+      "sources": [
+        "Regional builder reports"
+      ],
+      "market_insights": [
+        "Northeast gateway city with regional administrative and commercial demand; infrastructure improvements can boost demand.",
+        "Construction costs moderately high due to logistics of material transport in some areas.",
+        "Buyer profile: local professionals and government employees.",
+        "Investment tip: look for pockets with improved road connectivity and civic infrastructure for better liquidity."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/guwahati/construction-cost"
+      ]
+    },
+    {
+      "city": "Solapur",
+      "state": "Maharashtra",
+      "avg_cost": 1625,
+      "cost_range": "\u20b91400 - \u20b91850",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "sources": [
+        "Regional estimates"
+      ],
+      "market_insights": [
+        "Regional market with affordable construction costs; demand largely local and price-sensitive.",
+        "Buyer profile: owner-occupiers and small investors focused on value purchases.",
+        "Investment tip: prefer projects with verified approvals and basic civic services."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/solapur/construction-cost"
+      ]
+    },
+    {
+      "city": "Hubli-Dharwad",
+      "state": "Karnataka",
+      "avg_cost": 1700,
+      "cost_range": "\u20b91450 - \u20b91950",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "Regional builders"
+      ],
+      "market_insights": [
+        "Twin city with educational and trade activity; steady end-user demand and moderate construction costs.",
+        "Buyer profile: local families and small investors.",
+        "Investment tip: focus on well-connected localities with civic amenities."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/hubli-dharwad/construction-cost"
+      ]
+    },
+    {
+      "city": "Mysuru",
+      "state": "Karnataka",
+      "avg_cost": 1850,
+      "cost_range": "\u20b91550 - \u20b92150",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "Regional builder data"
+      ],
+      "market_insights": [
+        "Tourism and education sectors maintain steady housing demand; clean civic image supports stable prices.",
+        "Construction costs moderate; quality contractors available for mid-range projects.",
+        "Buyer profile: owner-occupiers and small investors seeking long-term holds.",
+        "Investment tip: prioritize neighborhoods with good schools and civic services for resale demand."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/mysuru/construction-cost"
+      ]
+    },
+    {
+      "city": "Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "avg_cost": 1750,
+      "cost_range": "\u20b91500 - \u20b92000",
+      "material_percent": 67,
+      "labor_percent": 33,
+      "confidence": "medium",
+      "sources": [
+        "Regional builders"
+      ],
+      "market_insights": [
+        "Educational and industrial presence supports local housing demand; construction costs moderate.",
+        "Buyer profile: local families and professionals.",
+        "Investment tip: focus on locations with stable civic services and access to educational hubs."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/tiruchirappalli/construction-cost"
+      ]
+    },
+    {
+      "city": "Bareilly",
+      "state": "Uttar Pradesh",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91300 - \u20b91800",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "Regional estimates"
+      ],
+      "market_insights": [
+        "Regional economic activity supports modest housing demand; affordability is primary attraction.",
+        "Construction costs are low-to-moderate; buyer profile largely local families.",
+        "Investment tip: verify infrastructure plans and prefer established neighbourhoods."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/bareilly/construction-cost"
+      ]
+    },
+    {
+      "city": "Aligarh",
+      "state": "Uttar Pradesh",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91300 - \u20b91800",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "Regional estimates"
+      ],
+      "market_insights": [
+        "Local economy and education drive demand; construction costs are competitive and affordable.",
+        "Buyer profile: owner-occupiers and local investors.",
+        "Investment tip: prefer projects with verified approvals and proximity to schools/markets."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/aligarh/construction-cost"
+      ]
+    },
+    {
+      "city": "Tiruppur",
+      "state": "Tamil Nadu",
+      "avg_cost": 1800,
+      "cost_range": "\u20b91500 - \u20b92100",
+      "material_percent": 67,
+      "labor_percent": 33,
+      "confidence": "medium",
+      "sources": [
+        "Regional estimates"
+      ],
+      "market_insights": [
+        "Textile industry supports worker housing demand; construction costs moderate with local contractor availability.",
+        "Buyer profile: local families and investors targeting rental demand.",
+        "Investment tip: focus on housing solutions near industrial zones for steady occupancy."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/tiruppur/construction-cost"
+      ]
+    },
+    {
+      "city": "Moradabad",
+      "state": "Uttar Pradesh",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91300 - \u20b91800",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "Regional estimators"
+      ],
+      "market_insights": [
+        "Local industrial economy drives demand; construction costs affordable and suited for owner-built projects.",
+        "Buyer profile: local families and workers in small industries.",
+        "Investment tip: prefer established pockets with serviceable infrastructure."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/moradabad/construction-cost"
+      ]
+    },
+    {
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "avg_cost": 1775,
+      "cost_range": "\u20b91500 - \u20b92050",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "sources": [
+        "Regional estimators"
+      ],
+      "market_insights": [
+        "State capital status and IT/education sectors support steady housing demand; planned growth corridors are emerging.",
+        "Construction costs are moderate; peripheral development offers value options.",
+        "Buyer profile: government employees, professionals, and families.",
+        "Investment tip: monitor IT park expansions and government land auctions for early opportunities."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/bhubaneswar/construction-cost"
+      ]
+    },
+    {
+      "city": "Salem",
+      "state": "Tamil Nadu",
+      "avg_cost": 1725,
+      "cost_range": "\u20b91450 - \u20b92000",
+      "material_percent": 67,
+      "labor_percent": 33,
+      "confidence": "medium",
+      "sources": [
+        "Regional builders"
+      ],
+      "market_insights": [
+        "Industrial and textile economy supports local housing demand; costs moderate and predictable.",
+        "Buyer profile: local owner-occupiers and small investors.",
+        "Investment tip: prefer established localities with civic services for better resale."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/salem/construction-cost"
+      ]
+    },
+    {
+      "city": "Warangal",
+      "state": "Telangana",
+      "avg_cost": 1625,
+      "cost_range": "\u20b91400 - \u20b91850",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "Regional estimators"
+      ],
+      "market_insights": [
+        "Growing regional city with industrial and educational anchors; demand is primarily local and price-sensitive.",
+        "Construction costs affordable; buyer profile largely owner-occupiers.",
+        "Investment tip: prefer projects near civic services and transport for steady demand."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/warangal/construction-cost"
+      ]
+    },
+    {
+      "city": "Guntur",
+      "state": "Andhra Pradesh",
+      "avg_cost": 1700,
+      "cost_range": "\u20b91450 - \u20b91950",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "Regional estimators"
+      ],
+      "market_insights": [
+        "Agriculture and trade support local demand; construction costs moderate and suitable for owner-built homes.",
+        "Buyer profile: families and small investors.",
+        "Investment tip: choose projects with confirmed civic services and road access."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/guntur/construction-cost"
+      ]
+    },
+    {
+      "city": "Bhiwandi",
+      "state": "Maharashtra",
+      "avg_cost": 1800,
+      "cost_range": "\u20b91500 - \u20b92100",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "sources": [
+        "Regional Maharashtra estimates"
+      ],
+      "market_insights": [
+        "Textile and logistics economy supports workforce housing demand; proximity to Mumbai adds investor interest.",
+        "Construction costs moderate; developer activity focused on affordable mid-segment projects.",
+        "Buyer profile: local workers, small investors and Mumbai commuters.",
+        "Investment tip: proximity to logistics hubs can be beneficial for rental demand but verify pollution and civic services."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/bhiwandi/construction-cost"
+      ]
+    },
+    {
+      "city": "Saharanpur",
+      "state": "Uttar Pradesh",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91350 - \u20b91750",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "Regional builder estimates"
+      ],
+      "market_insights": [
+        "Known for woodcraft and small-scale industries, which supports local employment and housing demand.",
+        "Construction costs remain affordable compared to nearby NCR cities.",
+        "Buyer demand mostly comes from local families building independent houses.",
+        "Investment tip: plots near new road developments and city expansion corridors tend to appreciate faster."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/saharanpur/construction-cost"
+      ]
+    },
+    {
+      "city": "Gorakhpur",
+      "state": "Uttar Pradesh",
+      "avg_cost": 1625,
+      "cost_range": "\u20b91450 - \u20b91850",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "UP construction guides"
+      ],
+      "market_insights": [
+        "Administrative growth and improving infrastructure are increasing residential demand.",
+        "Affordable land prices make independent home construction common.",
+        "Construction materials are easily available from nearby regional markets.",
+        "Investment tip: areas near highways and railway hubs often see faster property demand growth."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/gorakhpur/construction-cost"
+      ]
+    },
+    {
+      "city": "Bikaner",
+      "state": "Rajasthan",
+      "avg_cost": 1625,
+      "cost_range": "\u20b91400 - \u20b91850",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "Regional contractor estimates"
+      ],
+      "market_insights": [
+        "Tourism and agriculture-related trade support moderate housing demand.",
+        "Construction costs are relatively affordable due to locally available materials.",
+        "Buyer demand mostly comes from owner-occupiers rather than investors.",
+        "Investment tip: property values tend to grow steadily in areas with tourism infrastructure development."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/bikaner/construction-cost"
+      ]
+    },
+    {
+      "city": "Amravati",
+      "state": "Maharashtra",
+      "avg_cost": 1625,
+      "cost_range": "\u20b91400 - \u20b91850",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "sources": [
+        "Maharashtra regional construction reports"
+      ],
+      "market_insights": [
+        "Education and regional trade support moderate residential demand.",
+        "Construction costs remain relatively affordable compared to larger Maharashtra cities.",
+        "Independent homes are more common than high-rise developments.",
+        "Investment tip: residential plots near expanding commercial areas can offer good long-term value."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/amravati/construction-cost"
+      ]
+    },
+    {
+      "city": "Noida",
+      "state": "Uttar Pradesh",
+      "avg_cost": 2150,
+      "cost_range": "\u20b91900 - \u20b92400",
+      "material_percent": 64,
+      "labor_percent": 36,
+      "confidence": "high",
+      "sources": [
+        "NCR property reports",
+        "Builder estimates"
+      ],
+      "market_insights": [
+        "One of the fastest growing real estate markets in NCR due to IT parks and corporate offices.",
+        "High demand for residential apartments and independent houses.",
+        "Infrastructure such as expressways and metro connectivity supports price appreciation.",
+        "Investment tip: sectors near metro stations and expressways typically attract stronger rental demand."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/noida/construction-cost"
+      ]
+    },
+    {
+      "city": "Jamshedpur",
+      "state": "Jharkhand",
+      "avg_cost": 1700,
+      "cost_range": "\u20b91500 - \u20b91900",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "sources": [
+        "Regional builder reports"
+      ],
+      "market_insights": [
+        "Industrial economy driven by steel and manufacturing sectors supports housing demand.",
+        "Well-planned township areas maintain steady property values.",
+        "Construction costs are moderate due to proximity to steel production centers.",
+        "Investment tip: residential areas near major industrial employers tend to maintain stable demand."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/jamshedpur/construction-cost"
+      ]
+    },
+    {
+      "city": "Bhilai",
+      "state": "Chhattisgarh",
+      "avg_cost": 1625,
+      "cost_range": "\u20b91400 - \u20b91850",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "sources": [
+        "Regional industrial housing reports"
+      ],
+      "market_insights": [
+        "Steel industry presence drives steady housing demand from workers and engineers.",
+        "Construction costs are relatively low compared to larger cities.",
+        "Independent houses dominate the residential market.",
+        "Investment tip: neighborhoods near industrial zones often maintain consistent rental demand."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/bhilai/construction-cost"
+      ]
+    },
+    {
+      "city": "Cuttack",
+      "state": "Odisha",
+      "avg_cost": 1625,
+      "cost_range": "\u20b91400 - \u20b91850",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "sources": [
+        "Odisha builder estimates"
+      ],
+      "market_insights": [
+        "Part of the Bhubaneswar\u2013Cuttack urban region, benefiting from regional economic growth.",
+        "Residential demand mostly comes from local families and government employees.",
+        "Construction costs remain moderate with good availability of local materials.",
+        "Investment tip: areas with better connectivity to Bhubaneswar tend to attract stronger demand."
+      ],
+      "suggested_pages": [
+        "/tools/construction-cost-calculator",
+        "/cities/cuttack/construction-cost"
+      ]
+    },
+    {
+      "city": "Firozabad",
+      "state": "Uttar Pradesh",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "Regional contractor estimates"
+      ],
+      "market_insights": [
+        "Known for the glass industry, which supports local employment and housing demand.",
+        "Construction costs remain relatively low compared to nearby cities like Agra.",
+        "Most residential construction consists of independent houses built by owner-occupiers.",
+        "Investment tip: residential areas near industrial clusters tend to maintain steady rental demand."
+      ]
+    },
+    {
+      "city": "Kochi",
+      "state": "Kerala",
+      "avg_cost": 2000,
+      "cost_range": "\u20b91700 - \u20b92300",
+      "material_percent": 64,
+      "labor_percent": 36,
+      "confidence": "high",
+      "sources": [
+        "Kerala builder reports",
+        "Property market surveys"
+      ],
+      "market_insights": [
+        "Major port city with strong tourism and IT park growth supporting residential demand.",
+        "Construction costs are slightly higher due to imported materials and coastal regulations.",
+        "Apartments and waterfront developments are increasingly popular.",
+        "Investment tip: areas near IT parks and metro stations often experience stronger price appreciation."
+      ]
+    },
+    {
+      "city": "Dehradun",
+      "state": "Uttarakhand",
+      "avg_cost": 1950,
+      "cost_range": "\u20b91650 - \u20b92250",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "sources": [
+        "Regional real estate guides"
+      ],
+      "market_insights": [
+        "Growing popularity as a retirement and second-home destination.",
+        "Demand for villas and independent houses has increased in recent years.",
+        "Construction costs can vary depending on hillside terrain and foundation requirements.",
+        "Investment tip: properties near educational institutions and tourist routes maintain stable demand."
+      ]
+    },
+    {
+      "city": "Durgapur",
+      "state": "West Bengal",
+      "avg_cost": 1575,
+      "cost_range": "\u20b91350 - \u20b91800",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "Eastern India construction estimates"
+      ],
+      "market_insights": [
+        "Industrial city with demand driven by steel plants and engineering industries.",
+        "Construction costs remain affordable compared to Kolkata.",
+        "Independent homes dominate the residential market.",
+        "Investment tip: areas close to industrial employment hubs often attract rental demand."
+      ]
+    },
+    {
+      "city": "Asansol",
+      "state": "West Bengal",
+      "avg_cost": 1575,
+      "cost_range": "\u20b91350 - \u20b91800",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "Regional construction reports"
+      ],
+      "market_insights": [
+        "Coal mining and industrial activities drive local housing demand.",
+        "Property prices remain relatively stable due to steady workforce demand.",
+        "Construction materials are easily sourced from nearby industrial regions.",
+        "Investment tip: rental demand tends to be stronger near industrial zones."
+      ]
+    },
+    {
+      "city": "Nanded",
+      "state": "Maharashtra",
+      "avg_cost": 1575,
+      "cost_range": "\u20b91350 - \u20b91800",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "sources": [
+        "Regional builder estimates"
+      ],
+      "market_insights": [
+        "Religious tourism contributes to steady local housing demand.",
+        "Construction costs remain affordable for owner-built homes.",
+        "Most residential development occurs through small private builders.",
+        "Investment tip: properties near major transport routes often show better resale potential."
+      ]
+    },
+    {
+      "city": "Kolhapur",
+      "state": "Maharashtra",
+      "avg_cost": 1700,
+      "cost_range": "\u20b91450 - \u20b91950",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "sources": [
+        "Maharashtra regional reports"
+      ],
+      "market_insights": [
+        "Strong local economy driven by agriculture and small industries.",
+        "Residential demand mainly comes from local families building independent houses.",
+        "Construction costs remain moderate with good availability of materials.",
+        "Investment tip: properties in expanding suburbs offer good long-term growth potential."
+      ]
+    },
+    {
+      "city": "Ajmer",
+      "state": "Rajasthan",
+      "avg_cost": 1625,
+      "cost_range": "\u20b91400 - \u20b91850",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "Regional builder reports"
+      ],
+      "market_insights": [
+        "Tourism and pilgrimage contribute to steady demand for residential and rental properties.",
+        "Construction costs remain affordable compared to Jaipur.",
+        "Independent homes and small apartment buildings dominate the market.",
+        "Investment tip: areas near tourist routes often have higher rental demand."
+      ]
+    },
+    {
+      "city": "Gulbarga (Kalaburagi)",
+      "state": "Karnataka",
+      "avg_cost": 1575,
+      "cost_range": "\u20b91350 - \u20b91800",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "Regional construction estimates"
+      ],
+      "market_insights": [
+        "Regional administrative center with moderate housing demand.",
+        "Construction costs are relatively low due to affordable labor and materials.",
+        "Independent houses are the most common residential format.",
+        "Investment tip: properties near universities and government offices maintain steady demand."
+      ]
+    },
+    {
+      "city": "Jamnagar",
+      "state": "Gujarat",
+      "avg_cost": 1625,
+      "cost_range": "\u20b91400 - \u20b91850",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "sources": [
+        "Regional industry reports"
+      ],
+      "market_insights": [
+        "Oil refinery and petrochemical industries drive employment and housing demand.",
+        "Residential demand is supported by industrial workforce migration.",
+        "Construction costs remain moderate due to availability of local materials.",
+        "Investment tip: housing near industrial zones often attracts consistent rental demand."
+      ]
+    },
+    {
+      "city": "South Dumdum",
+      "state": "West Bengal",
+      "avg_cost": 1625,
+      "cost_range": "\u20b91400 - \u20b91850",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "market_insights": [
+        "Part of the Kolkata metropolitan region with steady commuter housing demand.",
+        "Residential apartments dominate the market due to limited land availability.",
+        "Construction costs are slightly lower than central Kolkata.",
+        "Investment tip: areas close to metro connectivity maintain stronger property demand."
+      ]
+    },
+    {
+      "city": "Bellary",
+      "state": "Karnataka",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91350 - \u20b91750",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Mining and steel industries drive local housing demand.",
+        "Independent houses are the most common residential format.",
+        "Construction costs remain affordable due to low labor costs.",
+        "Investment tip: housing near industrial employment zones tends to attract rental demand."
+      ]
+    },
+    {
+      "city": "Patiala",
+      "state": "Punjab",
+      "avg_cost": 1700,
+      "cost_range": "\u20b91450 - \u20b91950",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "market_insights": [
+        "Education institutions and government offices support steady residential demand.",
+        "Independent homes dominate the residential market.",
+        "Construction costs remain moderate compared to Chandigarh.",
+        "Investment tip: areas near universities often maintain stable rental demand."
+      ]
+    },
+    {
+      "city": "Gopalpur",
+      "state": "West Bengal",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Small coastal town with growing tourism potential.",
+        "Residential construction mainly consists of independent homes.",
+        "Construction costs remain relatively affordable.",
+        "Investment tip: properties near tourist areas can see better long-term appreciation."
+      ]
+    },
+    {
+      "city": "Agartala",
+      "state": "Tripura",
+      "avg_cost": 1700,
+      "cost_range": "\u20b91450 - \u20b91950",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "market_insights": [
+        "Capital of Tripura with administrative and trade-based housing demand.",
+        "Construction costs are moderate but material transport can influence prices.",
+        "Independent houses remain the dominant housing type.",
+        "Investment tip: properties near commercial markets tend to maintain stronger demand."
+      ]
+    },
+    {
+      "city": "Bhagalpur",
+      "state": "Bihar",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91350 - \u20b91750",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Silk industry and regional trade drive moderate housing demand.",
+        "Construction costs remain affordable for owner-built homes.",
+        "Most housing consists of independent residential structures.",
+        "Investment tip: properties near business districts often retain stronger value."
+      ]
+    },
+    {
+      "city": "Muzaffarnagar",
+      "state": "Uttar Pradesh",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91350 - \u20b91750",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Agricultural trade and sugar industry drive local employment.",
+        "Housing demand mainly comes from local families.",
+        "Construction costs remain affordable compared to NCR cities.",
+        "Investment tip: plots near highways often appreciate faster."
+      ]
+    },
+    {
+      "city": "Bhatpara",
+      "state": "West Bengal",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Industrial activities in the Kolkata metropolitan area support housing demand.",
+        "Independent houses dominate the residential landscape.",
+        "Construction costs remain relatively low.",
+        "Investment tip: residential areas with better road connectivity often see stronger demand."
+      ]
+    },
+    {
+      "city": "Panihati",
+      "state": "West Bengal",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Suburban city within the Kolkata metropolitan region.",
+        "Commuter housing demand drives residential construction.",
+        "Apartment developments have increased in recent years.",
+        "Investment tip: areas close to rail connectivity usually perform better."
+      ]
+    },
+    {
+      "city": "Latur",
+      "state": "Maharashtra",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91350 - \u20b91750",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "market_insights": [
+        "Agricultural and education sectors drive local housing demand.",
+        "Construction costs remain affordable due to lower labor rates.",
+        "Independent homes dominate residential construction.",
+        "Investment tip: properties near educational institutions often maintain steady demand."
+      ]
+    },
+    {
+      "city": "Dhule",
+      "state": "Maharashtra",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "market_insights": [
+        "Agriculture-based economy supports steady housing demand.",
+        "Construction costs remain affordable for owner-built homes.",
+        "Independent houses dominate residential development.",
+        "Investment tip: residential areas near highways often see stronger growth."
+      ]
+    },
+    {
+      "city": "Tirupati",
+      "state": "Andhra Pradesh",
+      "avg_cost": 1700,
+      "cost_range": "\u20b91450 - \u20b91950",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Major religious tourism destination attracting steady property demand.",
+        "Hotels and rental housing near pilgrimage centers are common.",
+        "Construction costs remain moderate compared to major Andhra cities.",
+        "Investment tip: properties near temple routes tend to attract higher rental demand."
+      ]
+    },
+    {
+      "city": "Rohtak",
+      "state": "Haryana",
+      "avg_cost": 1775,
+      "cost_range": "\u20b91500 - \u20b92050",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "market_insights": [
+        "Education and healthcare institutions support residential demand.",
+        "NCR proximity contributes to gradual property growth.",
+        "Construction costs are moderate compared to Delhi NCR cities.",
+        "Investment tip: areas near highways connecting to Delhi often appreciate faster."
+      ]
+    },
+    {
+      "city": "Sagar",
+      "state": "Madhya Pradesh",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Education institutions and government offices support moderate housing demand.",
+        "Construction costs remain relatively affordable.",
+        "Independent houses dominate residential development.",
+        "Investment tip: properties near universities tend to maintain stable rental demand."
+      ]
+    },
+    {
+      "city": "Korba",
+      "state": "Chhattisgarh",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Coal and power industries drive employment and housing demand.",
+        "Construction costs remain affordable compared to larger cities.",
+        "Residential housing mainly serves industrial workers.",
+        "Investment tip: properties near industrial areas often attract rental demand."
+      ]
+    },
+    {
+      "city": "Bhilwara",
+      "state": "Rajasthan",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91350 - \u20b91750",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Textile manufacturing industry drives local housing demand.",
+        "Construction costs remain relatively affordable.",
+        "Independent houses dominate residential construction.",
+        "Investment tip: properties near industrial employment hubs maintain steady demand."
+      ]
+    },
+    {
+      "city": "Berhampur",
+      "state": "Odisha",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91350 - \u20b91750",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Regional trade hub with steady residential demand.",
+        "Construction costs remain affordable due to lower labor costs.",
+        "Independent houses dominate the housing market.",
+        "Investment tip: properties near transport hubs often see stronger growth."
+      ]
+    },
+    {
+      "city": "Muzaffarpur",
+      "state": "Bihar",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91350 - \u20b91750",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Agriculture and trade industries drive local housing demand.",
+        "Construction costs remain affordable for independent homes.",
+        "Residential growth occurs mainly in suburban areas.",
+        "Investment tip: areas near business markets attract consistent housing demand."
+      ]
+    },
+    {
+      "city": "Ahmednagar",
+      "state": "Maharashtra",
+      "avg_cost": 1625,
+      "cost_range": "\u20b91400 - \u20b91850",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "market_insights": [
+        "Defense establishments and agriculture support steady housing demand.",
+        "Construction costs remain moderate compared to Pune.",
+        "Independent houses dominate the residential landscape.",
+        "Investment tip: properties near highways connecting to Pune often appreciate faster."
+      ]
+    },
+    {
+      "city": "Mathura",
+      "state": "Uttar Pradesh",
+      "avg_cost": 1575,
+      "cost_range": "\u20b91350 - \u20b91800",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Religious tourism drives rental housing demand.",
+        "Construction costs remain relatively affordable.",
+        "Independent homes dominate the residential market.",
+        "Investment tip: areas near pilgrimage routes often see stronger rental demand."
+      ]
+    },
+    {
+      "city": "Kollam",
+      "state": "Kerala",
+      "avg_cost": 1850,
+      "cost_range": "\u20b91600 - \u20b92100",
+      "material_percent": 64,
+      "labor_percent": 36,
+      "confidence": "medium",
+      "market_insights": [
+        "Port activities and tourism drive moderate housing demand.",
+        "Construction costs slightly higher due to coastal construction regulations.",
+        "Demand for villas and waterfront homes has increased.",
+        "Investment tip: properties near tourist zones often attract rental demand."
+      ]
+    },
+    {
+      "city": "Avadi",
+      "state": "Tamil Nadu",
+      "avg_cost": 1875,
+      "cost_range": "\u20b91600 - \u20b92150",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Defense establishments and industrial zones support residential demand.",
+        "Increasing suburban housing developments due to Chennai expansion.",
+        "Apartment projects have grown rapidly in recent years.",
+        "Investment tip: properties near railway connectivity often maintain strong demand."
+      ]
+    },
+    {
+      "city": "Kadapa",
+      "state": "Andhra Pradesh",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91350 - \u20b91750",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Mining and regional trade support moderate housing demand.",
+        "Construction costs remain relatively affordable.",
+        "Independent houses dominate residential development.",
+        "Investment tip: plots near expanding urban areas often appreciate faster."
+      ]
+    },
+    {
+      "city": "Kamarhati",
+      "state": "West Bengal",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "market_insights": [
+        "Part of the Kolkata metropolitan area with commuter-driven housing demand.",
+        "Affordable housing projects dominate new construction.",
+        "Residential density continues to increase due to urban expansion.",
+        "Investment tip: areas near metro expansion corridors tend to see stronger price growth."
+      ]
+    },
+    {
+      "city": "Sambalpur",
+      "state": "Odisha",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91350 - \u20b91750",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Industrial development and education sectors support housing demand.",
+        "Construction costs remain affordable compared to larger Odisha cities.",
+        "Independent homes dominate residential construction.",
+        "Investment tip: housing near industrial zones often attracts rental demand."
+      ]
+    },
+    {
+      "city": "Bilaspur",
+      "state": "Chhattisgarh",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91350 - \u20b91750",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Railway headquarters and regional administration drive housing demand.",
+        "Construction costs remain affordable for owner-built homes.",
+        "Residential development is concentrated in suburban areas.",
+        "Investment tip: properties near railway infrastructure often see stronger demand."
+      ]
+    },
+    {
+      "city": "Shahjahanpur",
+      "state": "Uttar Pradesh",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Agricultural trade supports local housing demand.",
+        "Independent houses dominate residential development.",
+        "Construction costs remain relatively low.",
+        "Investment tip: properties near transport routes often retain better value."
+      ]
+    },
+    {
+      "city": "Satara",
+      "state": "Maharashtra",
+      "avg_cost": 1625,
+      "cost_range": "\u20b91400 - \u20b91850",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "market_insights": [
+        "Agriculture and tourism contribute to steady residential demand.",
+        "Construction costs remain moderate compared to Pune.",
+        "Independent houses dominate housing development.",
+        "Investment tip: suburban residential plots often see gradual appreciation."
+      ]
+    },
+    {
+      "city": "Bijapur",
+      "state": "Karnataka",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Historic tourism and regional trade support housing demand.",
+        "Construction costs remain affordable.",
+        "Independent houses dominate the residential landscape.",
+        "Investment tip: properties near tourism zones often see better rental demand."
+      ]
+    },
+    {
+      "city": "Kurnool",
+      "state": "Andhra Pradesh",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91350 - \u20b91750",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Regional administrative center with steady housing demand.",
+        "Construction costs remain affordable compared to major Andhra cities.",
+        "Independent homes dominate residential development.",
+        "Investment tip: areas near highways connecting to Hyderabad often attract demand."
+      ]
+    },
+    {
+      "city": "Rampur",
+      "state": "Uttar Pradesh",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Agriculture and regional trade drive local housing demand.",
+        "Construction costs remain relatively affordable.",
+        "Independent homes dominate residential construction.",
+        "Investment tip: suburban plots often see steady long-term appreciation."
+      ]
+    },
+    {
+      "city": "Shimoga",
+      "state": "Karnataka",
+      "avg_cost": 1625,
+      "cost_range": "\u20b91400 - \u20b91850",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Education and agriculture support housing demand.",
+        "Construction costs remain moderate compared to Bengaluru.",
+        "Independent homes dominate the residential market.",
+        "Investment tip: areas near highways often experience stronger growth."
+      ]
+    },
+    {
+      "city": "Chandrapur",
+      "state": "Maharashtra",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91350 - \u20b91750",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "market_insights": [
+        "Coal mining and power plants drive employment and housing demand.",
+        "Construction costs remain affordable.",
+        "Independent houses dominate residential development.",
+        "Investment tip: housing near industrial employment zones often attracts rental demand."
+      ]
+    },
+    {
+      "city": "Junagadh",
+      "state": "Gujarat",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91350 - \u20b91750",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Tourism and agriculture contribute to local housing demand.",
+        "Construction costs remain relatively affordable.",
+        "Independent houses dominate residential construction.",
+        "Investment tip: properties near tourism zones often see steady demand."
+      ]
+    },
+    {
+      "city": "Thrissur",
+      "state": "Kerala",
+      "avg_cost": 1875,
+      "cost_range": "\u20b91600 - \u20b92150",
+      "material_percent": 64,
+      "labor_percent": 36,
+      "confidence": "medium",
+      "market_insights": [
+        "Financial and cultural hub of Kerala with steady housing demand.",
+        "Apartment projects have grown significantly in recent years.",
+        "Construction costs slightly higher due to skilled labor costs.",
+        "Investment tip: areas near educational institutions maintain strong rental demand."
+      ]
+    },
+    {
+      "city": "Tumkur",
+      "state": "Karnataka",
+      "avg_cost": 1575,
+      "cost_range": "\u20b91350 - \u20b91800",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Industrial and education sectors support residential demand.",
+        "Construction costs remain affordable compared to Bengaluru.",
+        "Independent houses dominate housing development.",
+        "Investment tip: suburban land parcels often appreciate with city expansion."
+      ]
+    },
+    {
+      "city": "Khammam",
+      "state": "Telangana",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91350 - \u20b91750",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Agriculture and regional trade support housing demand.",
+        "Construction costs remain moderate.",
+        "Independent homes dominate residential construction.",
+        "Investment tip: areas near commercial markets tend to attract demand."
+      ]
+    },
+    {
+      "city": "Ozhukarai",
+      "state": "Puducherry",
+      "avg_cost": 1700,
+      "cost_range": "\u20b91450 - \u20b91950",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Urban expansion from Puducherry city drives housing demand.",
+        "Construction costs remain moderate.",
+        "Residential apartments and villas dominate development.",
+        "Investment tip: coastal properties often attract tourism-related demand."
+      ]
+    },
+    {
+      "city": "Bihar Sharif",
+      "state": "Bihar",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Regional trade and education drive housing demand.",
+        "Construction costs remain relatively affordable.",
+        "Independent houses dominate residential construction.",
+        "Investment tip: areas near markets often attract stronger housing demand."
+      ]
+    },
+    {
+      "city": "Panipat",
+      "state": "Haryana",
+      "avg_cost": 1700,
+      "cost_range": "\u20b91450 - \u20b91950",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "market_insights": [
+        "Textile and manufacturing industries support housing demand.",
+        "Construction costs remain moderate compared to NCR cities.",
+        "Independent homes dominate residential development.",
+        "Investment tip: properties near highways connecting to Delhi often see stronger appreciation."
+      ]
+    },
+    {
+      "city": "Karnal",
+      "state": "Haryana",
+      "avg_cost": 1700,
+      "cost_range": "\u20b91450 - \u20b91950",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "market_insights": [
+        "Agricultural trade and food processing industries support housing demand.",
+        "Construction costs remain moderate compared to NCR cities.",
+        "Independent homes dominate residential construction.",
+        "Investment tip: properties near highways connecting to Delhi often see stronger appreciation."
+      ]
+    },
+    {
+      "city": "Bathinda",
+      "state": "Punjab",
+      "avg_cost": 1625,
+      "cost_range": "\u20b91400 - \u20b91850",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "market_insights": [
+        "Energy and agriculture industries drive local employment and housing demand.",
+        "Construction costs remain affordable compared to Chandigarh.",
+        "Independent homes dominate residential development.",
+        "Investment tip: housing near educational institutions often attracts rental demand."
+      ]
+    },
+    {
+      "city": "Jalna",
+      "state": "Maharashtra",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "market_insights": [
+        "Steel and agriculture industries support steady housing demand.",
+        "Construction costs remain affordable compared to larger Maharashtra cities.",
+        "Independent homes dominate the residential market.",
+        "Investment tip: plots near industrial areas often see gradual appreciation."
+      ]
+    },
+    {
+      "city": "Eluru",
+      "state": "Andhra Pradesh",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91350 - \u20b91750",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Agriculture and regional trade drive local housing demand.",
+        "Construction costs remain relatively affordable.",
+        "Independent houses dominate residential development.",
+        "Investment tip: properties near business districts tend to retain value."
+      ]
+    },
+    {
+      "city": "Barasat",
+      "state": "West Bengal",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Part of the Kolkata metropolitan region with growing commuter housing demand.",
+        "Residential apartments and small housing complexes dominate development.",
+        "Construction costs remain relatively affordable.",
+        "Investment tip: areas near railway stations often attract stronger housing demand."
+      ]
+    },
+    {
+      "city": "Purnia",
+      "state": "Bihar",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Agricultural trade drives local housing demand.",
+        "Construction costs remain affordable compared to major cities.",
+        "Independent homes dominate residential construction.",
+        "Investment tip: areas near highways and markets often see better growth."
+      ]
+    },
+    {
+      "city": "Satna",
+      "state": "Madhya Pradesh",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Cement industries and regional trade support housing demand.",
+        "Construction costs remain affordable.",
+        "Independent houses dominate residential development.",
+        "Investment tip: properties near industrial zones often attract rental demand."
+      ]
+    },
+    {
+      "city": "Mau",
+      "state": "Uttar Pradesh",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Textile and agriculture industries support housing demand.",
+        "Construction costs remain affordable.",
+        "Independent houses dominate residential construction.",
+        "Investment tip: residential plots near markets often retain stable value."
+      ]
+    },
+    {
+      "city": "Sonipat",
+      "state": "Haryana",
+      "avg_cost": 1700,
+      "cost_range": "\u20b91450 - \u20b91950",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "market_insights": [
+        "NCR proximity drives housing demand from commuters.",
+        "Residential townships and plotted developments have increased.",
+        "Construction costs remain moderate compared to Delhi.",
+        "Investment tip: properties near expressways often appreciate faster."
+      ]
+    },
+    {
+      "city": "Farrukhabad",
+      "state": "Uttar Pradesh",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Agricultural trade supports moderate housing demand.",
+        "Construction costs remain affordable for owner-built homes.",
+        "Independent houses dominate residential construction.",
+        "Investment tip: suburban plots often show gradual appreciation."
+      ]
+    },
+    {
+      "city": "Durg",
+      "state": "Chhattisgarh",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Industrial growth and steel manufacturing drive housing demand.",
+        "Construction costs remain affordable compared to Raipur.",
+        "Independent houses dominate residential development.",
+        "Investment tip: properties near industrial employment zones often attract rental demand."
+      ]
+    },
+    {
+      "city": "Imphal",
+      "state": "Manipur",
+      "avg_cost": 1850,
+      "cost_range": "\u20b91600 - \u20b92100",
+      "material_percent": 64,
+      "labor_percent": 36,
+      "confidence": "medium",
+      "market_insights": [
+        "Administrative capital with moderate housing demand.",
+        "Construction costs can be higher due to logistics and material transport.",
+        "Independent homes dominate the housing market.",
+        "Investment tip: areas near commercial markets often attract stronger demand."
+      ]
+    },
+    {
+      "city": "Ratlam",
+      "state": "Madhya Pradesh",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Railway junction and trade center supporting housing demand.",
+        "Construction costs remain affordable compared to Indore.",
+        "Independent homes dominate residential development.",
+        "Investment tip: areas near railway infrastructure often see stronger demand."
+      ]
+    },
+    {
+      "city": "Hapur",
+      "state": "Uttar Pradesh",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91350 - \u20b91750",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "NCR proximity drives residential demand.",
+        "Construction costs remain affordable compared to Ghaziabad.",
+        "Independent homes dominate housing development.",
+        "Investment tip: suburban areas near highways often see faster appreciation."
+      ]
+    },
+    {
+      "city": "Arrah",
+      "state": "Bihar",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Agriculture and regional trade support housing demand.",
+        "Construction costs remain relatively affordable.",
+        "Independent houses dominate residential construction.",
+        "Investment tip: residential plots near markets often retain steady demand."
+      ]
+    },
+    {
+      "city": "Anantapur",
+      "state": "Andhra Pradesh",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91350 - \u20b91750",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Agriculture and solar energy projects drive regional growth.",
+        "Construction costs remain moderate compared to major Andhra cities.",
+        "Independent houses dominate residential construction.",
+        "Investment tip: housing near industrial corridors often attracts demand."
+      ]
+    },
+    {
+      "city": "Karimnagar",
+      "state": "Telangana",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91350 - \u20b91750",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Granite industry and agriculture support housing demand.",
+        "Construction costs remain relatively affordable.",
+        "Independent homes dominate residential construction.",
+        "Investment tip: properties near city expansion corridors often appreciate gradually."
+      ]
+    },
+    {
+      "city": "Etawah",
+      "state": "Uttar Pradesh",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Agriculture and regional trade support moderate housing demand.",
+        "Construction costs remain affordable.",
+        "Independent homes dominate residential construction.",
+        "Investment tip: residential plots near highways often retain value."
+      ]
+    },
+    {
+      "city": "Ambarnath",
+      "state": "Maharashtra",
+      "avg_cost": 1800,
+      "cost_range": "\u20b91550 - \u20b92050",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "market_insights": [
+        "Part of the Mumbai Metropolitan Region with commuter housing demand.",
+        "Residential apartments dominate new development.",
+        "Construction costs remain moderate compared to Mumbai.",
+        "Investment tip: areas near railway connectivity attract strong demand."
+      ]
+    },
+    {
+      "city": "North Dumdum",
+      "state": "West Bengal",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Suburban Kolkata area with strong commuter housing demand.",
+        "Apartment complexes dominate residential development.",
+        "Construction costs remain affordable.",
+        "Investment tip: metro connectivity significantly improves property demand."
+      ]
+    },
+    {
+      "city": "Bharatpur",
+      "state": "Rajasthan",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91350 - \u20b91750",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Tourism and agriculture drive moderate housing demand.",
+        "Construction costs remain affordable compared to Jaipur.",
+        "Independent homes dominate residential development.",
+        "Investment tip: properties near tourism zones often attract steady demand."
+      ]
+    },
+    {
+      "city": "Begusarai",
+      "state": "Bihar",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Oil refinery and industrial activities support housing demand.",
+        "Construction costs remain relatively affordable.",
+        "Independent houses dominate residential construction.",
+        "Investment tip: housing near industrial areas often sees rental demand."
+      ]
+    },
+    {
+      "city": "Gandhidham",
+      "state": "Gujarat",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91350 - \u20b91750",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Port logistics and trade drive housing demand.",
+        "Industrial growth supports residential construction.",
+        "Independent homes dominate the housing market.",
+        "Investment tip: properties near port infrastructure often appreciate gradually."
+      ]
+    },
+    {
+      "city": "Baranagar",
+      "state": "West Bengal",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91350 - \u20b91750",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "market_insights": [
+        "Part of the Kolkata metropolitan region with commuter housing demand.",
+        "Apartment developments have increased in recent years.",
+        "Construction costs remain affordable compared to central Kolkata.",
+        "Investment tip: areas near metro corridors tend to see stronger appreciation."
+      ]
+    },
+    {
+      "city": "Tiruvottiyur",
+      "state": "Tamil Nadu",
+      "avg_cost": 1800,
+      "cost_range": "\u20b91550 - \u20b92050",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Industrial suburb of Chennai with strong workforce housing demand.",
+        "Residential apartments dominate new developments.",
+        "Construction costs remain moderate compared to Chennai city.",
+        "Investment tip: housing near industrial zones attracts rental demand."
+      ]
+    },
+    {
+      "city": "Pondicherry",
+      "state": "Puducherry",
+      "avg_cost": 1700,
+      "cost_range": "\u20b91450 - \u20b91950",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Tourism and education sectors drive residential demand.",
+        "Demand for villas and second homes has increased.",
+        "Construction costs slightly higher near coastal areas.",
+        "Investment tip: properties near beaches often attract rental demand."
+      ]
+    },
+    {
+      "city": "Katni",
+      "state": "Madhya Pradesh",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Mining and cement industries drive local housing demand.",
+        "Construction costs remain affordable.",
+        "Independent houses dominate residential development.",
+        "Investment tip: housing near industrial zones often attracts rental demand."
+      ]
+    },
+    {
+      "city": "Secunderabad",
+      "state": "Telangana",
+      "avg_cost": 1950,
+      "cost_range": "\u20b91700 - \u20b92200",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "high",
+      "market_insights": [
+        "Part of the Hyderabad metropolitan region with strong residential demand.",
+        "Infrastructure and metro connectivity drive property growth.",
+        "Apartment developments dominate the housing market.",
+        "Investment tip: properties near metro stations often attract higher rental demand."
+      ]
+    },
+    {
+      "city": "Naihati",
+      "state": "West Bengal",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "market_insights": [
+        "Suburban Kolkata area with commuter housing demand.",
+        "Independent homes dominate residential construction.",
+        "Construction costs remain relatively affordable.",
+        "Investment tip: railway connectivity drives housing demand."
+      ]
+    },
+    {
+      "city": "Yamunanagar",
+      "state": "Haryana",
+      "avg_cost": 1625,
+      "cost_range": "\u20b91400 - \u20b91850",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "market_insights": [
+        "Timber and plywood industries drive employment and housing demand.",
+        "Construction costs remain moderate.",
+        "Independent houses dominate residential development.",
+        "Investment tip: properties near industrial employment zones often see steady demand."
+      ]
+    },
+    {
+      "city": "Bidhannagar",
+      "state": "West Bengal",
+      "avg_cost": 1700,
+      "cost_range": "\u20b91450 - \u20b91950",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "market_insights": [
+        "Major IT hub of Kolkata with strong housing demand.",
+        "Apartment complexes dominate residential development.",
+        "Construction costs higher compared to suburban Kolkata.",
+        "Investment tip: properties near IT parks often attract strong rental demand."
+      ]
+    },
+    {
+      "city": "Pallavaram",
+      "state": "Tamil Nadu",
+      "avg_cost": 1800,
+      "cost_range": "\u20b91550 - \u20b92050",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Chennai suburban growth drives residential demand.",
+        "Apartment developments dominate new construction.",
+        "Construction costs remain moderate compared to central Chennai.",
+        "Investment tip: areas near airport connectivity often see higher appreciation."
+      ]
+    },
+    {
+      "city": "Bidar",
+      "state": "Karnataka",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Agriculture and regional trade support housing demand.",
+        "Construction costs remain affordable.",
+        "Independent homes dominate residential construction.",
+        "Investment tip: properties near markets often retain stable demand."
+      ]
+    },
+    {
+      "city": "Munger",
+      "state": "Bihar",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Agriculture and regional trade drive housing demand.",
+        "Construction costs remain relatively affordable.",
+        "Independent houses dominate residential development.",
+        "Investment tip: areas near transport routes often see stronger demand."
+      ]
+    },
+    {
+      "city": "Panchkula",
+      "state": "Haryana",
+      "avg_cost": 1850,
+      "cost_range": "\u20b91600 - \u20b92100",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "market_insights": [
+        "Chandigarh metropolitan expansion drives residential demand.",
+        "Plotted developments and villas dominate new construction.",
+        "Construction costs remain moderate compared to Chandigarh.",
+        "Investment tip: properties near Chandigarh corridors often appreciate faster."
+      ]
+    },
+    {
+      "city": "Burhanpur",
+      "state": "Madhya Pradesh",
+      "avg_cost": 1500,
+      "cost_range": "\u20b91300 - \u20b91700",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Agriculture and textile industries drive housing demand.",
+        "Construction costs remain affordable.",
+        "Independent homes dominate residential construction.",
+        "Investment tip: suburban plots often show gradual appreciation."
+      ]
+    },
+    {
+      "city": "Raurkela Industrial Township",
+      "state": "Odisha",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91350 - \u20b91750",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Steel industry drives employment and housing demand.",
+        "Industrial township planning supports residential development.",
+        "Construction costs remain moderate.",
+        "Investment tip: housing near industrial employment zones attracts rental demand."
+      ]
+    },
+    {
+      "city": "Kharagpur",
+      "state": "West Bengal",
+      "avg_cost": 1550,
+      "cost_range": "\u20b91350 - \u20b91750",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "medium",
+      "market_insights": [
+        "IIT Kharagpur drives student housing demand.",
+        "Construction costs remain relatively affordable.",
+        "Independent homes and apartments dominate development.",
+        "Investment tip: rental housing near universities often performs well."
+      ]
+    },
+    {
+      "city": "Dindigul",
+      "state": "Tamil Nadu",
+      "avg_cost": 1675,
+      "cost_range": "\u20b91450 - \u20b91900",
+      "material_percent": 66,
+      "labor_percent": 34,
+      "confidence": "medium",
+      "market_insights": [
+        "Agriculture and leather industries support local housing demand.",
+        "Construction costs remain moderate.",
+        "Independent homes dominate residential construction.",
+        "Investment tip: suburban residential plots often appreciate gradually."
+      ]
+    },
+    {
+      "city": "Gandhinagar",
+      "state": "Gujarat",
+      "avg_cost": 1700,
+      "cost_range": "\u20b91450 - \u20b91950",
+      "material_percent": 65,
+      "labor_percent": 35,
+      "confidence": "high",
+      "market_insights": [
+        "Administrative capital of Gujarat with steady housing demand.",
+        "Proximity to Ahmedabad drives residential growth.",
+        "Plotted developments and apartments dominate new construction.",
+        "Investment tip: areas near government offices often see strong demand."
+      ]
+    }
+  ]
+}

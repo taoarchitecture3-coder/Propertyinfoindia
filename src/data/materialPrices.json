@@ -1,0 +1,65 @@
+{ 
+   "last_updated": "2026-03", 
+   "materials": { 
+     "Maharashtra": { 
+       "cement_bag": 360, 
+       "steel_per_kg": 72, 
+       "sand_per_ton": 1400, 
+       "brick_per_1000": 6500 
+     }, 
+     "Karnataka": { 
+       "cement_bag": 355, 
+       "steel_per_kg": 71, 
+       "sand_per_ton": 1350, 
+       "brick_per_1000": 6300 
+     }, 
+     "Tamil Nadu": { 
+       "cement_bag": 370, 
+       "steel_per_kg": 73, 
+       "sand_per_ton": 1450, 
+       "brick_per_1000": 6600 
+     }, 
+     "Telangana": { 
+       "cement_bag": 350, 
+       "steel_per_kg": 70, 
+       "sand_per_ton": 1350, 
+       "brick_per_1000": 6200 
+     }, 
+     "Gujarat": { 
+       "cement_bag": 345, 
+       "steel_per_kg": 69, 
+       "sand_per_ton": 1300, 
+       "brick_per_1000": 6100 
+     }, 
+     "Uttar Pradesh": { 
+       "cement_bag": 350, 
+       "steel_per_kg": 70, 
+       "sand_per_ton": 1250, 
+       "brick_per_1000": 6000 
+     }, 
+     "Rajasthan": { 
+       "cement_bag": 340, 
+       "steel_per_kg": 68, 
+       "sand_per_ton": 1200, 
+       "brick_per_1000": 5900 
+     }, 
+     "Punjab": { 
+       "cement_bag": 350, 
+       "steel_per_kg": 71, 
+       "sand_per_ton": 1300, 
+       "brick_per_1000": 6100 
+     }, 
+     "West Bengal": { 
+       "cement_bag": 355, 
+       "steel_per_kg": 70, 
+       "sand_per_ton": 1350, 
+       "brick_per_1000": 6200 
+     }, 
+     "Kerala": { 
+       "cement_bag": 380, 
+       "steel_per_kg": 74, 
+       "sand_per_ton": 1500, 
+       "brick_per_1000": 6700 
+     } 
+   } 
+ }

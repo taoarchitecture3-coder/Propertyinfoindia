@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/property-guides/layout,_N_T_/property-guides/[slug]/layout,_N_T_/property-guides/[slug]/page,_N_T_/property-guides/stamp-duty-telangana"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/property-guides/$d$slug/__PAGE__",
+    "/property-guides/$d$slug",
+    "/property-guides",
+    "/_index",
+    "/_head"
+  ]
+}

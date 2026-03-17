@@ -1,0 +1,21 @@
+{ 
+   "cpwd_cost_index": [ 
+     {"year": 2010, "index": 100}, 
+     {"year": 2011, "index": 108}, 
+     {"year": 2012, "index": 115}, 
+     {"year": 2013, "index": 121}, 
+     {"year": 2014, "index": 127}, 
+     {"year": 2015, "index": 132}, 
+     {"year": 2016, "index": 138}, 
+     {"year": 2017, "index": 145}, 
+     {"year": 2018, "index": 151}, 
+     {"year": 2019, "index": 158}, 
+     {"year": 2020, "index": 165}, 
+     {"year": 2021, "index": 176}, 
+     {"year": 2022, "index": 189}, 
+     {"year": 2023, "index": 203}, 
+     {"year": 2024, "index": 214}, 
+     {"year": 2025, "index": 226}, 
+     {"year": 2026, "index": 239} 
+   ] 
+ }

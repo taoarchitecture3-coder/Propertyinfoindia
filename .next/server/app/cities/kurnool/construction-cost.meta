@@ -1,0 +1,17 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/cities/layout,_N_T_/cities/[city]/layout,_N_T_/cities/[city]/construction-cost/layout,_N_T_/cities/[city]/construction-cost/page,_N_T_/cities/kurnool/construction-cost"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/cities/$d$city/construction-cost/__PAGE__",
+    "/cities/$d$city/construction-cost",
+    "/cities/$d$city",
+    "/cities",
+    "/_index",
+    "/_head"
+  ]
+}
