@@ -6,6 +6,8 @@ import { Select } from '@/components/ui/Select';
 import { Button } from '@/components/ui/Button';
 import { generateLegalPDF } from '@/utils/legalDocumentGenerator';
 import { Printer, Download, FileText, CheckCircle, Calculator, FileCheck } from 'lucide-react';
+import { useSession } from '@/components/SessionProvider';
+import RecommendationWidget from '../RecommendationWidget';
 
 const DOC_TYPES = [
   { value: 'gift', label: 'Gift Deed' },
@@ -44,6 +46,7 @@ const REGISTRATION_CHECKLIST: Record<string, string[]> = {
 };
 
 export default function LegalDocumentGenerator({ initialDocType = 'gift', initialState = 'maharashtra' }: { initialDocType?: string; initialState?: string }) {
+  const { sessionId } = useSession();
   const [docType, setDocType] = useState(initialDocType);
   const [state, setState] = useState(initialState);
   const [party1, setParty1] = useState('');
@@ -157,6 +160,26 @@ ${party2}
     }
 
     setStampDutyResult({ stampDuty: duty, registrationFee: registration });
+
+    // Log the document generation asynchronously
+    if (sessionId) {
+      fetch('/api/document/save', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          session_id: sessionId,
+          type: docType === 'rent' ? 'rental' : docType === 'sale' ? 'sale' : docType,
+          input_data: { state, party1, party2, propertyAddress, propertyValue },
+          generated_content: documentText,
+          file_url: null // Since we're just generating text for now
+        })
+      }).catch(err => console.error('Silent doc save error', err));
+
+      // Intelligence Layer: Track document generation
+      import('@/lib/intelligence').then(({ trackFunnelStep }) => {
+        trackFunnelStep(sessionId, 'document_generated', { docType });
+      });
+    }
   };
 
   const handlePrint = () => {
@@ -172,7 +195,7 @@ ${party2}
   return (
     <div className="space-y-8">
        {/* Form Section */}
-       <div className="bg-white dark:bg-card shadow rounded-xl p-6 border border-border">
+       <div className="bg-white dark:bg-card shadow rounded-none p-6 border border-border">
           <h2 className="text-xl font-semibold mb-6 flex items-center gap-2">
             <FileText className="w-5 h-5 text-primary" />
             Generate Legal Document
@@ -210,7 +233,7 @@ ${party2}
             <div className="md:col-span-2">
               <label className="block text-sm font-medium text-foreground mb-2">Property Address</label>
               <textarea
-                className="input-field w-full min-h-[100px] py-2 px-3 rounded-md border border-input bg-background ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+                className="input-field w-full min-h-[100px] py-2 px-3 rounded-none border border-input bg-background ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
                 value={propertyAddress}
                 onChange={(e) => setPropertyAddress(e.target.value)}
                 placeholder="Enter full property address"
@@ -238,7 +261,7 @@ ${party2}
          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             {/* Document Preview */}
             <div className="lg:col-span-2 space-y-6">
-              <div className="bg-white dark:bg-card shadow rounded-xl p-6 border border-border">
+              <div className="bg-white dark:bg-card shadow rounded-none p-6 border border-border">
                 <div className="flex justify-between items-center mb-4">
                   <h3 className="text-lg font-semibold">Generated Document</h3>
                   <div className="flex gap-2">
@@ -265,7 +288,7 @@ ${party2}
             <div className="space-y-6">
               {/* Stamp Duty */}
               {stampDutyResult && (
-                <div className="bg-blue-50 dark:bg-blue-900/20 border border-blue-100 dark:border-blue-900 rounded-xl p-6">
+                <div className="bg-blue-50 dark:bg-blue-900/20 border border-blue-100 dark:border-blue-900 rounded-none p-6">
                   <h3 className="font-semibold mb-4 flex items-center gap-2 text-blue-900 dark:text-blue-100">
                     <Calculator className="w-5 h-5" />
                     Estimated Stamp Duty
@@ -288,7 +311,7 @@ ${party2}
               )}
 
               {/* Checklist */}
-              <div className="bg-white dark:bg-card border border-border rounded-xl p-6 shadow-sm">
+              <div className="bg-white dark:bg-card border border-border rounded-none p-6 shadow-none">
                 <h3 className="font-semibold mb-4 flex items-center gap-2">
                   <FileCheck className="w-5 h-5 text-green-600" />
                   Registration Checklist
@@ -302,6 +325,8 @@ ${party2}
                   ))}
                 </ul>
               </div>
+
+              <RecommendationWidget />
             </div>
          </div>
        )}

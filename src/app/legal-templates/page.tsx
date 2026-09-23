@@ -42,7 +42,7 @@ export default function LegalTemplatesPage() {
     <div className="min-h-screen bg-background py-16 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary text-secondary-foreground border border-border text-sm font-medium mb-4">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-none bg-secondary text-secondary-foreground border border-border text-sm font-medium mb-4">
             <Shield className="h-4 w-4" />
             Verified Legal Formats
           </div>
@@ -54,8 +54,8 @@ export default function LegalTemplatesPage() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {templates.map((template) => (
-            <div key={template.id} className="bg-card p-8 rounded-xl shadow-sm border border-border flex flex-col h-full hover:shadow-md hover:border-primary/20 transition-all group">
-              <div className="bg-secondary w-12 h-12 rounded-xl flex items-center justify-center mb-6">
+            <div key={template.id} className="bg-card p-8 rounded-none shadow-none border border-border flex flex-col h-full hover:shadow-none hover:border-primary/20 transition-all group">
+              <div className="bg-secondary w-12 h-12 rounded-none flex items-center justify-center mb-6">
                 <FileText className="h-6 w-6 text-primary" />
               </div>
               

@@ -100,7 +100,7 @@ const LandAreaConverter: React.FC = () => {
       <CalculatorResults>
         {result !== null && inputValue ? (
           <div className="space-y-6">
-            <div className="bg-primary text-primary-foreground rounded-xl p-8 shadow-md text-center">
+            <div className="bg-primary text-primary-foreground rounded-none p-8 shadow-none text-center">
               <p className="text-primary-foreground/70 text-sm font-medium mb-1 uppercase tracking-wider">Converted Value</p>
               <div className="text-4xl font-heading font-bold tracking-tight mb-2">
                 {result < 0.0001 ? result.toExponential(4) : result.toLocaleString(undefined, { maximumFractionDigits: 4 })}
@@ -110,14 +110,14 @@ const LandAreaConverter: React.FC = () => {
               </p>
             </div>
 
-            <div className="bg-card border border-border rounded-xl p-6 shadow-sm">
+            <div className="bg-card border border-border rounded-none p-6 shadow-none">
               <h4 className="font-heading font-bold text-foreground mb-4">Equivalent in other units</h4>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 {unitOptions.filter(u => u.value !== toUnit && u.value !== fromUnit).slice(0, 6).map(u => {
                    const valInSqft = parseFloat(inputValue) * conversionRates[fromUnit];
                    const valInTarget = valInSqft / conversionRates[u.value];
                    return (
-                     <div key={u.value} className="flex justify-between items-center p-3 bg-secondary/30 rounded-lg border border-border">
+                     <div key={u.value} className="flex justify-between items-center p-3 bg-secondary/30 rounded-none border border-border">
                        <span className="text-sm text-muted-foreground font-medium">{u.label.split('(')[0]}</span>
                        <span className="font-bold text-foreground">
                          {valInTarget < 0.01 ? valInTarget.toExponential(2) : valInTarget.toLocaleString(undefined, { maximumFractionDigits: 2 })}
@@ -129,8 +129,8 @@ const LandAreaConverter: React.FC = () => {
             </div>
           </div>
         ) : (
-          <div className="h-full flex flex-col items-center justify-center text-center p-12 bg-secondary/20 rounded-xl border border-dashed border-border">
-            <div className="bg-background p-4 rounded-full mb-4 shadow-sm">
+          <div className="h-full flex flex-col items-center justify-center text-center p-12 bg-secondary/20 rounded-none border border-dashed border-border">
+            <div className="bg-background p-4 rounded-none mb-4 shadow-none">
               <ArrowRightLeft className="h-8 w-8 text-muted-foreground" />
             </div>
             <h3 className="text-lg font-bold text-foreground mb-2">Enter Value to Convert</h3>

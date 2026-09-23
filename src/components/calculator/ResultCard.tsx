@@ -19,39 +19,39 @@ export const ResultCard: React.FC<ResultCardProps> = ({
   icon
 }) => {
   const variants = {
-    primary: "bg-primary text-primary-foreground border-primary",
-    secondary: "bg-secondary text-secondary-foreground border-border",
-    accent: "bg-accent text-accent-foreground border-accent",
-    default: "bg-card text-card-foreground border-border",
+    primary: "bg-primary text-primary-foreground border-b-[2px] border-border",
+    secondary: "bg-secondary text-secondary-foreground border-b border-border",
+    accent: "bg-accent text-accent-foreground border-b-[2px] border-border",
+    default: "bg-transparent text-foreground border-b border-border",
   };
 
   return (
     <div className={cn(
-      "p-6 rounded-xl border shadow-sm transition-all duration-300 hover:shadow-md",
+      "p-6 transition-all duration-300",
       variants[variant],
       className
     )}>
       <div className="flex items-start justify-between">
         <div>
-          <p className={cn("text-xs font-bold uppercase tracking-wider mb-1", 
-            variant === 'primary' ? "text-primary-foreground/70" : "text-muted-foreground"
+          <p className={cn("text-[13px] font-semibold uppercase tracking-[0.06em] mb-1", 
+            (variant === 'primary' || variant === 'accent') ? "text-primary-foreground/90" : "text-muted-foreground"
           )}>
             {label}
           </p>
-          <div className="text-2xl md:text-3xl font-bold tracking-tight">
+          <div className="text-[30px] font-heading font-extrabold tracking-tight">
             {value}
           </div>
           {subtext && (
-            <p className={cn("text-xs mt-2 font-medium",
-              variant === 'primary' ? "text-primary-foreground/60" : "text-muted-foreground"
+            <p className={cn("text-[13px] mt-2 font-medium",
+              (variant === 'primary' || variant === 'accent') ? "text-primary-foreground/80" : "text-muted-foreground"
             )}>
               {subtext}
             </p>
           )}
         </div>
         {icon && (
-          <div className={cn("p-2 rounded-lg", 
-            variant === 'primary' ? "bg-white/10 text-white" : "bg-secondary text-primary"
+          <div className={cn("p-2", 
+            (variant === 'primary' || variant === 'accent') ? "text-white" : "text-primary"
           )}>
             {icon}
           </div>

@@ -1,12 +1,8 @@
 {
-  "rewrites": [
+  "crons": [
     {
-      "source": "/api/(.*)",
-      "destination": "/api/index"
-    },
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
+      "path": "/api/cron/aggregate",
+      "schedule": "0 0 * * *"
     }
   ]
 }

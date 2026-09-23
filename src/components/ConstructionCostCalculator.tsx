@@ -1,27 +1,50 @@
 "use client";
 
-import React, { useState, useEffect } from 'react';
-import { Calculator, Home, Wrench, Package, Info, TrendingUp, DollarSign, Users } from 'lucide-react';
+import React, { useState, useEffect, useRef } from 'react';
+import { Calculator, Home, Wrench, Package, Info, DollarSign, Users } from 'lucide-react';
 import { PieChart, Pie, Cell, ResponsiveContainer, Tooltip, Legend } from 'recharts';
-import constructionData from '../data/constructionData.json';
+import { calculateConstructionCost } from '../lib/calculators/construction';
 import { CalculatorShell, CalculatorInputs, CalculatorResults } from './calculator/CalculatorShell';
 import { ResultCard } from './calculator/ResultCard';
 import { Select } from './ui/Select';
 import { Input } from './ui/Input';
+import { useSession } from '@/components/SessionProvider';
+import RecommendationWidget from './RecommendationWidget';
 
 interface ConstructionCostCalculatorProps {
   selectedCity?: string;
 }
 
 const ConstructionCostCalculator: React.FC<ConstructionCostCalculatorProps> = ({ selectedCity }) => {
+  const { sessionId } = useSession();
   const [city, setCity] = useState(selectedCity || '');
   const [area, setArea] = useState('');
-  const [quality, setQuality] = useState('standard');
+  const [quality, setQuality] = useState<'basic' | 'standard' | 'premium'>('standard');
   const [totalCost, setTotalCost] = useState(0);
   const [labourCost, setLabourCost] = useState(0);
   const [materialCost, setMaterialCost] = useState(0);
 
-  const cities = constructionData.cities;
+  const [cities, setCities] = useState<any[]>([]);
+  const [isLoading, setIsLoading] = useState(true);
+  const logTimeoutRef = useRef<NodeJS.Timeout | null>(null);
+
+  useEffect(() => {
+    const fetchCities = async () => {
+      try {
+        const res = await fetch('/api/construction-cost', { next: { revalidate: 300 } } as any);
+        if (res.ok) {
+          const data = await res.json();
+          setCities(data.cities || []);
+        }
+      } catch (error) {
+        console.error("Failed to fetch construction data", error);
+      } finally {
+        setIsLoading(false);
+      }
+    };
+    fetchCities();
+  }, []);
+
   const selectedCityData = cities.find(c => c.city === city);
 
   useEffect(() => {
@@ -34,21 +57,23 @@ const ConstructionCostCalculator: React.FC<ConstructionCostCalculatorProps> = ({
     if (city && area && selectedCityData) {
       const areaInSqft = parseFloat(area);
       if (!isNaN(areaInSqft) && areaInSqft > 0) {
-        let costPerSqft = selectedCityData.avg_cost;
-        
-        if (quality === 'basic') {
-          costPerSqft = selectedCityData.cost_low;
-        } else if (quality === 'premium') {
-          costPerSqft = selectedCityData.cost_high;
-        }
+        const { totalCost, labourCost, materialCost } = calculateConstructionCost(
+          areaInSqft,
+          selectedCityData.avg_cost,
+          selectedCityData.cost_low,
+          selectedCityData.cost_high,
+          selectedCityData.labor_percent,
+          selectedCityData.material_percent,
+          quality
+        );
 
-        const total = areaInSqft * costPerSqft;
-        const labour = total * (selectedCityData.labor_percent / 100);
-        const material = total * (selectedCityData.material_percent / 100);
-
-        setTotalCost(Math.round(total));
-        setLabourCost(Math.round(labour));
-        setMaterialCost(Math.round(material));
+        setTotalCost(totalCost);
+        setLabourCost(labourCost);
+        setMaterialCost(materialCost);
+      } else {
+        setTotalCost(0);
+        setLabourCost(0);
+        setMaterialCost(0);
       }
     } else {
       setTotalCost(0);
@@ -57,11 +82,37 @@ const ConstructionCostCalculator: React.FC<ConstructionCostCalculatorProps> = ({
     }
   }, [city, area, quality, selectedCityData]);
 
+  useEffect(() => {
+    if (totalCost > 0 && sessionId) {
+      if (logTimeoutRef.current) clearTimeout(logTimeoutRef.current);
+      logTimeoutRef.current = setTimeout(() => {
+        fetch('/api/log/calculation', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            session_id: sessionId,
+            type: 'construction',
+            input_json: { city, area, quality },
+            result_json: { totalCost, labourCost, materialCost }
+          })
+        }).catch(err => console.error('Silent log error', err));
+
+        // Intelligence Layer: Track calculator usage
+        import('@/lib/intelligence').then(({ trackFunnelStep }) => {
+          trackFunnelStep(sessionId, 'calculator_used', { type: 'construction' });
+        });
+      }, 1000);
+    }
+    return () => {
+      if (logTimeoutRef.current) clearTimeout(logTimeoutRef.current);
+    };
+  }, [totalCost, sessionId, city, area, quality, labourCost, materialCost]);
+
   const chartData = [
     { name: 'Material Cost', value: materialCost },
     { name: 'Labour Cost', value: labourCost },
   ];
-  const COLORS = ['#22c55e', '#3b82f6'];
+  const COLORS = ['#201e1d', '#ec3013'];
 
   return (
     <CalculatorShell
@@ -75,8 +126,9 @@ const ConstructionCostCalculator: React.FC<ConstructionCostCalculatorProps> = ({
           icon={<Home className="h-5 w-5" />}
           value={city}
           onChange={(e) => setCity(e.target.value)}
+          disabled={isLoading}
           options={[
-            { value: "", label: "Select your city" },
+            { value: "", label: isLoading ? "Loading cities..." : "Select your city" },
             ...cities.map(c => ({ value: c.city, label: `${c.city}, ${c.state}` }))
           ]}
         />
@@ -95,7 +147,7 @@ const ConstructionCostCalculator: React.FC<ConstructionCostCalculatorProps> = ({
           label="Desired construction quality"
           icon={<Wrench className="h-5 w-5" />}
           value={quality}
-          onChange={(e) => setQuality(e.target.value)}
+          onChange={(e) => setQuality(e.target.value as 'basic' | 'standard' | 'premium')}
           options={[
             { value: "basic", label: "Basic (Essential finishes)" },
             { value: "standard", label: "Standard (Good quality materials)" },
@@ -104,7 +156,7 @@ const ConstructionCostCalculator: React.FC<ConstructionCostCalculatorProps> = ({
         />
 
         {selectedCityData && (
-          <div className="bg-secondary/20 rounded-xl p-6 border border-border mt-6">
+          <div className="bg-secondary/20 rounded-none p-6 border border-border mt-6">
             <h3 className="font-heading font-bold text-foreground mb-4 flex items-center gap-2">
               <Info className="h-4 w-4 text-primary" />
               Market Rates in {city}
@@ -118,14 +170,14 @@ const ConstructionCostCalculator: React.FC<ConstructionCostCalculatorProps> = ({
                 <span className="text-muted-foreground">Price Range</span>
                 <span className="font-medium text-foreground">₹{selectedCityData.cost_low.toLocaleString()} - ₹{selectedCityData.cost_high.toLocaleString()}</span>
               </div>
-              <div className="flex gap-2 pt-2">
-                <div className="flex-1 bg-blue-50 border border-blue-100 rounded-lg p-2 text-center">
-                  <div className="text-xs text-blue-600 font-semibold uppercase">Labour</div>
-                  <div className="text-blue-800 font-bold">{selectedCityData.labor_percent}%</div>
+              <div className="flex gap-0 pt-2 border border-foreground/40">
+                <div className="flex-1 p-3 border-r border-foreground/40">
+                  <div className="text-[12px] text-muted-foreground font-semibold uppercase tracking-[0.06em]">Labour</div>
+                  <div className="text-foreground font-extrabold text-[20px]">{selectedCityData.labor_percent}%</div>
                 </div>
-                <div className="flex-1 bg-green-50 border border-green-100 rounded-lg p-2 text-center">
-                  <div className="text-xs text-green-600 font-semibold uppercase">Material</div>
-                  <div className="text-green-800 font-bold">{selectedCityData.material_percent}%</div>
+                <div className="flex-1 p-3">
+                  <div className="text-[12px] text-muted-foreground font-semibold uppercase tracking-[0.06em]">Material</div>
+                  <div className="text-foreground font-extrabold text-[20px]">{selectedCityData.material_percent}%</div>
                 </div>
               </div>
               
@@ -174,7 +226,7 @@ const ConstructionCostCalculator: React.FC<ConstructionCostCalculatorProps> = ({
               />
             </div>
 
-            <div className="bg-card border border-border rounded-xl p-6 h-64">
+            <div className="bg-card border border-border rounded-none p-6 h-64">
               <ResponsiveContainer width="100%" height="100%">
                 <PieChart>
                   <Pie
@@ -193,14 +245,14 @@ const ConstructionCostCalculator: React.FC<ConstructionCostCalculatorProps> = ({
                   </Pie>
                   <Tooltip 
                     formatter={(value: number) => `₹${value.toLocaleString()}`}
-                    contentStyle={{ backgroundColor: '#0f172a', border: 'none', borderRadius: '8px', color: '#fff' }}
+                    contentStyle={{ backgroundColor: '#201e1d', border: 'none', borderRadius: '0', color: '#fff' }}
                   />
                   <Legend verticalAlign="bottom" height={36} iconType="circle" />
                 </PieChart>
               </ResponsiveContainer>
             </div>
 
-            <div className="bg-accent/10 border border-accent/20 rounded-xl p-4 flex gap-3">
+            <div className="bg-accent/10 border border-accent/20 rounded-none p-4 flex gap-3">
               <Info className="h-5 w-5 text-accent shrink-0 mt-0.5" />
               <p className="text-sm text-foreground/80 leading-relaxed">
                 <strong>Pro Tip:</strong> This estimate covers "grey structure" and standard finishing. 
@@ -208,10 +260,12 @@ const ConstructionCostCalculator: React.FC<ConstructionCostCalculatorProps> = ({
                 Always keep a 10-15% contingency fund for unexpected expenses.
               </p>
             </div>
+
+            <RecommendationWidget />
           </div>
         ) : (
-          <div className="h-full flex flex-col items-center justify-center text-center p-12 bg-secondary/20 rounded-xl border border-dashed border-border">
-            <div className="bg-background p-4 rounded-full mb-4 shadow-sm">
+          <div className="h-full flex flex-col items-center justify-center text-center p-12 bg-secondary/20 rounded-none border border-dashed border-border">
+            <div className="bg-background p-4 rounded-none mb-4 shadow-none">
               <Calculator className="h-8 w-8 text-muted-foreground" />
             </div>
             <h3 className="text-lg font-bold text-foreground mb-2">Enter Details to Estimate</h3>

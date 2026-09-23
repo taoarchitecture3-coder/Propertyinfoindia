@@ -35,12 +35,12 @@ export default function GuideList({ guides }: GuideListProps) {
   return (
     <div className="space-y-12">
       {/* Search and Filter Section */}
-      <div className="bg-white rounded-xl shadow-sm border border-border p-6 flex flex-col md:flex-row gap-6 items-center justify-between">
+      <div className="bg-white rounded-none shadow-none border border-border p-6 flex flex-col md:flex-row gap-6 items-center justify-between">
         
         {/* Search Bar */}
         <div className="relative w-full md:w-96 group">
-          <div className="absolute -inset-0.5 bg-gradient-to-r from-primary/20 to-accent/20 rounded-lg blur opacity-0 group-hover:opacity-100 transition duration-500"></div>
-          <div className="relative flex items-center bg-white rounded-lg border border-input focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+          <div className="absolute -inset-0.5 bg-gradient-to-r from-primary/20 to-accent/20 rounded-none blur opacity-0 group-hover:opacity-100 transition duration-500"></div>
+          <div className="relative flex items-center bg-white rounded-none border border-input focus-within:ring-2 focus-within:ring-primary/20 transition-all">
             <div className="pl-3 text-muted-foreground">
               <Search className="h-5 w-5" />
             </div>
@@ -49,7 +49,7 @@ export default function GuideList({ guides }: GuideListProps) {
               placeholder="Search guides..." 
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full p-3 bg-transparent outline-none text-foreground placeholder:text-muted-foreground/70 font-medium rounded-lg"
+              className="w-full p-3 bg-transparent outline-none text-foreground placeholder:text-muted-foreground/70 font-medium rounded-none"
             />
           </div>
         </div>
@@ -58,9 +58,9 @@ export default function GuideList({ guides }: GuideListProps) {
         <div className="flex flex-wrap gap-2 justify-center md:justify-end">
           <button
             onClick={() => setSelectedCategory(null)}
-            className={`px-4 py-2 rounded-lg text-sm font-medium transition-colors border ${
+            className={`px-4 py-2 rounded-none text-sm font-medium transition-colors border ${
               selectedCategory === null 
-                ? "bg-primary text-primary-foreground border-primary shadow-sm" 
+                ? "bg-primary text-primary-foreground border-primary shadow-none" 
                 : "bg-white text-muted-foreground border-border hover:bg-secondary hover:text-foreground"
             }`}
           >
@@ -70,9 +70,9 @@ export default function GuideList({ guides }: GuideListProps) {
             <button
               key={category}
               onClick={() => setSelectedCategory(category)}
-              className={`px-4 py-2 rounded-lg text-sm font-medium transition-colors border ${
+              className={`px-4 py-2 rounded-none text-sm font-medium transition-colors border ${
                 selectedCategory === category 
-                  ? "bg-primary text-primary-foreground border-primary shadow-sm" 
+                  ? "bg-primary text-primary-foreground border-primary shadow-none" 
                   : "bg-white text-muted-foreground border-border hover:bg-secondary hover:text-foreground"
               }`}
             >
@@ -101,13 +101,13 @@ export default function GuideList({ guides }: GuideListProps) {
           {filteredGuides.map((guide) => {
             const Icon = getIcon(guide.category);
             return (
-              <Link key={guide.slug} href={`/property-guides/${guide.slug}`} className="group bg-white rounded-xl shadow-sm border border-border overflow-hidden hover:shadow-md hover:border-primary/30 transition-all flex flex-col h-full ring-offset-2 focus-visible:ring-2 focus-visible:ring-primary">
+              <Link key={guide.slug} href={`/property-guides/${guide.slug}`} className="group bg-white rounded-none shadow-none border border-border overflow-hidden hover:shadow-none hover:border-primary/30 transition-all flex flex-col h-full ring-offset-2 focus-visible:ring-2 focus-visible:ring-primary">
                 <div className="p-8 flex-1 flex flex-col">
                   <div className="flex justify-between items-start mb-6">
-                    <div className="p-3 rounded-lg bg-secondary text-primary">
+                    <div className="p-3 rounded-none bg-secondary text-primary">
                       <Icon className="h-6 w-6" />
                     </div>
-                    <span className="text-xs font-medium px-3 py-1 bg-secondary/50 text-muted-foreground rounded-full border border-border/50">
+                    <span className="text-xs font-medium px-3 py-1 bg-secondary/50 text-muted-foreground rounded-none border border-border/50">
                       {guide.category}
                     </span>
                   </div>
@@ -131,8 +131,8 @@ export default function GuideList({ guides }: GuideListProps) {
           })}
         </div>
       ) : (
-        <div className="text-center py-20 bg-secondary/20 rounded-xl border border-dashed border-border">
-          <div className="bg-white p-4 rounded-full inline-flex mb-4 shadow-sm">
+        <div className="text-center py-20 bg-secondary/20 rounded-none border border-dashed border-border">
+          <div className="bg-white p-4 rounded-none inline-flex mb-4 shadow-none">
             <Search className="h-8 w-8 text-muted-foreground" />
           </div>
           <h3 className="text-xl font-heading font-semibold text-foreground mb-2">No guides found</h3>

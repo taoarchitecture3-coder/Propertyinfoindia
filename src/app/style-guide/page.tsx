@@ -42,28 +42,28 @@ export default function StyleGuide() {
         <h2 className="text-2xl font-bold border-b border-border pb-2">Colors</h2>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
           <div className="space-y-2">
-            <div className="h-24 w-full bg-primary rounded-lg shadow-sm"></div>
+            <div className="h-24 w-full bg-primary rounded-none shadow-none"></div>
             <div className="flex justify-between text-sm">
               <span className="font-medium">Primary</span>
-              <span className="text-muted-foreground">Navy</span>
+              <span className="text-muted-foreground">Signal Red</span>
             </div>
           </div>
           <div className="space-y-2">
-            <div className="h-24 w-full bg-secondary rounded-lg shadow-sm border border-border"></div>
+            <div className="h-24 w-full bg-secondary rounded-none shadow-none border border-border"></div>
             <div className="flex justify-between text-sm">
               <span className="font-medium">Secondary</span>
-              <span className="text-muted-foreground">Warm Stone</span>
+              <span className="text-muted-foreground">Stone Gray</span>
             </div>
           </div>
           <div className="space-y-2">
-            <div className="h-24 w-full bg-accent rounded-lg shadow-sm"></div>
+            <div className="h-24 w-full bg-accent rounded-none shadow-none"></div>
             <div className="flex justify-between text-sm">
               <span className="font-medium">Accent</span>
-              <span className="text-muted-foreground">Terracotta</span>
+              <span className="text-muted-foreground">Signal Red</span>
             </div>
           </div>
           <div className="space-y-2">
-            <div className="h-24 w-full bg-muted rounded-lg shadow-sm"></div>
+            <div className="h-24 w-full bg-muted rounded-none shadow-none"></div>
             <div className="flex justify-between text-sm">
               <span className="font-medium">Muted</span>
               <span className="text-muted-foreground">Gray</span>
@@ -92,11 +92,11 @@ export default function StyleGuide() {
       <section className="space-y-8">
         <h2 className="text-2xl font-bold border-b border-border pb-2">Cards & Panels</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          <div className="p-6 bg-card rounded-lg border border-border shadow-sm">
+          <div className="p-6 bg-card rounded-none border border-border shadow-none">
             <h3 className="text-lg font-bold mb-2">Standard Card</h3>
             <p className="text-muted-foreground">This is a standard card component with a subtle border and shadow.</p>
           </div>
-          <div className="p-6 glass-panel rounded-lg">
+          <div className="p-6 glass-panel rounded-none">
             <h3 className="text-lg font-bold mb-2">Glass Panel</h3>
             <p className="text-muted-foreground">This uses the .glass-panel utility for a frosted glass effect.</p>
           </div>

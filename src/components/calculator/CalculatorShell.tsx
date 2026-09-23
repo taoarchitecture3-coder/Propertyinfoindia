@@ -12,22 +12,18 @@ interface CalculatorShellProps {
 export const CalculatorShell: React.FC<CalculatorShellProps> = ({
   title,
   description,
-  icon,
   children,
   className
 }) => {
   return (
-    <div className={cn("w-full space-y-8 animate-fade-in", className)}>
-      <div className="flex items-center gap-4 pb-6 border-b border-border">
-        <div className="p-3 bg-secondary rounded-xl text-primary shadow-sm">
-          {icon}
-        </div>
+    <div className={cn("w-full border-t-2 border-border pt-8 animate-fade-in", className)}>
+      <div className="flex items-start justify-between pb-6 mb-8 border-b-2 border-border">
         <div>
-          <h2 className="text-2xl font-heading font-bold text-foreground">{title}</h2>
-          <p className="text-sm text-muted-foreground">{description}</p>
+          <h2 className="text-[26px] font-heading font-extrabold text-foreground tracking-tight">{title}</h2>
+          <p className="text-[15px] text-muted-foreground mt-2">{description}</p>
         </div>
       </div>
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
+      <div className="flex flex-col lg:flex-row gap-0 border border-border">
         {children}
       </div>
     </div>
@@ -35,13 +31,21 @@ export const CalculatorShell: React.FC<CalculatorShellProps> = ({
 };
 
 export const CalculatorInputs: React.FC<{ children: React.ReactNode; className?: string }> = ({ children, className }) => (
-  <div className={cn("lg:col-span-5 space-y-6", className)}>
-    {children}
+  <div className={cn("lg:w-[40%] border-b lg:border-b-0 lg:border-r border-border bg-white", className)}>
+    <div className="p-6 space-y-0">
+      {React.Children.map(children, (child, idx) => (
+        <div key={idx} className="border-b border-border pb-6 pt-6 first:pt-0 last:border-b-0 last:pb-0">
+          {child}
+        </div>
+      ))}
+    </div>
   </div>
 );
 
 export const CalculatorResults: React.FC<{ children: React.ReactNode; className?: string }> = ({ children, className }) => (
-  <div className={cn("lg:col-span-7 space-y-6", className)}>
-    {children}
+  <div className={cn("lg:w-[60%] bg-surface", className)}>
+    <div className="p-6 h-full">
+      {children}
+    </div>
   </div>
 );

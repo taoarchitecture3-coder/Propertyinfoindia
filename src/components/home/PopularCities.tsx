@@ -1,41 +1,45 @@
 import Link from "next/link";
-import { Home, ArrowRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 export default function PopularCities() {
   const cities = ['Pune', 'Mumbai', 'Bengaluru', 'Chennai', 'Delhi', 'Hyderabad', 'Ahmedabad', 'Kolkata', 'Surat', 'Lucknow', 'Jaipur', 'Bhopal'];
 
   return (
-    <section className="py-20 px-4 sm:px-6 lg:px-8 bg-background">
-      <div className="max-w-7xl mx-auto">
-        <div className="flex justify-between items-end mb-10">
+    <section className="py-20 px-5 sm:px-[5vw] lg:px-[72px] bg-background">
+      <div className="max-w-[1200px] mx-auto">
+        {/* Section Header */}
+        <div className="flex justify-between items-end mb-10 border-b-[2px] border-foreground/40 pb-6">
           <div>
-            <h2 className="text-3xl font-heading font-bold text-foreground mb-2">Explore Popular Cities</h2>
-            <p className="text-muted-foreground">Construction rates and property trends across India</p>
+            <p className="text-[13px] uppercase tracking-[0.06em] font-semibold text-muted-foreground mb-3">12 Cities Tracked</p>
+            <h2 className="text-[30px] md:text-[40px] font-heading font-extrabold text-foreground tracking-tight">Construction Rates by City</h2>
           </div>
-          <Link href="/cities" className="text-primary font-medium hover:text-primary/90 flex items-center gap-1 hidden md:flex">
+          <Link href="/cities" className="text-[13px] uppercase tracking-[0.06em] font-bold text-foreground hover:text-primary transition-colors hidden md:flex items-center gap-2">
             View all cities <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
+        {/* Ledger Rows */}
+        <div className="border-t border-foreground/40">
+          {/* Header Row */}
+          <div className="flex justify-between items-center py-3 border-b-[2px] border-foreground/40">
+            <span className="text-[13px] uppercase tracking-[0.06em] font-semibold text-muted-foreground">City</span>
+            <span className="text-[13px] uppercase tracking-[0.06em] font-semibold text-muted-foreground">Action</span>
+          </div>
           {cities.map((city) => (
             <Link
               key={city}
               href={`/cities/${city.toLowerCase()}`}
-              className="group bg-card p-6 rounded-xl shadow-sm border border-border hover:shadow-md hover:border-primary/20 transition-all text-center"
+              className="ledger-row py-4 flex justify-between items-center group"
             >
-              <div className="bg-secondary w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform">
-                <Home className="h-5 w-5 text-primary" />
-              </div>
-              <div className="font-semibold text-foreground group-hover:text-primary transition-colors">{city}</div>
-              <div className="text-xs text-muted-foreground mt-1">View Rates</div>
+              <span className="text-[15px] font-bold text-foreground group-hover:text-primary transition-colors">{city}</span>
+              <span className="text-[13px] text-muted-foreground group-hover:text-primary transition-colors">View Rates</span>
             </Link>
           ))}
         </div>
         
-        <div className="mt-8 text-center md:hidden">
-          <Link href="/cities" className="btn-secondary inline-flex">
-            View all cities <ArrowRight className="h-4 w-4 ml-2" />
+        <div className="mt-8 md:hidden">
+          <Link href="/cities" className="btn-secondary inline-flex text-[14px]">
+            View all cities <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
       </div>

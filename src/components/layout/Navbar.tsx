@@ -1,100 +1,67 @@
 "use client";
 
-import { useState } from "react";
 import Link from "next/link";
-import { Home, Menu, X } from "lucide-react";
+import { usePathname } from "next/navigation";
 
 export default function Navbar() {
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const pathname = usePathname();
+
+  // Highlight the active folio
+  const isActive = (path: string) => pathname?.startsWith(path);
 
   return (
-    <header className="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-border">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center py-4">
-          <Link href="/" className="flex items-center gap-2 group">
-            <div className="bg-primary p-2 rounded-md shadow-sm group-hover:bg-primary/90 transition-colors">
-              <Home className="h-5 w-5 text-primary-foreground" />
-            </div>
-            <div>
-              <h1 className="text-xl font-heading font-bold text-foreground tracking-tight">
-                PropertyInfo<span className="text-accent">India</span>
-              </h1>
-            </div>
+    <header className="w-full bg-background pt-8 pb-4">
+      <div className="max-w-[1200px] mx-auto px-5 sm:px-[5vw] lg:px-[72px]">
+        
+        {/* Row 1: Wordmark, Edition Line, Start Button */}
+        <div className="flex flex-col sm:flex-row items-baseline justify-between mb-8 gap-4">
+          <div className="flex items-baseline gap-6">
+            <Link href="/" className="text-[26px] font-heading font-extrabold tracking-tight text-foreground decoration-transparent">
+              PropertyInfo<span className="text-accent">India</span>
+            </Link>
+            <span className="hidden md:inline-block text-[13px] text-muted-foreground uppercase tracking-widest font-semibold">
+              Edition — Updated Weekly
+            </span>
+          </div>
+          <Link href="/start" className="btn-primary text-[14px] px-8 py-2">
+            Start Now
           </Link>
-
-          {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center space-x-8">
-            <Link href="/tools" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">
-              Tools & Calculators
-            </Link>
-            <Link href="/property-guides" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">
-              Property Guides
-            </Link>
-            <Link href="/legal-templates" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">
-              Legal Templates
-            </Link>
-            <Link href="/cities" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">
-              Cities
-            </Link>
-            <Link href="/resource-hub" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">
-              Resources
-            </Link>
-            <Link href="/tools" className="btn-primary py-2 px-4 text-sm shadow-sm whitespace-nowrap">
-              Get Started
-            </Link>
-          </nav>
-
-          {/* Mobile menu button */}
-          <button
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="md:hidden p-2 rounded-lg text-muted-foreground hover:bg-secondary transition-colors"
-          >
-            {mobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-          </button>
         </div>
 
-        {/* Mobile Navigation */}
-        {mobileMenuOpen && (
-          <div className="md:hidden py-4 border-t border-border animate-fade-in">
-            <nav className="flex flex-col space-y-2">
-              <Link
-                href="/tools"
-                onClick={() => setMobileMenuOpen(false)}
-                className="block px-4 py-2 text-base font-medium text-foreground hover:bg-secondary rounded-lg"
-              >
-                Tools & Calculators
-              </Link>
-              <Link
-                href="/property-guides"
-                onClick={() => setMobileMenuOpen(false)}
-                className="block w-full text-left px-4 py-2 text-base font-medium text-foreground hover:bg-secondary rounded-lg"
-              >
-                Property Guides
-              </Link>
-              <Link
-                href="/legal-templates"
-                onClick={() => setMobileMenuOpen(false)}
-                className="block w-full text-left px-4 py-2 text-base font-medium text-foreground hover:bg-secondary rounded-lg"
-              >
-                Legal Templates
-              </Link>
-              <Link
-                href="/cities"
-                onClick={() => setMobileMenuOpen(false)}
-                className="block w-full text-left px-4 py-2 text-base font-medium text-foreground hover:bg-secondary rounded-lg"
-              >
-                Cities
-              </Link>
-              <Link
-                href="/resource-hub"
-                onClick={() => setMobileMenuOpen(false)}
-                className="block w-full text-left px-4 py-2 text-base font-medium text-foreground hover:bg-secondary rounded-lg"
-              >
-                Resources
-              </Link>
-            </nav>
-          </div>
-        )}
+        {/* Row 2: Folio Links */}
+        <nav className="masthead-folio">
+          <Link 
+            href="/cities" 
+            className={`hover:text-primary transition-colors ${isActive('/cities') ? 'text-primary' : 'text-foreground'}`}
+          >
+            <span className="text-muted-foreground mr-1">01</span> Cities & Rates
+          </Link>
+          <Link 
+            href="/tools" 
+            className={`hover:text-primary transition-colors ${isActive('/tools') ? 'text-primary' : 'text-foreground'}`}
+          >
+            <span className="text-muted-foreground mr-1">02</span> Tools
+          </Link>
+          <Link 
+            href="/property-guides" 
+            className={`hover:text-primary transition-colors ${isActive('/property-guides') ? 'text-primary' : 'text-foreground'}`}
+          >
+            <span className="text-muted-foreground mr-1">03</span> Guides
+          </Link>
+          <Link 
+            href="/legal-templates" 
+            className={`hover:text-primary transition-colors ${isActive('/legal-templates') ? 'text-primary' : 'text-foreground'}`}
+          >
+            <span className="text-muted-foreground mr-1">04</span> Templates
+          </Link>
+          <Link 
+            href="/start" 
+            className={`hover:text-primary transition-colors ${isActive('/start') ? 'text-primary' : 'text-foreground'}`}
+          >
+            <span className="text-muted-foreground mr-1">05</span> Plan
+          </Link>
+        </nav>
+
       </div>
     </header>
   );

@@ -25,8 +25,8 @@ const LoanEligibilityCalculator: React.FC = () => {
       // We'll use a sliding scale: 40% for low income, up to 65% for high income
       let foir = 0.50; // Fixed Obligation to Income Ratio
       if (monthlyIncome < 25000) foir = 0.40;
-      else if (monthlyIncome > 100000) foir = 0.60;
       else if (monthlyIncome > 200000) foir = 0.65;
+      else if (monthlyIncome > 100000) foir = 0.60;
 
       const availableEmi = (monthlyIncome * foir) - existingEmi;
 
@@ -109,8 +109,8 @@ const LoanEligibilityCalculator: React.FC = () => {
       <CalculatorResults>
         {maxLoan > 0 ? (
           <div className="space-y-6">
-            <div className="bg-primary text-primary-foreground rounded-xl p-8 shadow-md text-center relative overflow-hidden">
-              <div className="absolute top-0 right-0 w-40 h-40 bg-white/10 rounded-full blur-2xl -mr-10 -mt-10 pointer-events-none"></div>
+            <div className="bg-primary text-primary-foreground rounded-none p-8 shadow-none text-center relative overflow-hidden">
+              <div className="absolute top-0 right-0 w-40 h-40 bg-white/10 rounded-none blur-2xl -mr-10 -mt-10 pointer-events-none"></div>
               
               <p className="text-primary-foreground/70 text-sm font-medium mb-2 uppercase tracking-wider">Maximum Loan Eligibility</p>
               <div className="text-4xl md:text-5xl font-heading font-bold tracking-tight mb-2">
@@ -121,25 +121,25 @@ const LoanEligibilityCalculator: React.FC = () => {
               </p>
             </div>
 
-            <div className="bg-card border border-border rounded-xl p-6 shadow-sm">
+            <div className="bg-card border border-border rounded-none p-6 shadow-none">
               <h4 className="font-heading font-bold text-foreground mb-4">Calculation Breakdown</h4>
               <div className="space-y-3">
-                <div className="flex justify-between items-center p-3 bg-secondary/30 rounded-lg">
+                <div className="flex justify-between items-center p-3 bg-secondary/30 rounded-none">
                   <span className="text-sm text-muted-foreground">Monthly Income</span>
                   <span className="font-bold text-foreground">₹{parseInt(income || '0').toLocaleString()}</span>
                 </div>
-                <div className="flex justify-between items-center p-3 bg-secondary/30 rounded-lg">
+                <div className="flex justify-between items-center p-3 bg-secondary/30 rounded-none">
                   <span className="text-sm text-muted-foreground">Existing EMIs</span>
                   <span className="font-bold text-destructive">- ₹{parseInt(otherEmi || '0').toLocaleString()}</span>
                 </div>
-                <div className="flex justify-between items-center p-3 bg-primary/5 border border-primary/10 rounded-lg">
+                <div className="flex justify-between items-center p-3 bg-primary/5 border border-primary/10 rounded-none">
                   <span className="text-sm font-medium text-primary">Disposable for Loan</span>
                   <span className="font-bold text-primary">₹{monthlyEmi.toLocaleString()}</span>
                 </div>
               </div>
             </div>
 
-            <div className="flex items-start gap-3 p-4 bg-secondary/50 border border-border rounded-lg text-sm text-muted-foreground">
+            <div className="flex items-start gap-3 p-4 bg-secondary/50 border border-border rounded-none text-sm text-muted-foreground">
               <Info className="h-5 w-5 shrink-0 text-muted-foreground mt-0.5" />
               <p>
                 Eligibility varies by bank. Factors like credit score (CIBIL &gt; 750), age, and employer category also significantly affect approval and interest rates.
@@ -147,8 +147,8 @@ const LoanEligibilityCalculator: React.FC = () => {
             </div>
           </div>
         ) : (
-          <div className="h-full flex flex-col items-center justify-center text-center p-12 bg-secondary/20 rounded-xl border border-dashed border-border">
-            <div className="bg-background p-4 rounded-full mb-4 shadow-sm">
+          <div className="h-full flex flex-col items-center justify-center text-center p-12 bg-secondary/20 rounded-none border border-dashed border-border">
+            <div className="bg-background p-4 rounded-none mb-4 shadow-none">
               <CheckCircle className="h-8 w-8 text-muted-foreground" />
             </div>
             <h3 className="text-lg font-bold text-foreground mb-2">Check Your Eligibility</h3>

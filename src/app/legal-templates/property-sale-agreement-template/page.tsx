@@ -23,13 +23,13 @@ export default function SaleAgreementPage() {
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           <div className="lg:col-span-2">
-            <div className="bg-card rounded-xl shadow-sm border border-border p-8">
+            <div className="bg-card rounded-none shadow-none border border-border p-8">
               <h1 className="text-3xl font-heading font-bold text-foreground mb-4">Property Sale Agreement</h1>
               <p className="text-muted-foreground mb-8 leading-relaxed">
                 Standard Agreement to Sale (Bana Khat) format. Essential for documenting the terms of property sale before the final sale deed.
               </p>
 
-              <div id="legal-content" className="bg-secondary/20 border border-border rounded-xl p-8 mb-8 font-serif text-sm text-foreground leading-relaxed shadow-inner h-96 overflow-y-auto">
+              <div id="legal-content" className="bg-secondary/20 border border-border rounded-none p-8 mb-8 font-serif text-sm text-foreground leading-relaxed shadow-inner h-96 overflow-y-auto">
                 <p className="text-center font-bold text-lg mb-6">AGREEMENT TO SALE</p>
                 <p className="mb-4">This Agreement to Sale is executed at ____________ on this ______ day of ____________, 20__.</p>
                 <p className="mb-4"><strong>BETWEEN</strong></p>
@@ -63,7 +63,7 @@ export default function SaleAgreementPage() {
           </div>
 
           <div className="space-y-6">
-            <div className="bg-card rounded-xl shadow-sm border border-border p-6">
+            <div className="bg-card rounded-none shadow-none border border-border p-6">
               <h3 className="font-bold text-foreground mb-4 flex items-center gap-2 font-heading">
                 <FileText className="h-5 w-5 text-primary" />
                 Document Details

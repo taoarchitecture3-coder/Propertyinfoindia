@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Home, FileText, TrendingUp, Calculator, ArrowRight, Package, DollarSign } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 export const metadata = {
   title: "Property Tools & Calculators - PropertyInfoIndia",
@@ -9,79 +9,78 @@ export const metadata = {
 export default function ToolsPage() {
   const tools = [
     {
-      id: 'construction',
+      number: '01',
       name: 'Construction Cost Calculator',
       description: 'Estimate material and labour costs for house construction.',
-      icon: Home,
       link: '/tools/construction-cost-calculator',
     },
     {
-      id: 'material',
+      number: '02',
       name: 'Material Estimator',
       description: 'Calculate cement, sand, steel, and bricks required.',
-      icon: Package,
       link: '/tools/construction-material-calculator',
     },
     {
-      id: 'stampduty',
+      number: '03',
       name: 'Stamp Duty Calculator',
       description: 'Check government registration charges and stamp duty rates.',
-      icon: FileText,
       link: '/tools/stamp-duty-calculator',
     },
     {
-      id: 'emi',
+      number: '04',
       name: 'Home Loan EMI Calculator',
       description: 'Plan your monthly budget and loan repayment schedule.',
-      icon: TrendingUp,
       link: '/tools/home-loan-emi-calculator',
     },
     {
-      id: 'eligibility',
+      number: '05',
       name: 'Loan Eligibility',
       description: 'Check how much home loan amount you qualify for.',
-      icon: DollarSign,
       link: '/tools/loan-eligibility-calculator',
     },
     {
-      id: 'area',
+      number: '06',
       name: 'Land Area Converter',
       description: 'Convert between sq ft, guntha, acre, hectare, and more.',
-      icon: Calculator,
       link: '/tools/land-area-converter',
     },
   ];
 
   return (
-    <div className="min-h-screen bg-background py-16 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto">
-        <div className="mb-16 text-center">
-          <h1 className="text-4xl md:text-5xl font-heading font-bold text-foreground mb-4">Property Calculators</h1>
-          <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
+    <div className="min-h-screen bg-background py-16 px-5 sm:px-[5vw] lg:px-[72px]">
+      <div className="max-w-[1200px] mx-auto">
+        {/* Section Header */}
+        <div className="mb-12 border-b-[2px] border-foreground/40 pb-6">
+          <p className="text-[13px] uppercase tracking-[0.06em] font-semibold text-muted-foreground mb-3">6 Tools Available</p>
+          <h1 className="text-[40px] md:text-[50px] font-heading font-extrabold text-foreground tracking-tight">Property Calculators</h1>
+          <p className="text-[17px] text-muted-foreground mt-3 max-w-2xl">
             Essential tools for home buyers, builders, and real estate investors.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {tools.map((tool) => {
-            const Icon = tool.icon;
-            return (
-              <Link
-                key={tool.id}
-                href={tool.link}
-                className="group bg-card p-8 rounded-xl shadow-sm border border-border hover:shadow-md hover:border-primary/20 transition-all block ring-offset-2 focus-visible:ring-2 focus-visible:ring-primary"
-              >
-                <div className="bg-secondary w-14 h-14 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                  <Icon className="h-7 w-7 text-primary group-hover:text-primary transition-colors" />
-                </div>
-                <h3 className="text-xl font-heading font-bold text-foreground mb-3 group-hover:text-primary transition-colors">{tool.name}</h3>
-                <p className="text-muted-foreground mb-6 leading-relaxed text-sm">{tool.description}</p>
-                <div className="flex items-center text-primary font-medium text-sm group-hover:translate-x-1 transition-transform">
-                  Use Calculator <ArrowRight className="h-4 w-4 ml-2" />
-                </div>
-              </Link>
-            );
-          })}
+        {/* Ledger rows */}
+        <div className="border-t border-foreground/40">
+          {/* Header row */}
+          <div className="hidden md:grid grid-cols-12 py-3 border-b-[2px] border-foreground/40 text-[13px] uppercase tracking-[0.06em] font-semibold text-muted-foreground">
+            <div className="col-span-1">#</div>
+            <div className="col-span-4">Tool</div>
+            <div className="col-span-5">Description</div>
+            <div className="col-span-2 text-right">Action</div>
+          </div>
+          {tools.map((tool) => (
+            <Link
+              key={tool.number}
+              href={tool.link}
+              className="ledger-row py-5 grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-0 items-center group focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+            >
+              <div className="col-span-1 text-[13px] font-mono text-muted-foreground">{tool.number}</div>
+              <div className="col-span-4 text-[17px] font-bold text-foreground group-hover:text-primary transition-colors">{tool.name}</div>
+              <div className="col-span-5 text-[15px] text-muted-foreground">{tool.description}</div>
+              <div className="col-span-2 flex items-center justify-end text-[13px] font-bold text-primary group-hover:translate-x-1 transition-transform">
+                Open <ArrowRight className="h-4 w-4 ml-2" />
+              </div>
+            </Link>
+          ))}
         </div>
       </div>
     </div>

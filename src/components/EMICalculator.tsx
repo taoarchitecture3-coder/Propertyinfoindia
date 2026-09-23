@@ -1,18 +1,22 @@
 "use client";
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { TrendingUp, DollarSign, Calendar, Info, PieChart, Calculator } from 'lucide-react';
 import { CalculatorShell, CalculatorInputs, CalculatorResults } from './calculator/CalculatorShell';
 import { ResultCard } from './calculator/ResultCard';
 import { Input } from './ui/Input';
+import { useSession } from '@/components/SessionProvider';
+import RecommendationWidget from './RecommendationWidget';
 
 const EMICalculator: React.FC = () => {
+  const { sessionId } = useSession();
   const [loanAmount, setLoanAmount] = useState('');
   const [interestRate, setInterestRate] = useState('');
   const [loanTenure, setLoanTenure] = useState('');
   const [emi, setEmi] = useState(0);
   const [totalInterest, setTotalInterest] = useState(0);
   const [totalPayment, setTotalPayment] = useState(0);
+  const logTimeoutRef = useRef<NodeJS.Timeout | null>(null);
 
   useEffect(() => {
     if (loanAmount && interestRate && loanTenure) {
@@ -29,6 +33,10 @@ const EMICalculator: React.FC = () => {
         setEmi(Math.round(emiAmount));
         setTotalInterest(Math.round(totalInt));
         setTotalPayment(Math.round(totalPay));
+      } else {
+        setEmi(0);
+        setTotalInterest(0);
+        setTotalPayment(0);
       }
     } else {
       setEmi(0);
@@ -36,6 +44,32 @@ const EMICalculator: React.FC = () => {
       setTotalPayment(0);
     }
   }, [loanAmount, interestRate, loanTenure]);
+
+  useEffect(() => {
+    if (emi > 0 && sessionId) {
+      if (logTimeoutRef.current) clearTimeout(logTimeoutRef.current);
+      logTimeoutRef.current = setTimeout(() => {
+        fetch('/api/log/calculation', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            session_id: sessionId,
+            type: 'emi',
+            input_json: { loanAmount, interestRate, loanTenure },
+            result_json: { emi, totalInterest, totalPayment }
+          })
+        }).catch(err => console.error('Silent log error', err));
+
+        // Intelligence Layer: Track calculator usage
+        import('@/lib/intelligence').then(({ trackFunnelStep }) => {
+          trackFunnelStep(sessionId, 'calculator_used', { type: 'emi' });
+        });
+      }, 1000);
+    }
+    return () => {
+      if (logTimeoutRef.current) clearTimeout(logTimeoutRef.current);
+    };
+  }, [emi, sessionId, loanAmount, interestRate, loanTenure, totalInterest, totalPayment]);
 
   return (
     <CalculatorShell
@@ -76,7 +110,7 @@ const EMICalculator: React.FC = () => {
           max={30}
         />
 
-        <div className="bg-blue-50 border border-blue-100 rounded-xl p-4 flex gap-3 mt-4">
+        <div className="bg-blue-50 border border-blue-100 rounded-none p-4 flex gap-3 mt-4">
           <Info className="h-5 w-5 text-blue-500 shrink-0 mt-0.5" />
           <p className="text-sm text-blue-800 leading-relaxed">
             <strong>Did you know?</strong> Increasing your EMI by just 5% every year can help you close your loan much earlier and save significantly on interest.
@@ -87,8 +121,8 @@ const EMICalculator: React.FC = () => {
       <CalculatorResults>
         {emi > 0 ? (
           <div className="space-y-6">
-            <div className="bg-primary text-primary-foreground rounded-2xl p-8 shadow-lg relative overflow-hidden">
-              <div className="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full blur-3xl -mr-16 -mt-16 pointer-events-none"></div>
+            <div className="bg-primary text-primary-foreground rounded-none p-8 shadow-none relative overflow-hidden">
+              <div className="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-none blur-3xl -mr-16 -mt-16 pointer-events-none"></div>
               
               <div className="relative z-10 text-center">
                 <p className="text-primary-foreground/70 text-sm font-medium mb-1 uppercase tracking-wider">Monthly Payment</p>
@@ -114,7 +148,7 @@ const EMICalculator: React.FC = () => {
               />
             </div>
 
-            <div className="bg-card border border-border rounded-xl p-6 shadow-sm">
+            <div className="bg-card border border-border rounded-none p-6 shadow-none">
               <h4 className="font-heading font-bold text-foreground mb-4">Payment Breakup</h4>
               <div className="space-y-4">
                 <div>
@@ -122,9 +156,9 @@ const EMICalculator: React.FC = () => {
                     <span className="text-muted-foreground">Principal</span>
                     <span className="font-medium text-foreground">{Math.round((parseFloat(loanAmount) / totalPayment) * 100)}%</span>
                   </div>
-                  <div className="w-full bg-secondary rounded-full h-2 overflow-hidden">
+                  <div className="w-full bg-secondary rounded-none h-2 overflow-hidden">
                     <div 
-                      className="bg-primary h-full rounded-full" 
+                      className="bg-primary h-full rounded-none" 
                       style={{width: `${(parseFloat(loanAmount) / totalPayment) * 100}%`}}
                     ></div>
                   </div>
@@ -134,19 +168,21 @@ const EMICalculator: React.FC = () => {
                     <span className="text-muted-foreground">Interest</span>
                     <span className="font-medium text-foreground">{Math.round((totalInterest / totalPayment) * 100)}%</span>
                   </div>
-                  <div className="w-full bg-secondary rounded-full h-2 overflow-hidden">
+                  <div className="w-full bg-secondary rounded-none h-2 overflow-hidden">
                     <div 
-                      className="bg-accent h-full rounded-full" 
+                      className="bg-accent h-full rounded-none" 
                       style={{width: `${(totalInterest / totalPayment) * 100}%`}}
                     ></div>
                   </div>
                 </div>
               </div>
             </div>
+
+            <RecommendationWidget />
           </div>
         ) : (
-          <div className="h-full flex flex-col items-center justify-center text-center p-12 bg-secondary/20 rounded-xl border border-dashed border-border">
-            <div className="bg-background p-4 rounded-full mb-4 shadow-sm">
+          <div className="h-full flex flex-col items-center justify-center text-center p-12 bg-secondary/20 rounded-none border border-dashed border-border">
+            <div className="bg-background p-4 rounded-none mb-4 shadow-none">
               <Calculator className="h-8 w-8 text-muted-foreground" />
             </div>
             <h3 className="text-lg font-bold text-foreground mb-2">Enter Loan Details</h3>

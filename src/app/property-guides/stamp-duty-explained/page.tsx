@@ -15,7 +15,7 @@ export default function StampDutyGuide() {
           Back to Guides
         </Link>
 
-        <article className="bg-white rounded-xl shadow-sm border border-border overflow-hidden">
+        <article className="bg-white rounded-none shadow-none border border-border overflow-hidden">
           {/* Header */}
           <header className="p-8 md:p-12 border-b border-border bg-secondary/10">
             <div className="flex items-center gap-4 text-sm font-medium text-muted-foreground mb-6">
@@ -59,7 +59,7 @@ export default function StampDutyGuide() {
             </ul>
 
             <h3>Current Rates in Major States (Approx.)</h3>
-            <div className="not-prose overflow-x-auto my-8 border border-border rounded-xl">
+            <div className="not-prose overflow-x-auto my-8 border border-border rounded-none">
               <table className="w-full text-left border-collapse">
                 <thead>
                   <tr className="bg-secondary/30 border-b border-border">
@@ -98,10 +98,10 @@ export default function StampDutyGuide() {
               Under <strong>Section 80C</strong> of the Income Tax Act, you can claim a deduction of up to ₹1.5 Lakhs for stamp duty and registration charges paid during the purchase of a new home.
             </p>
 
-            <div className="bg-secondary/30 border border-secondary rounded-xl p-8 my-10 not-prose">
+            <div className="bg-secondary/30 border border-secondary rounded-none p-8 my-10 not-prose">
               <h4 className="text-xl font-heading font-bold text-foreground mb-3">Check your exact liability</h4>
               <p className="text-muted-foreground mb-6 max-w-2xl">Calculate the exact stamp duty and registration fee for your state and budget.</p>
-              <Link href="/tools/stamp-duty-calculator" className="inline-flex items-center justify-center font-medium bg-primary text-primary-foreground px-6 py-3 rounded-lg hover:bg-primary/90 transition-colors shadow-sm">
+              <Link href="/tools/stamp-duty-calculator" className="inline-flex items-center justify-center font-medium bg-primary text-primary-foreground px-6 py-3 rounded-none hover:bg-primary/90 transition-colors shadow-none">
                 Calculate Charges
               </Link>
             </div>

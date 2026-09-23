@@ -1,38 +1,61 @@
 "use client";
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { Calculator, Package, CheckCircle, Info, Layers, MapPin, IndianRupee, Loader2 } from 'lucide-react';
 import { CalculatorShell, CalculatorInputs, CalculatorResults } from './calculator/CalculatorShell';
 import { ResultCard } from './calculator/ResultCard';
 import { Input } from './ui/Input';
 import { Select } from './ui/Select';
-import constructionData from '../data/constructionData.json';
+import { calculateMaterials as calculateMaterialsLogic } from '../lib/calculators/materials';
+import { useSession } from '@/components/SessionProvider';
+import RecommendationWidget from './RecommendationWidget';
 
 interface ConstructionMaterialCalculatorProps {
   // Empty interface or add props if needed in future
 }
 
 const ConstructionMaterialCalculator: React.FC<ConstructionMaterialCalculatorProps> = () => {
+  const { sessionId } = useSession();
   const [area, setArea] = useState<string>('');
   const [city, setCity] = useState<string>('');
   const [materials, setMaterials] = useState<any>(null);
   const [isLoading, setIsLoading] = useState(false);
   const [materialPrices, setMaterialPrices] = useState<any>(null);
+  const [cities, setCities] = useState<any[]>([]);
+  const [isCitiesLoading, setIsCitiesLoading] = useState(true);
+  const logTimeoutRef = useRef<NodeJS.Timeout | null>(null);
+
+  useEffect(() => {
+    const fetchCities = async () => {
+      try {
+        const res = await fetch('/api/construction-cost', { next: { revalidate: 300 } } as any);
+        if (res.ok) {
+          const data = await res.json();
+          setCities(data.cities ? data.cities.sort((a: any, b: any) => a.city.localeCompare(b.city)) : []);
+        }
+      } catch (error) {
+        console.error("Failed to fetch construction data", error);
+      } finally {
+        setIsCitiesLoading(false);
+      }
+    };
+    fetchCities();
+  }, []);
 
   // Fetch material prices when city changes
   useEffect(() => {
     const fetchPrices = async () => {
-      if (!city) {
+      if (!city || !cities.length) {
         setMaterialPrices(null);
         return;
       }
 
-      const cityData = constructionData.cities.find(c => c.city === city);
+      const cityData = cities.find(c => c.city === city);
       if (!cityData) return;
 
       setIsLoading(true);
       try {
-        const res = await fetch(`/api/material-prices/${encodeURIComponent(cityData.state)}`);
+        const res = await fetch(`/api/material-prices/${encodeURIComponent(cityData.state)}`, { next: { revalidate: 300 } } as any);
         if (res.ok) {
           const data = await res.json();
           setMaterialPrices(data);
@@ -49,54 +72,22 @@ const ConstructionMaterialCalculator: React.FC<ConstructionMaterialCalculatorPro
     };
 
     fetchPrices();
-  }, [city]);
+  }, [city, cities]);
 
   // Standard material consumption per 1000 sq ft (approximate)
   const calculateMaterials = () => {
     const areaVal = parseFloat(area);
     if (!isNaN(areaVal) && areaVal > 0) {
-      // Base factors per sq ft
-      const cement = areaVal * 0.4; // bags
-      const sand = areaVal * 0.816; // cubic ft
-      const aggregate = areaVal * 0.608; // cubic ft
-      const steel = areaVal * 4; // kg
-      const bricks = areaVal * 8; // pieces
-      const flooring = areaVal * 1.3; // sq ft (including wastage)
-      const paint = areaVal * 0.18; // litres
-
-      // Cost Calculation Logic
-      let costs: any = {};
       let stateName = '';
-
-      if (city) {
-        const cityData = constructionData.cities.find(c => c.city === city);
+      if (city && cities.length) {
+        const cityData = cities.find(c => c.city === city);
         if (cityData) {
           stateName = cityData.state;
-          
-          if (materialPrices && materialPrices.state === stateName) {
-             costs = {
-               cement: Math.ceil(cement) * materialPrices.cement_bag,
-               steel: Math.ceil(steel) * materialPrices.steel_per_kg,
-               sand: Math.ceil(sand * (materialPrices.sand_per_ton / 20)), // Approx 20 cft per ton
-               // Estimate others based on ratios if not provided
-               aggregate: Math.ceil(aggregate * (materialPrices.sand_per_ton / 25)), // Usually cheaper than sand
-               bricks: Math.ceil(bricks * (materialPrices.brick_per_1000 ? materialPrices.brick_per_1000 / 1000 : 8)), 
-               paint: Math.ceil(paint * 250), // Approx 200-300 rs per litre
-             };
-          }
         }
       }
 
-      setMaterials({
-        cement: { qty: Math.ceil(cement), cost: costs.cement || 0 },
-        sand: { qty: Math.ceil(sand), cost: costs.sand || 0 },
-        aggregate: { qty: Math.ceil(aggregate), cost: costs.aggregate || 0 },
-        steel: { qty: Math.ceil(steel), cost: costs.steel || 0 },
-        bricks: { qty: Math.ceil(bricks), cost: costs.bricks || 0 },
-        flooring: { qty: Math.ceil(flooring), cost: 0 }, // No cost data yet
-        paint: { qty: Math.ceil(paint), cost: costs.paint || 0 },
-        state: stateName
-      });
+      const result = calculateMaterialsLogic(areaVal, stateName, materialPrices);
+      setMaterials(result);
     } else {
       setMaterials(null);
     }
@@ -104,9 +95,33 @@ const ConstructionMaterialCalculator: React.FC<ConstructionMaterialCalculatorPro
 
   useEffect(() => {
     calculateMaterials();
-  }, [area, city, materialPrices]);
+  }, [area, city, materialPrices, cities]);
 
-  const cities = constructionData.cities.sort((a, b) => a.city.localeCompare(b.city));
+  useEffect(() => {
+    if (materials && sessionId) {
+      if (logTimeoutRef.current) clearTimeout(logTimeoutRef.current);
+      logTimeoutRef.current = setTimeout(() => {
+        fetch('/api/log/calculation', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            session_id: sessionId,
+            type: 'material',
+            input_json: { area, city, materialPrices },
+            result_json: materials
+          })
+        }).catch(err => console.error('Silent log error', err));
+
+        // Intelligence Layer: Track calculator usage
+        import('@/lib/intelligence').then(({ trackFunnelStep }) => {
+          trackFunnelStep(sessionId, 'calculator_used', { type: 'material' });
+        });
+      }, 1000);
+    }
+    return () => {
+      if (logTimeoutRef.current) clearTimeout(logTimeoutRef.current);
+    };
+  }, [materials, sessionId, area, city, materialPrices]);
 
   return (
     <CalculatorShell
@@ -120,8 +135,9 @@ const ConstructionMaterialCalculator: React.FC<ConstructionMaterialCalculatorPro
           icon={<MapPin className="h-5 w-5" />}
           value={city}
           onChange={(e) => setCity(e.target.value)}
+          disabled={isCitiesLoading}
           options={[
-            { value: "", label: "Select your city" },
+            { value: "", label: isCitiesLoading ? "Loading cities..." : "Select your city" },
             ...cities.map(c => ({ value: c.city, label: c.city, subtext: c.state }))
           ]}
         />
@@ -137,7 +153,7 @@ const ConstructionMaterialCalculator: React.FC<ConstructionMaterialCalculatorPro
           min={1}
         />
         
-        <div className="bg-blue-50 border border-blue-100 rounded-xl p-4 flex gap-3 mt-4">
+        <div className="bg-blue-50 border border-blue-100 rounded-none p-4 flex gap-3 mt-4">
           <Info className="h-5 w-5 text-blue-500 shrink-0 mt-0.5" />
           <p className="text-sm text-blue-800 leading-relaxed">
             <strong>Note:</strong> These estimates are for standard residential construction (Ground Floor) using RCC frame structure. 
@@ -160,7 +176,7 @@ const ConstructionMaterialCalculator: React.FC<ConstructionMaterialCalculatorPro
                 <h3 className="font-heading font-bold text-foreground">Required Materials</h3>
               </div>
               {materials.state && (
-                <span className="text-xs bg-green-100 text-green-700 px-2 py-1 rounded-full font-medium">
+                <span className="text-xs bg-green-100 text-green-700 px-2 py-1 rounded-none font-medium">
                   Prices for {materials.state}
                 </span>
               )}
@@ -208,17 +224,19 @@ const ConstructionMaterialCalculator: React.FC<ConstructionMaterialCalculatorPro
             </div>
 
             {materials.state && materialPrices && (
-              <div className="mt-4 p-3 bg-yellow-50 border border-yellow-100 rounded-lg text-xs text-yellow-800 flex items-start gap-2">
+              <div className="mt-4 p-3 bg-yellow-50 border border-yellow-100 rounded-none text-xs text-yellow-800 flex items-start gap-2">
                  <IndianRupee className="h-4 w-4 shrink-0 mt-0.5" />
                  <p>
                    Cost estimates are approximate based on {materials.state} state averages (Cement: ₹{materialPrices.cement_bag}/bag, Steel: ₹{materialPrices.steel_per_kg}/kg). Actual market rates may vary.
                  </p>
               </div>
             )}
+
+            <RecommendationWidget />
           </div>
         ) : (
-          <div className="h-full flex flex-col items-center justify-center text-center p-12 bg-secondary/20 rounded-xl border border-dashed border-border">
-            <div className="bg-background p-4 rounded-full mb-4 shadow-sm">
+          <div className="h-full flex flex-col items-center justify-center text-center p-12 bg-secondary/20 rounded-none border border-dashed border-border">
+            <div className="bg-background p-4 rounded-none mb-4 shadow-none">
               <Package className="h-8 w-8 text-muted-foreground" />
             </div>
             <h3 className="text-lg font-bold text-foreground mb-2">Enter Details to Estimate</h3>

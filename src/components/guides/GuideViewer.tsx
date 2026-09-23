@@ -77,7 +77,7 @@ export default function GuideViewer({ guide, content, toc }: GuideViewerProps) {
             className="max-w-4xl"
           >
             <div className="flex flex-wrap items-center gap-4 text-sm font-medium mb-6">
-              <span className={cn("flex items-center gap-1.5 px-3 py-1 rounded-full border shadow-sm", categoryColor)}>
+              <span className={cn("flex items-center gap-1.5 px-3 py-1 rounded-none border shadow-none", categoryColor)}>
                 <Tag className="h-3.5 w-3.5" /> {guide.category}
               </span>
               <span className="flex items-center gap-1.5 text-muted-foreground">
@@ -107,7 +107,7 @@ export default function GuideViewer({ guide, content, toc }: GuideViewerProps) {
             <div className="sticky top-24 space-y-8">
               {/* TOC */}
               {toc.length > 0 && (
-                <div className="bg-card rounded-xl border border-border p-6 shadow-sm">
+                <div className="bg-card rounded-none border border-border p-6 shadow-none">
                   <h3 className="font-heading font-bold text-foreground mb-4 text-sm uppercase tracking-wider">In this guide</h3>
                   <nav className="space-y-1">
                     {toc.map((item) => (
@@ -115,7 +115,7 @@ export default function GuideViewer({ guide, content, toc }: GuideViewerProps) {
                         key={item.id}
                         href={`#${item.id}`}
                         className={cn(
-                          "block text-sm py-1.5 px-3 rounded-md transition-colors border-l-2",
+                          "block text-sm py-1.5 px-3 rounded-none transition-colors border-l-2",
                           activeId === item.id
                             ? "border-primary text-primary font-medium bg-primary/5"
                             : "border-transparent text-muted-foreground hover:text-foreground hover:bg-secondary/50"
@@ -130,13 +130,13 @@ export default function GuideViewer({ guide, content, toc }: GuideViewerProps) {
               )}
 
               {/* Share Tools */}
-              <div className="bg-card rounded-xl border border-border p-6 shadow-sm">
+              <div className="bg-card rounded-none border border-border p-6 shadow-none">
                 <h3 className="font-heading font-bold text-foreground mb-4 text-sm uppercase tracking-wider">Share</h3>
                 <div className="flex gap-2">
-                  <button className="p-2 rounded-lg hover:bg-secondary text-muted-foreground hover:text-foreground transition-colors" title="Share">
+                  <button className="p-2 rounded-none hover:bg-secondary text-muted-foreground hover:text-foreground transition-colors" title="Share">
                     <Share2 className="h-5 w-5" />
                   </button>
-                  <button className="p-2 rounded-lg hover:bg-secondary text-muted-foreground hover:text-foreground transition-colors" title="Print">
+                  <button className="p-2 rounded-none hover:bg-secondary text-muted-foreground hover:text-foreground transition-colors" title="Print">
                     <Printer className="h-5 w-5" />
                   </button>
                 </div>
@@ -146,7 +146,7 @@ export default function GuideViewer({ guide, content, toc }: GuideViewerProps) {
 
           {/* Main Content */}
           <main className="lg:w-3/4 min-w-0">
-            <article className="bg-card rounded-xl border border-border shadow-sm p-8 md:p-12 overflow-hidden">
+            <article className="bg-card rounded-none border border-border shadow-none p-8 md:p-12 overflow-hidden">
               <div 
                 className="prose prose-lg max-w-none 
                   prose-headings:font-heading prose-headings:font-bold prose-headings:text-foreground prose-headings:scroll-mt-24
@@ -166,16 +166,16 @@ export default function GuideViewer({ guide, content, toc }: GuideViewerProps) {
 
               {/* Engagement Section */}
               <div className="mt-16 pt-8 border-t border-border">
-                <div className="flex flex-col sm:flex-row items-center justify-between gap-6 bg-secondary/20 p-6 rounded-xl border border-border">
+                <div className="flex flex-col sm:flex-row items-center justify-between gap-6 bg-secondary/20 p-6 rounded-none border border-border">
                   <div>
                     <h4 className="font-heading font-bold text-foreground mb-1">Was this guide helpful?</h4>
                     <p className="text-sm text-muted-foreground">Your feedback helps us improve.</p>
                   </div>
                   <div className="flex gap-4">
-                    <button className="flex items-center gap-2 px-4 py-2 bg-white border border-border rounded-lg hover:bg-secondary hover:text-foreground text-muted-foreground transition-colors shadow-sm">
+                    <button className="flex items-center gap-2 px-4 py-2 bg-white border border-border rounded-none hover:bg-secondary hover:text-foreground text-muted-foreground transition-colors shadow-none">
                       <ThumbsUp className="h-4 w-4" /> Yes
                     </button>
-                    <button className="flex items-center gap-2 px-4 py-2 bg-white border border-border rounded-lg hover:bg-secondary hover:text-foreground text-muted-foreground transition-colors shadow-sm">
+                    <button className="flex items-center gap-2 px-4 py-2 bg-white border border-border rounded-none hover:bg-secondary hover:text-foreground text-muted-foreground transition-colors shadow-none">
                       <ThumbsDown className="h-4 w-4" /> No
                     </button>
                   </div>
@@ -184,8 +184,8 @@ export default function GuideViewer({ guide, content, toc }: GuideViewerProps) {
             </article>
 
             {/* Related Tools Footer */}
-            <div className="mt-12 bg-primary text-primary-foreground rounded-xl p-8 md:p-12 shadow-lg shadow-primary/20 relative overflow-hidden">
-              <div className="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+            <div className="mt-12 bg-primary text-primary-foreground rounded-none p-8 md:p-12 shadow-none shadow-primary/20 relative overflow-hidden">
+              <div className="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-none blur-3xl -translate-y-1/2 translate-x-1/2"></div>
               
               <div className="relative z-10">
                 <h3 className="text-2xl font-heading font-bold mb-4">Ready to take the next step?</h3>
@@ -193,10 +193,10 @@ export default function GuideViewer({ guide, content, toc }: GuideViewerProps) {
                   Use our specialized calculators to estimate costs, taxes, and loan eligibility based on the insights from this guide.
                 </p>
                 <div className="flex flex-wrap gap-4">
-                  <Link href="/tools/construction-cost-calculator" className="bg-white text-primary font-medium py-3 px-6 rounded-lg shadow-sm hover:bg-white/90 active:scale-[0.98] transition-all flex items-center gap-2">
+                  <Link href="/tools/construction-cost-calculator" className="bg-white text-primary font-medium py-3 px-6 rounded-none shadow-none hover:bg-white/90 active:scale-[0.98] transition-all flex items-center gap-2">
                     Construction Cost Calculator <ArrowRight className="h-4 w-4" />
                   </Link>
-                  <Link href="/tools/stamp-duty-calculator" className="bg-primary-foreground/10 text-white border border-white/20 font-medium py-3 px-6 rounded-lg hover:bg-white/10 active:scale-[0.98] transition-all flex items-center gap-2">
+                  <Link href="/tools/stamp-duty-calculator" className="bg-primary-foreground/10 text-white border border-white/20 font-medium py-3 px-6 rounded-none hover:bg-white/10 active:scale-[0.98] transition-all flex items-center gap-2">
                     Stamp Duty Calculator
                   </Link>
                 </div>

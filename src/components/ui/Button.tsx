@@ -16,22 +16,22 @@ export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 const Button = forwardRef<HTMLButtonElement, ButtonProps>(
   ({ className, variant = 'primary', size = 'md', isLoading, children, disabled, ...props }, ref) => {
     const variants = {
-      primary: "bg-primary text-primary-foreground shadow-sm hover:bg-primary/90 active:scale-[0.98] ring-offset-2 focus-visible:ring-2 focus-visible:ring-primary",
-      secondary: "bg-secondary text-secondary-foreground shadow-sm hover:bg-secondary/80 active:scale-[0.98] ring-offset-2 focus-visible:ring-2 focus-visible:ring-secondary",
-      outline: "bg-background text-foreground border border-input hover:bg-accent hover:text-accent-foreground active:scale-[0.98] ring-offset-2 focus-visible:ring-2 focus-visible:ring-primary",
-      ghost: "bg-transparent text-foreground hover:bg-accent hover:text-accent-foreground active:scale-[0.98] ring-offset-2 focus-visible:ring-2 focus-visible:ring-primary",
+      primary: "bg-primary text-primary-foreground hover:bg-primary/90 active:bg-primary/80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary",
+      secondary: "bg-secondary text-secondary-foreground hover:bg-secondary/80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary",
+      outline: "bg-background text-foreground border-2 border-foreground/40 hover:bg-primary hover:text-primary-foreground hover:border-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary",
+      ghost: "bg-transparent text-foreground hover:bg-foreground/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary",
     };
 
     const sizes = {
-      sm: "h-9 px-4 text-sm rounded-md",
-      md: "h-11 px-6 text-base rounded-md",
-      lg: "h-14 px-8 text-lg rounded-md",
+      sm: "h-9 px-4 text-sm",
+      md: "h-11 px-6 text-base",
+      lg: "h-14 px-8 text-lg",
     };
 
     return (
       <button
         className={cn(
-          "inline-flex items-center justify-center font-medium transition-all duration-200 select-none disabled:opacity-50 disabled:pointer-events-none",
+          "inline-flex items-center justify-start font-bold transition-all duration-200 select-none disabled:opacity-50 disabled:pointer-events-none rounded-none",
           variants[variant],
           sizes[size],
           className

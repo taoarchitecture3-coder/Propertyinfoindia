@@ -1,0 +1,32 @@
+﻿[93m[4mUnused files[24m[39m (14)
+next-env.d.ts                               
+src/components/Empty.tsx                    
+src/lib/cache.ts                            
+src/utils/generatePages.ts                  
+src/utils/pdfGenerator.ts                   
+src/hooks/useAnalytics.ts                   
+src/hooks/useTheme.ts                       
+src/components/calculator/CalculatorForm.tsx
+src/components/calculator/index.tsx         
+src/components/calculator/ResultsPanel.tsx  
+src/components/calculator/types.ts          
+src/components/ui/Card.tsx                  
+src/components/ui/Switch.tsx                
+src/lib/calculators/emi.ts                  
+[93m[4mUnused dependencies[24m[39m (1)
+dotenv  package.json:15:6
+[93m[4mUnused devDependencies[24m[39m (2)
+@types/uuid                     package.json:35:6
+babel-plugin-react-dev-locator  package.json:37:6
+[93m[4mUnused exports[24m[39m (4)
+getGuide                     function  src/data/guidesData.ts:705:17
+USE_NORMALIZED_DB                      src/lib/data-layer.ts:6:14   
+getCityData                            src/data/cityData.ts:101:14  
+getNationalAverageStampDuty            src/data/stampDuty.ts:331:14 
+[93m[4mUnused exported types[24m[39m (6)
+ButtonProps            interface  src/components/ui/Button.tsx:10:18          
+InputProps             interface  src/components/ui/Input.tsx:9:18            
+SelectProps            interface  src/components/ui/Select.tsx:13:18          
+CityConstructionData   interface  src/data/cityData.ts:1:18                   
+StampDutyRate          interface  src/data/stampDuty.ts:1:18                  
+SearchableSelectProps  interface  src/components/ui/SearchableSelect.tsx:13:18

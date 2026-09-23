@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Master Prompt — Modernist UI Direction</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap">
+<script src="./doc-page.js"></script>
+<style>
+doc-page:not(:defined){visibility:hidden}
+* { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body{font-family:"Archivo",system-ui,sans-serif;color:#201e1d}
+h1,h2,h3{font-family:"Archivo",system-ui,sans-serif;font-weight:800;letter-spacing:-0.01em;margin:0 0 8px;break-after:avoid}
+h1{font-size:30px;color:#201e1d}
+h2{font-size:19px;color:#ec3013;margin-top:28px;padding-top:16px;border-top:2px solid rgba(32,30,29,0.4)}
+h3{font-size:14px;text-transform:uppercase;letter-spacing:0.06em;margin-top:16px}
+p{font-size:13px;line-height:1.65;margin:0 0 10px;color:rgba(32,30,29,0.85)}
+ul,ol{margin:0 0 12px;padding-left:20px}
+li{font-size:13px;line-height:1.65;margin-bottom:4px;color:rgba(32,30,29,0.85)}
+code{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:0.92em;background:#eae9e9;padding:1px 5px}
+.subtitle{font-size:13px;color:rgba(32,30,29,0.6);margin:0 0 4px}
+.check{margin:0 0 5px;font-size:13px;line-height:1.6;color:rgba(32,30,29,0.85);break-inside:avoid}
+.check input{margin-right:8px}
+.tokline{font-size:12.5px;margin:0 0 4px}
+</style>
+</head>
+<body>
+<doc-page margin="0.75in">
+
+<p class="subtitle">Master prompt — paste in full when briefing any AI or developer on a new screen</p>
+<h1>Modernist UI Direction — PropertyInfoIndia</h1>
+<p>This fixes the visual system so every new screen matches what already exists. Section 7 is a QC gate — run it before calling any screen "done."</p>
+
+<h2>1. Identity</h2>
+<p>Flat, architectural, editorial. Near-mono red-on-white, built entirely on a visible ruled grid. This is the opposite of a generic AI/SaaS template — no gradients, no soft drop-shadow cards, no rounded pill buttons, no bouncy micro-animations, no floating blob art. Structure comes from alignment and 2px rules, not color or shadow.</p>
+<p>Think: a Swiss transit timetable, a newspaper masthead, a ledger book — not a startup landing page.</p>
+
+<h2>2. Tokens (never invent new ones)</h2>
+<h3>Color</h3>
+<p class="tokline">Background <code>#f3f2f2</code> · Surface <code>#eae9e9</code> · Text <code>#201e1d</code> · Accent <code>#ec3013</code></p>
+<p class="tokline">Divider: <code>color-mix(in srgb, #201e1d 40%, transparent)</code> — 2px on major seams, 1px on minor rows</p>
+<ul>
+<li>Tonal ramps run 100–900 for neutral and accent — use 100–300 for tints, 500 as base, 700–900 for text-on-tint / pressed states</li>
+<li>Accent is spent sparingly: primary actions, small emphasis, numbered markers, and exactly one "poster" moment per page (a full red banner with reversed type)</li>
+</ul>
+<h3>Type</h3>
+<ul>
+<li>Archivo for everything, heading weight 800</li>
+<li>Headings flush left, never centered (except narrow wizard-style forms), tight letter-spacing (-0.015 to -0.02em) on display sizes</li>
+<li>Body text 15–17px, line-height ≈1.6</li>
+</ul>
+<h3>Shape &amp; spacing</h3>
+<ul>
+<li>Radius is always 0 — no exceptions</li>
+<li>No box-shadow "floating card" treatment — flat surfaces or ruled dividers only</li>
+<li>Built on a 28px leading unit (14px half-step) — section padding and gaps are multiples of this</li>
+<li>Page gutter: <code>clamp(20px, 5vw, 72px)</code>, content capped at 1200px</li>
+</ul>
+
+<h2>3. Layout vocabulary — reuse these, don't invent new ones per page</h2>
+<ul>
+<li><strong>Masthead nav</strong>: wordmark + edition line + Start button on row one; a second ruled row of numbered folio links (<code>01 Cities &amp; Rates</code>, <code>02 Tools</code>, <code>03 Guides</code>, <code>04 Templates</code>, <code>05 Plan</code>) instead of a normal navbar</li>
+<li><strong>Ledger rows</strong>: any list (cities, rates, search results, table data) is ruled rows in a grid, not shadowed cards. Small-caps muted header row, 2px rule below it, 1px rules between rows, subtle tint on hover</li>
+<li><strong>Ledger-tab panels</strong>: tools/calculators use a vertical numbered tab list (like index cards) beside a fields / result two-column layout — not horizontal pill tabs</li>
+<li><strong>Numbered feature rows</strong>: 3–4 step "how it works" content is a ruled row per step — number + red 10px square marker, title, copy — not icon-in-rounded-box cards</li>
+<li><strong>Footnotes</strong>: cited stats get a small superscript number linking to a footnote block near the footer — an editorial credibility device</li>
+<li><strong>Poster close</strong>: one full-bleed accent-red section per page maximum, reversed type, ghost button outlined in the background color</li>
+<li><strong>Photography</strong>: always wrapped so it prints grayscale (<code>filter: grayscale(1) contrast(1.08)</code>) — never colorized</li>
+</ul>
+
+<h2>4. Components</h2>
+<ul>
+<li>Buttons: primary (solid accent fill), secondary (outlined), ghost (text only). Labels always flush left, never centered, even in wide/full-width buttons</li>
+<li>Forms: labeled fields with native inputs, a segmented control for 2–3 choices, radio buttons for longer lists — no custom-styled fakes</li>
+<li>Tags: small flat labels for category/status, never a colored pill with a shadow</li>
+</ul>
+
+<h2>5. Site architecture — the 9 pages</h2>
+<p>This system is proven across a full site, not one screen. Every new page slots into this map instead of inventing a new section of the product.</p>
+<ul>
+<li><strong>Homepage</strong> — hero with live rate strip, numbered feature rows, tools teaser, cities teaser, poster close</li>
+<li><strong>Tools hub</strong> — ledger grid of every calculator/tool as ruled rows, grouped by category</li>
+<li><strong>Construction Cost Calculator</strong> — ledger-tab panel: vertical numbered tabs (Basic / Materials / Labour / Extras) beside a live fields+result column</li>
+<li><strong>Cities listing</strong> — searchable ledger table of cities with live filter, sortable rate columns</li>
+<li><strong>City detail (e.g. Pune)</strong> — rates board for that city, locality breakdown rows, related guides</li>
+<li><strong>Property guides</strong> — filterable ledger list of articles (category + read-time filters), grayscale thumbnails</li>
+<li><strong>Guide article</strong> — long-form editorial body, footnoted stats, pull quotes as ruled blocks, related-guides rail</li>
+<li><strong>Legal templates</strong> — ledger grid of downloadable templates with tags (state applicability, doc type)</li>
+<li><strong>Template detail</strong> — document preview + clause list as ruled rows, download/poster CTA</li>
+<li><strong>Start planner</strong> — 4-step wizard, one ruled step per screen, segmented/radio choices, progress as folio-style step numbers (01–04), not a progress bar</li>
+</ul>
+<p>Routes hang off the masthead's five folios: <code>01 Cities &amp; Rates</code>, <code>02 Tools</code>, <code>03 Guides</code>, <code>04 Templates</code>, <code>05 Plan</code>. A new page belongs under one of these five — do not add a sixth top-level folio without deliberate reason.</p>
+
+<h2>6. Global chrome — nav &amp; footer (identical on every page)</h2>
+<h3>Masthead nav</h3>
+<ul>
+<li>Row 1: wordmark (<code>PropertyInfo</code> + accent-colored suffix), an edition line (<code>Edition — Updated Weekly</code> / city-count stat), and a <code>btn btn-primary</code> "Start Now" — all baseline-aligned, never centered</li>
+<li>Row 2 (deeper pages may omit if the folio bar is redundant with breadcrumbs): the five numbered folio links in fixed order, ruled below with a 2px divider</li>
+<li>Wordmark always links home; edition line is a status fact, not decoration — keep it truthful ("Updated Weekly", "50 Cities Tracked")</li>
+</ul>
+<h3>Footer</h3>
+<ul>
+<li>2px divider above the footer content, max-width 1200px, same gutter as the page body</li>
+<li>Homepage/long pages: footnote block (superscript citations resolved) sits above the legal line, separated by its own 1px rule</li>
+<li>Legal line is constant on every page: <code>© 2026 PropertyInfo India. Illustrative &lt;rates/calculators/figures&gt; — verify figures with a licensed professional before acting.</code> — swap only the italicized noun for page context</li>
+<li>No footer nav columns beyond this — the masthead folios are the only site nav; don't duplicate a link list in the footer</li>
+</ul>
+
+<h2>7. Tone of copy</h2>
+<p>Direct, specific, numerate. Prefer a real number over a vague claim ("50+ cities priced" not "trusted nationwide"). Short declarative headlines, no exclamation marks, no "revolutionize / unlock / empower" SaaS language.</p>
+
+<h2>8. Hard "don't" list</h2>
+<ul>
+<li>No gradients, no blurred glow effects behind elements</li>
+<li>No rounded corners anywhere</li>
+<li>No soft ambient box-shadows on cards</li>
+<li>No pulsing/bouncing decoration except one small restrained "live" indicator dot, and only when it's a genuine status signal</li>
+<li>No centered hero copy or centered button labels</li>
+<li>No emoji</li>
+<li>No stock-icon-in-colored-circle pattern repeated as the default way to illustrate a list</li>
+</ul>
+
+<h2>9. Quality-check gate — run before marking any screen done</h2>
+
+<h3>Visual conformance</h3>
+<p class="check"><input type="checkbox" disabled>Every color is one of the tokens above — no ad-hoc hex values</p>
+<p class="check"><input type="checkbox" disabled>Zero border-radius anywhere in the screen (buttons, inputs, images, cards)</p>
+<p class="check"><input type="checkbox" disabled>No box-shadow used for elevation on flat surfaces; dividers/rules define structure instead</p>
+<p class="check"><input type="checkbox" disabled>Accent red appears with intent (primary action, marker, one poster moment) — not scattered decoratively</p>
+<p class="check"><input type="checkbox" disabled>Headings and button labels are flush left, not centered</p>
+<p class="check"><input type="checkbox" disabled>Photography (if any) is wrapped in the grayscale treatment</p>
+
+<h3>Structure &amp; rhythm</h3>
+<p class="check"><input type="checkbox" disabled>Section vertical padding follows the 28px rhythm (multiples of 28px/14px), not arbitrary numbers</p>
+<p class="check"><input type="checkbox" disabled>Page content is capped at 1200px; gutter uses the <code>clamp(20px,5vw,72px)</code> pattern</p>
+<p class="check"><input type="checkbox" disabled>Major section seams use a 2px rule; minor row seams use 1px</p>
+
+<h3>Interaction &amp; states</h3>
+<p class="check"><input type="checkbox" disabled>Every interactive element has a themed hover/pressed state (accent ramp), never the browser default</p>
+<p class="check"><input type="checkbox" disabled><code>:focus-visible</code> shows the 2px accent outline — never left as default blue</p>
+<p class="check"><input type="checkbox" disabled>Disabled states drop to ~45% opacity, not just a color swap</p>
+<p class="check"><input type="checkbox" disabled>Any added motion is purposeful (feedback, spatial continuity, or a rare delight moment) — check it against: frequency → purpose → duration → does it help</p>
+
+<h3>Content</h3>
+<p class="check"><input type="checkbox" disabled>No placeholder/lorem-ipsum copy — every number and claim is real data or clearly framed as illustrative</p>
+<p class="check"><input type="checkbox" disabled>Nav, footer, and page chrome match every other page in the product exactly (same folio order, same footer columns)</p>
+<p class="check"><input type="checkbox" disabled>Page slots under one of the five folios (Cities &amp; Rates / Tools / Guides / Templates / Plan) — no ad-hoc sixth nav section</p>
+<p class="check"><input type="checkbox" disabled>Headlines lead with a specific number or fact, not a vague claim</p>
+
+<h3>Accessibility</h3>
+<p class="check"><input type="checkbox" disabled>Text contrast passes WCAG AA (body text never uses the raw accent color — use the 700-step ramp for accent text on light ground)</p>
+<p class="check"><input type="checkbox" disabled>Touch targets are at least 44px tall</p>
+<p class="check"><input type="checkbox" disabled>Form fields have visible labels (not placeholder-only)</p>
+
+<h3>Technical</h3>
+<p class="check"><input type="checkbox" disabled>No console errors on load</p>
+<p class="check"><input type="checkbox" disabled>Page works down to mobile width without overlap (grids collapse via <code>auto-fit</code>/<code>minmax</code>, not fixed columns)</p>
+<p class="check"><input type="checkbox" disabled>Interactive widgets (search, filters, calculators) actually compute/filter live, not just look interactive</p>
+
+</doc-page>
+</body>
+</html>

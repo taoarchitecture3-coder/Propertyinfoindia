@@ -76,8 +76,8 @@ export default function ResourceHubPage() {
           {categories.map((cat) => {
             const Icon = cat.icon;
             return (
-              <div key={cat.id} className="bg-card p-6 rounded-xl shadow-sm border border-border hover:shadow-md hover:border-primary/20 transition-all cursor-pointer group ring-offset-2 focus-visible:ring-2 focus-visible:ring-primary">
-                <div className={`w-12 h-12 rounded-lg flex items-center justify-center mb-4 ${cat.color} bg-opacity-10`}>
+              <div key={cat.id} className="bg-card p-6 rounded-none shadow-none border border-border hover:shadow-none hover:border-primary/20 transition-all cursor-pointer group ring-offset-2 focus-visible:ring-2 focus-visible:ring-primary">
+                <div className={`w-12 h-12 rounded-none flex items-center justify-center mb-4 ${cat.color} bg-opacity-10`}>
                   <Icon className="h-6 w-6" />
                 </div>
                 <h3 className="text-lg font-heading font-bold text-foreground mb-2 group-hover:text-primary transition-colors">{cat.name}</h3>
@@ -90,7 +90,7 @@ export default function ResourceHubPage() {
         <h2 className="text-2xl font-heading font-bold text-foreground mb-8">Recent Articles</h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {recentArticles.map((article) => (
-            <article key={article.id} className="bg-card rounded-2xl shadow-sm border border-border overflow-hidden hover:shadow-md hover:border-primary/20 transition-all flex flex-col group">
+            <article key={article.id} className="bg-card rounded-none shadow-none border border-border overflow-hidden hover:shadow-none hover:border-primary/20 transition-all flex flex-col group">
               <div className="h-48 bg-secondary w-full relative overflow-hidden">
                  {/* Placeholder for article image */}
                  <div className="absolute inset-0 flex items-center justify-center text-muted-foreground font-medium bg-secondary/50">

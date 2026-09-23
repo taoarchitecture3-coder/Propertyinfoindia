@@ -27,13 +27,13 @@ export default function RentalAgreementPage() {
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           <div className="lg:col-span-2">
-            <div className="bg-card rounded-xl shadow-sm border border-border p-8">
+            <div className="bg-card rounded-none shadow-none border border-border p-8">
               <h1 className="text-3xl font-heading font-bold text-foreground mb-4">Rental Agreement Template</h1>
               <p className="text-muted-foreground mb-8 leading-relaxed">
                 A legally valid rental agreement format for residential properties in India. This template covers security deposit, rent amount, maintenance charges, and notice period clauses.
               </p>
 
-              <div id="legal-content" className="bg-secondary/20 border border-border rounded-xl p-8 mb-8 font-serif text-sm text-foreground leading-relaxed shadow-inner h-96 overflow-y-auto">
+              <div id="legal-content" className="bg-secondary/20 border border-border rounded-none p-8 mb-8 font-serif text-sm text-foreground leading-relaxed shadow-inner h-96 overflow-y-auto">
                 <p className="text-center font-bold text-lg mb-6">RENTAL AGREEMENT</p>
                 <p className="mb-4">This Rental Agreement is made on this ______ day of _______________, 20__ at _________________ between:</p>
                 <p className="mb-4"><strong>LANDLORD:</strong> _________________________, s/o _________________________, residing at __________________________________________________________________ (hereinafter called the "LESSOR").</p>
@@ -79,7 +79,7 @@ export default function RentalAgreementPage() {
               </div>
             </div>
 
-            <div className="mt-8 bg-card rounded-xl shadow-sm border border-border p-8 prose prose-slate max-w-none prose-h3:text-foreground prose-strong:text-foreground prose-li:text-muted-foreground">
+            <div className="mt-8 bg-card rounded-none shadow-none border border-border p-8 prose prose-slate max-w-none prose-h3:text-foreground prose-strong:text-foreground prose-li:text-muted-foreground">
               <h3>How to use this template?</h3>
               <ol>
                 <li><strong>Download:</strong> Click the button above to get the editable Word file.</li>
@@ -92,7 +92,7 @@ export default function RentalAgreementPage() {
           </div>
 
           <div className="space-y-6">
-            <div className="bg-card rounded-xl shadow-sm border border-border p-6">
+            <div className="bg-card rounded-none shadow-none border border-border p-6">
               <h3 className="font-bold text-foreground mb-4 flex items-center gap-2 font-heading">
                 <FileText className="h-5 w-5 text-primary" />
                 Document Details
@@ -117,7 +117,7 @@ export default function RentalAgreementPage() {
               </ul>
             </div>
 
-            <div className="bg-blue-50/50 rounded-xl border border-blue-100 p-6">
+            <div className="bg-blue-50/50 rounded-none border border-blue-100 p-6">
               <div className="flex items-start gap-3 mb-3">
                 <Lock className="h-5 w-5 text-blue-600 mt-0.5" />
                 <h4 className="font-bold text-blue-900">Legal Disclaimer</h4>

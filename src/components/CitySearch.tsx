@@ -41,12 +41,12 @@ export default function CitySearch({ cities }: CitySearchProps) {
         <Input
           type="text"
           placeholder="Search for a city or state..."
-          className="pl-10 h-12 text-lg shadow-sm"
+          className="pl-10 h-12 text-lg shadow-none"
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
         />
         {searchQuery && filteredCities.length === 0 && (
-          <div className="absolute top-full mt-2 w-full p-4 bg-card border border-border rounded-lg shadow-lg text-center text-muted-foreground z-10">
+          <div className="absolute top-full mt-2 w-full p-4 bg-card border border-border rounded-none shadow-none text-center text-muted-foreground z-10">
             No cities found matching "{searchQuery}"
           </div>
         )}
@@ -57,9 +57,9 @@ export default function CitySearch({ cities }: CitySearchProps) {
           <Link
             key={`${cityData.city}-${cityData.state}`}
             href={`/cities/${cityData.city.toLowerCase()}`}
-            className="group bg-card p-6 rounded-xl shadow-sm border border-border hover:shadow-md hover:border-primary/20 transition-all flex items-center gap-4 ring-offset-2 focus-visible:ring-2 focus-visible:ring-primary"
+            className="group bg-card p-6 rounded-none shadow-none border border-border hover:shadow-none hover:border-primary/20 transition-all flex items-center gap-4 ring-offset-2 focus-visible:ring-2 focus-visible:ring-primary"
           >
-            <div className="bg-secondary w-16 h-16 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform shrink-0">
+            <div className="bg-secondary w-16 h-16 rounded-none flex items-center justify-center group-hover:scale-110 transition-transform shrink-0">
               <Home className="h-8 w-8 text-primary" />
             </div>
             <div className="flex-1 min-w-0">

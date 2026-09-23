@@ -701,7 +701,3 @@ export const guides: Guide[] = [
   }
 ];
 
-// Helper to get guide by slug
-export function getGuide(slug: string) {
-  return guides.find(g => g.slug === slug);
-}

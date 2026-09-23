@@ -1,21 +1,29 @@
-import constructionData from '@/data/constructionData.json';
+import { supabase } from '@/lib/supabase';
 import ConstructionCostCalculator from '@/components/ConstructionCostCalculator';
 import { notFound } from 'next/navigation';
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowLeft, Building2, MapPin, TrendingUp, Info } from 'lucide-react';
 
+import LeadCaptureForm from '@/components/LeadCaptureForm';
+
+export const revalidate = 86400;
+
 export async function generateStaticParams() {
-  return constructionData.cities.map((city) => ({
+  const { data: cities } = await supabase.from('construction_cost').select('city');
+  if (!cities) return [];
+  return cities.map((city) => ({
     city: city.city.toLowerCase(),
   }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ city: string }> }): Promise<Metadata> {
   const { city } = await params;
-  const cityData = constructionData.cities.find(
-    (c) => c.city.toLowerCase() === city.toLowerCase()
-  );
+  const { data: cityData } = await supabase
+    .from('construction_cost')
+    .select('city, state, cost_low, cost_avg, cost_high, labor_percent, material_percent, last_updated')
+    .ilike('city', city)
+    .single();
 
   if (!cityData) {
     return {
@@ -31,9 +39,11 @@ export async function generateMetadata({ params }: { params: Promise<{ city: str
 
 export default async function CityConstructionCostPage({ params }: { params: Promise<{ city: string }> }) {
   const { city } = await params;
-  const cityData = constructionData.cities.find(
-    (c) => c.city.toLowerCase() === city.toLowerCase()
-  );
+  const { data: cityData } = await supabase
+    .from('construction_cost')
+    .select('city, state, cost_low, cost_avg, cost_high, labor_percent, material_percent, last_updated')
+    .ilike('city', city)
+    .single();
 
   if (!cityData) {
     notFound();
@@ -50,14 +60,14 @@ export default async function CityConstructionCostPage({ params }: { params: Pro
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           {/* Main Content */}
           <div className="lg:col-span-2 space-y-8">
-            <div className="bg-card rounded-xl p-8 shadow-sm border border-border">
+            <div className="bg-card rounded-none p-8 shadow-none border border-border">
               <div className="flex items-center gap-3 mb-6">
-                <div className="bg-secondary p-3 rounded-xl">
+                <div className="bg-secondary p-3 rounded-none">
                   <Building2 className="h-8 w-8 text-primary" />
                 </div>
                 <div>
                   <h1 className="text-3xl font-heading font-bold text-foreground">Construction Cost in {cityData.city}</h1>
-                  <p className="text-muted-foreground">Updated {cityData.last_verified ? new Date(cityData.last_verified).toLocaleDateString('en-US', { month: 'long', year: 'numeric' }) : '2026'} • residential properties</p>
+                  <p className="text-muted-foreground">Updated {cityData.last_updated ? new Date(cityData.last_updated).toLocaleDateString('en-US', { month: 'long', year: 'numeric' }) : 'March 2026'} • residential properties</p>
                 </div>
               </div>
 
@@ -69,15 +79,15 @@ export default async function CityConstructionCostPage({ params }: { params: Pro
                 </p>
                 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 my-8 not-prose">
-                  <div className="bg-secondary/20 p-4 rounded-xl border border-border text-center">
+                  <div className="bg-secondary/20 p-4 rounded-none border border-border text-center">
                     <p className="text-xs text-muted-foreground uppercase font-semibold mb-1">Avg Rate</p>
-                    <p className="text-2xl font-bold text-foreground">₹{cityData.avg_cost}<span className="text-sm font-normal text-muted-foreground">/sq ft</span></p>
+                    <p className="text-2xl font-bold text-foreground">₹{cityData.cost_avg}<span className="text-sm font-normal text-muted-foreground">/sq ft</span></p>
                   </div>
-                  <div className="bg-secondary/20 p-4 rounded-xl border border-border text-center">
+                  <div className="bg-secondary/20 p-4 rounded-none border border-border text-center">
                     <p className="text-xs text-muted-foreground uppercase font-semibold mb-1">Labour</p>
                     <p className="text-2xl font-bold text-blue-600">{cityData.labor_percent}%</p>
                   </div>
-                  <div className="bg-secondary/20 p-4 rounded-xl border border-border text-center">
+                  <div className="bg-secondary/20 p-4 rounded-none border border-border text-center">
                     <p className="text-xs text-muted-foreground uppercase font-semibold mb-1">Material</p>
                     <p className="text-2xl font-bold text-green-600">{cityData.material_percent}%</p>
                   </div>
@@ -88,8 +98,8 @@ export default async function CityConstructionCostPage({ params }: { params: Pro
                   In {cityData.city}, material costs account for approximately {cityData.material_percent}% of the total budget, driven by prices of cement, steel, and sand. Labour charges make up the remaining {cityData.labor_percent}%.
                 </p>
                 <ul>
-                  <li><strong>Standard Quality:</strong> ₹{cityData.cost_low} - ₹{cityData.avg_cost} / sq ft</li>
-                  <li><strong>Premium Quality:</strong> ₹{cityData.avg_cost} - ₹{cityData.cost_high} / sq ft</li>
+                  <li><strong>Standard Quality:</strong> ₹{cityData.cost_low} - ₹{cityData.cost_avg} / sq ft</li>
+                  <li><strong>Premium Quality:</strong> ₹{cityData.cost_avg} - ₹{cityData.cost_high} / sq ft</li>
                 </ul>
 
                 <h3>Local Factors</h3>
@@ -99,12 +109,12 @@ export default async function CityConstructionCostPage({ params }: { params: Pro
               </div>
             </div>
 
-            <div className="bg-card rounded-xl shadow-sm border border-border p-6 md:p-8">
+            <div className="bg-card rounded-none shadow-none border border-border p-6 md:p-8">
               <h2 className="text-2xl font-heading font-bold text-foreground mb-6">Calculate Your Project Cost</h2>
               <ConstructionCostCalculator selectedCity={cityData.city} />
             </div>
 
-             <div className="bg-blue-50/50 border border-blue-100 rounded-xl p-6">
+             <div className="bg-blue-50/50 border border-blue-100 rounded-none p-6">
                 <h3 className="text-lg font-bold text-blue-900 mb-2 flex items-center gap-2">
                   <Info className="h-5 w-5" />
                   Did you know?
@@ -117,7 +127,9 @@ export default async function CityConstructionCostPage({ params }: { params: Pro
 
           {/* Sidebar */}
           <div className="space-y-6">
-            <div className="bg-card rounded-xl p-6 shadow-sm border border-border">
+            <LeadCaptureForm />
+
+            <div className="bg-card rounded-none p-6 shadow-none border border-border">
               <h3 className="font-semibold text-foreground mb-4 flex items-center gap-2 font-heading">
                 <TrendingUp className="h-5 w-5 text-primary" />
                 Market Trends
@@ -137,7 +149,7 @@ export default async function CityConstructionCostPage({ params }: { params: Pro
               </div>
             </div>
             
-             <div className="bg-card rounded-xl p-6 shadow-sm border border-border">
+             <div className="bg-card rounded-none p-6 shadow-none border border-border">
               <h3 className="font-semibold text-foreground mb-4 font-heading">Related Tools</h3>
               <ul className="space-y-3">
                  <li>

@@ -1,43 +1,70 @@
 "use client";
 
-import React, { useState, useEffect } from 'react';
-import { FileText, Home, Users, Calculator, Info, CheckCircle, MapPin } from 'lucide-react';
-import stampDutyData from '../data/stampDutyData.json';
+import React, { useState, useEffect, useRef } from 'react';
+import { FileText, Users, Calculator, Info, CheckCircle, MapPin } from 'lucide-react';
+import { calculateStampDuty } from '../lib/calculators/stampDuty';
 import { CalculatorShell, CalculatorInputs, CalculatorResults } from './calculator/CalculatorShell';
-import { ResultCard } from './calculator/ResultCard';
 import { Input } from './ui/Input';
 import { Select } from './ui/Select';
+import { useSession } from '@/components/SessionProvider';
+import RecommendationWidget from './RecommendationWidget';
 
 interface StampDutyCalculatorProps {
   selectedState?: string;
 }
 
 const StampDutyCalculator: React.FC<StampDutyCalculatorProps> = ({ selectedState }) => {
+  const { sessionId } = useSession();
   const [state, setState] = useState(selectedState || '');
   const [propertyValue, setPropertyValue] = useState('');
-  const [gender, setGender] = useState('male');
+  const [gender, setGender] = useState<'male' | 'female' | 'joint'>('male');
   const [stampDuty, setStampDuty] = useState(0);
   const [registrationFee, setRegistrationFee] = useState(0);
   const [totalCost, setTotalCost] = useState(0);
 
-  const states = stampDutyData.states;
+  const [states, setStates] = useState<any[]>([]);
+  const [isLoading, setIsLoading] = useState(true);
+  const logTimeoutRef = useRef<NodeJS.Timeout | null>(null);
+
+  useEffect(() => {
+    const fetchStates = async () => {
+      try {
+        const res = await fetch('/api/stamp-duty', { next: { revalidate: 300 } } as any);
+        if (res.ok) {
+          const data = await res.json();
+          setStates(data.states || []);
+        }
+      } catch (error) {
+        console.error("Failed to fetch stamp duty data", error);
+      } finally {
+        setIsLoading(false);
+      }
+    };
+    fetchStates();
+  }, []);
+
   const selectedStateData = states.find(s => s.state === state);
 
   useEffect(() => {
     if (state && propertyValue && selectedStateData) {
       const value = parseFloat(propertyValue);
       if (!isNaN(value) && value > 0) {
-        // Calculate stamp duty
-        const stampDutyRate = (gender === 'female' || gender === 'joint') ? selectedStateData.stampDutyFemale : selectedStateData.stampDutyMale;
-        const stampDutyAmount = (value * stampDutyRate) / 100;
+        const result = calculateStampDuty(
+          value,
+          gender,
+          selectedStateData.stampDutyMale,
+          selectedStateData.stampDutyFemale,
+          selectedStateData.registrationFee,
+          selectedStateData.registrationFeeCap
+        );
 
-        // Calculate registration fee
-        const regFeeAmount = (value * selectedStateData.registrationFee) / 100;
-        const cappedRegFee = Math.min(regFeeAmount, selectedStateData.registrationFeeCap);
-
-        setStampDuty(Math.round(stampDutyAmount));
-        setRegistrationFee(Math.round(cappedRegFee));
-        setTotalCost(Math.round(stampDutyAmount + cappedRegFee));
+        setStampDuty(result.stampDuty);
+        setRegistrationFee(result.registrationFee);
+        setTotalCost(result.totalCost);
+      } else {
+        setStampDuty(0);
+        setRegistrationFee(0);
+        setTotalCost(0);
       }
     } else {
       setStampDuty(0);
@@ -45,6 +72,32 @@ const StampDutyCalculator: React.FC<StampDutyCalculatorProps> = ({ selectedState
       setTotalCost(0);
     }
   }, [state, propertyValue, gender, selectedStateData]);
+
+  useEffect(() => {
+    if (totalCost > 0 && sessionId) {
+      if (logTimeoutRef.current) clearTimeout(logTimeoutRef.current);
+      logTimeoutRef.current = setTimeout(() => {
+        fetch('/api/log/calculation', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            session_id: sessionId,
+            type: 'stamp_duty',
+            input_json: { state, propertyValue, gender },
+            result_json: { stampDuty, registrationFee, totalCost }
+          })
+        }).catch(err => console.error('Silent log error', err));
+
+        // Intelligence Layer: Track calculator usage
+        import('@/lib/intelligence').then(({ trackFunnelStep }) => {
+          trackFunnelStep(sessionId, 'calculator_used', { type: 'stamp_duty' });
+        });
+      }, 1000);
+    }
+    return () => {
+      if (logTimeoutRef.current) clearTimeout(logTimeoutRef.current);
+    };
+  }, [totalCost, sessionId, state, propertyValue, gender, stampDuty, registrationFee]);
 
   return (
     <CalculatorShell
@@ -57,8 +110,9 @@ const StampDutyCalculator: React.FC<StampDutyCalculatorProps> = ({ selectedState
           label="Select State"
           value={state}
           onChange={(e) => setState(e.target.value)}
+          disabled={isLoading}
           options={[
-            { value: "", label: "Choose a state" },
+            { value: "", label: isLoading ? "Loading states..." : "Choose a state" },
             ...states.map(s => ({ value: s.state, label: s.state }))
           ]}
           icon={<MapPin className="h-5 w-5" />}
@@ -77,7 +131,7 @@ const StampDutyCalculator: React.FC<StampDutyCalculatorProps> = ({ selectedState
         <Select
           label="Owner's Gender"
           value={gender}
-          onChange={(e) => setGender(e.target.value)}
+          onChange={(e) => setGender(e.target.value as 'male' | 'female' | 'joint')}
           options={[
             { value: "male", label: "Male" },
             { value: "female", label: "Female (Often lower rates)" },
@@ -87,34 +141,38 @@ const StampDutyCalculator: React.FC<StampDutyCalculatorProps> = ({ selectedState
         />
 
         {selectedStateData && (
-          <div className="bg-secondary/20 rounded-xl p-6 border border-border mt-6">
+          <div className="bg-secondary/20 rounded-none p-6 border border-border mt-6">
             <h3 className="font-heading font-bold text-foreground mb-4 flex items-center gap-2">
               <Info className="h-4 w-4 text-primary" />
               Current Rates in {state}
             </h3>
             <div className="space-y-4">
               <div className="grid grid-cols-2 gap-4">
-                <div className={`p-3 rounded-lg border ${gender === 'male' ? 'bg-card border-primary/20 shadow-sm' : 'bg-secondary/50 border-transparent opacity-60'}`}>
+                <div className={`p-3 rounded-none border ${gender === 'male' ? 'bg-card border-primary/20 shadow-none' : 'bg-secondary/50 border-transparent opacity-60'}`}>
                   <div className="text-xs text-muted-foreground uppercase font-semibold mb-1">Male Rate</div>
                   <div className="text-xl font-bold text-foreground">{selectedStateData.stampDutyMale}%</div>
                 </div>
-                <div className={`p-3 rounded-lg border ${(gender === 'female' || gender === 'joint') ? 'bg-card border-primary/20 shadow-sm' : 'bg-secondary/50 border-transparent opacity-60'}`}>
+                <div className={`p-3 rounded-none border ${(gender === 'female' || gender === 'joint') ? 'bg-card border-primary/20 shadow-none' : 'bg-secondary/50 border-transparent opacity-60'}`}>
                   <div className="text-xs text-muted-foreground uppercase font-semibold mb-1">Female / Joint Rate</div>
                   <div className="text-xl font-bold text-foreground">{selectedStateData.stampDutyFemale}%</div>
                 </div>
               </div>
               
-              <div className="bg-card p-3 rounded-lg border border-border">
+              <div className="bg-card p-3 rounded-none border border-border">
                 <div className="flex justify-between items-center mb-1">
                   <span className="text-sm font-medium text-foreground">Registration Fee</span>
                   <span className="font-bold text-foreground">{selectedStateData.registrationFee}%</span>
                 </div>
-                <p className="text-xs text-muted-foreground">Max Cap: ₹{selectedStateData.registrationFeeCap.toLocaleString()}</p>
+                <p className="text-xs text-muted-foreground">
+                  {selectedStateData.registrationFeeCap != null
+                    ? `Max Cap: ₹${selectedStateData.registrationFeeCap.toLocaleString()}`
+                    : 'No maximum cap'}
+                </p>
               </div>
 
               <div className="flex items-start gap-2 text-xs text-muted-foreground mt-2">
                 <CheckCircle className="h-3 w-3 text-primary mt-0.5" />
-                <p>Rates updated for current financial year</p>
+                <p>Rates updated: {selectedStateData.last_updated ? new Date(selectedStateData.last_updated).toLocaleDateString('en-US', { month: 'short', year: 'numeric' }) : 'Current FY'}</p>
               </div>
               {state === 'Odisha' && (
                 <div className="flex items-start gap-2 text-xs text-muted-foreground mt-1">
@@ -130,8 +188,8 @@ const StampDutyCalculator: React.FC<StampDutyCalculatorProps> = ({ selectedState
       <CalculatorResults>
         {totalCost > 0 ? (
           <div className="space-y-6">
-            <div className="bg-primary text-primary-foreground rounded-xl p-8 shadow-md relative overflow-hidden">
-               <div className="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full blur-3xl -mr-16 -mt-16 pointer-events-none"></div>
+            <div className="bg-primary text-primary-foreground rounded-none p-8 shadow-none relative overflow-hidden">
+               <div className="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-none blur-3xl -mr-16 -mt-16 pointer-events-none"></div>
                
                <h3 className="text-lg font-medium text-primary-foreground/70 mb-6 relative z-10">Total Government Charges</h3>
                
@@ -148,8 +206,8 @@ const StampDutyCalculator: React.FC<StampDutyCalculatorProps> = ({ selectedState
                        <span className="text-primary-foreground/70">Stamp Duty</span>
                        <span className="font-bold">₹{stampDuty.toLocaleString()}</span>
                      </div>
-                     <div className="w-full bg-primary-foreground/20 rounded-full h-1.5">
-                       <div className="bg-white h-full rounded-full" style={{ width: `${(stampDuty / totalCost) * 100}%` }}></div>
+                     <div className="w-full bg-primary-foreground/20 rounded-none h-1.5">
+                       <div className="bg-white h-full rounded-none" style={{ width: `${(stampDuty / totalCost) * 100}%` }}></div>
                      </div>
                    </div>
                    
@@ -158,15 +216,15 @@ const StampDutyCalculator: React.FC<StampDutyCalculatorProps> = ({ selectedState
                        <span className="text-primary-foreground/70">Registration</span>
                        <span className="font-bold">₹{registrationFee.toLocaleString()}</span>
                      </div>
-                     <div className="w-full bg-primary-foreground/20 rounded-full h-1.5">
-                       <div className="bg-accent h-full rounded-full" style={{ width: `${(registrationFee / totalCost) * 100}%` }}></div>
+                     <div className="w-full bg-primary-foreground/20 rounded-none h-1.5">
+                       <div className="bg-accent h-full rounded-none" style={{ width: `${(registrationFee / totalCost) * 100}%` }}></div>
                      </div>
                    </div>
                  </div>
                </div>
             </div>
 
-            <div className="bg-card border border-border rounded-xl p-6 shadow-sm">
+            <div className="bg-card border border-border rounded-none p-6 shadow-none">
               <h4 className="font-heading font-bold text-foreground mb-4">Detailed Breakdown</h4>
               <div className="space-y-3 text-sm">
                 <div className="flex justify-between py-2 border-b border-border">
@@ -188,7 +246,7 @@ const StampDutyCalculator: React.FC<StampDutyCalculatorProps> = ({ selectedState
               </div>
             </div>
 
-            <div className="p-4 bg-accent/10 border border-accent/20 rounded-lg flex gap-3">
+            <div className="p-4 bg-accent/10 border border-accent/20 rounded-none flex gap-3">
               <Info className="h-5 w-5 text-accent shrink-0" />
               <p className="text-sm text-foreground/80">
                 <strong>Disclaimer:</strong> Calculations are based on standard government rates. 
@@ -196,10 +254,12 @@ const StampDutyCalculator: React.FC<StampDutyCalculatorProps> = ({ selectedState
                 Consult a legal expert for the final challan amount.
               </p>
             </div>
+
+            <RecommendationWidget />
           </div>
         ) : (
-          <div className="h-full flex flex-col items-center justify-center text-center p-12 bg-secondary/20 rounded-xl border border-dashed border-border">
-            <div className="bg-background p-4 rounded-full mb-4 shadow-sm">
+          <div className="h-full flex flex-col items-center justify-center text-center p-12 bg-secondary/20 rounded-none border border-dashed border-border">
+            <div className="bg-background p-4 rounded-none mb-4 shadow-none">
               <FileText className="h-8 w-8 text-muted-foreground" />
             </div>
             <h3 className="text-lg font-bold text-foreground mb-2">Calculate Charges</h3>

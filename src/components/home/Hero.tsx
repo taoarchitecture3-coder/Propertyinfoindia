@@ -1,21 +1,17 @@
 "use client";
 
-import { Search, CheckCircle, ArrowRight, FileText, Calculator, FileCheck } from "lucide-react";
+import { Search, ArrowRight } from "lucide-react";
 import Link from "next/link";
 import { useState, useEffect, useRef } from "react";
 import { useRouter } from "next/navigation";
 
 const SEARCH_ITEMS = [
-  { title: "Construction Cost Calculator", url: "/tools/construction-cost-calculator", category: "Calculator", icon: Calculator },
-  { title: "Construction Material Calculator", url: "/tools/construction-material-calculator", category: "Calculator", icon: Calculator },
-  { title: "Home Loan EMI Calculator", url: "/tools/home-loan-emi-calculator", category: "Calculator", icon: Calculator },
-  { title: "Land Area Converter", url: "/tools/land-area-converter", category: "Calculator", icon: Calculator },
-  { title: "Loan Eligibility Calculator", url: "/tools/loan-eligibility-calculator", category: "Calculator", icon: Calculator },
-  { title: "Stamp Duty Calculator", url: "/tools/stamp-duty-calculator", category: "Calculator", icon: Calculator },
-  { title: "Construction Cost Guide", url: "/property-guides/construction-cost", category: "Guide", icon: FileText },
-  { title: "Stamp Duty Explained", url: "/property-guides/stamp-duty-explained", category: "Guide", icon: FileText },
-  { title: "Property Sale Agreement Template", url: "/legal-templates/property-sale-agreement-template", category: "Template", icon: FileCheck },
-  { title: "Rental Agreement Template", url: "/legal-templates/rental-agreement-template", category: "Template", icon: FileCheck },
+  { title: "Construction Cost Calculator", url: "/tools/construction-cost-calculator", category: "Calculator" },
+  { title: "Stamp Duty Calculator", url: "/tools/stamp-duty-calculator", category: "Calculator" },
+  { title: "Home Loan EMI Calculator", url: "/tools/home-loan-emi-calculator", category: "Calculator" },
+  { title: "Land Area Converter", url: "/tools/land-area-converter", category: "Calculator" },
+  { title: "Construction Cost Guide", url: "/property-guides/construction-cost", category: "Guide" },
+  { title: "Property Sale Agreement Template", url: "/legal-templates/property-sale-agreement-template", category: "Template" },
 ];
 
 export default function Hero() {
@@ -57,38 +53,30 @@ export default function Hero() {
   };
 
   return (
-    <section className="relative pt-24 pb-32 overflow-visible bg-background">
-      {/* Subtle Grid Background */}
-      <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]"></div>
-      <div className="absolute inset-0 bg-gradient-to-b from-background via-transparent to-background"></div>
-
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="flex flex-col lg:flex-row gap-12 items-center">
+    <section className="relative pt-20 pb-20 border-b border-border bg-background">
+      <div className="max-w-[1200px] mx-auto px-5 sm:px-[5vw] lg:px-[72px]">
+        <div className="flex flex-col lg:flex-row gap-0 border border-border">
           
           {/* Left Content */}
-          <div className="flex-1 text-center lg:text-left">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary text-secondary-foreground text-sm font-medium mb-8 border border-border">
-              <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-accent"></span>
-              </span>
-              Updated for {new Date().getFullYear()} Market Rates
+          <div className="flex-1 p-8 md:p-12 border-b lg:border-b-0 lg:border-r border-border">
+            <div className="flex items-center gap-2 mb-8">
+              <span className="w-2.5 h-2.5 bg-accent block"></span>
+              <span className="text-[13px] uppercase tracking-[0.06em] font-semibold text-foreground">Updated for {new Date().getFullYear()} Market Rates</span>
             </div>
             
-            <h1 className="text-5xl md:text-7xl font-heading font-bold text-foreground mb-6 leading-[1.1]">
-              Smart Decisions for <br/>
-              <span className="text-accent italic">Indian Real Estate</span>
+            <h1 className="text-[40px] md:text-[60px] font-heading font-extrabold text-foreground mb-6 leading-[1.05] tracking-tight">
+              50 Cities Priced.<br/>
+              Zero Guesswork.
             </h1>
             
-            <p className="text-xl text-muted-foreground mb-10 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-light">
-              Navigate property investment with confidence. Accurate construction estimates, stamp duty calculators, and legal guides tailored for you.
+            <p className="text-[17px] text-muted-foreground mb-10 max-w-xl leading-relaxed">
+              Direct, accurate construction costs, stamp duty rates, and legal templates for the Indian real estate market.
             </p>
 
             {/* Search Bar Functional */}
-            <div ref={searchRef} className="max-w-xl mx-auto lg:mx-0 mb-12 relative group z-50">
-              <div className="absolute -inset-1 bg-gradient-to-r from-primary/20 to-accent/20 rounded-xl blur opacity-20 group-hover:opacity-40 transition duration-500"></div>
-              <div className="relative flex items-center bg-white rounded-lg shadow-sm border border-input p-1.5 focus-within:ring-2 focus-within:ring-primary/20 transition-all">
-                <div className="pl-3 text-muted-foreground">
+            <div ref={searchRef} className="max-w-xl mb-12 relative z-50">
+              <div className="relative flex items-center bg-white border-2 border-border focus-within:border-primary transition-all">
+                <div className="pl-4 text-muted-foreground">
                   <Search className="h-5 w-5" />
                 </div>
                 <input 
@@ -98,11 +86,11 @@ export default function Hero() {
                   onFocus={() => setIsFocused(true)}
                   onKeyDown={handleKeyDown}
                   placeholder="Calculate construction cost, stamp duty..." 
-                  className="w-full p-3 bg-transparent outline-none text-foreground placeholder:text-muted-foreground/70 font-medium"
+                  className="w-full p-4 bg-transparent outline-none text-foreground placeholder:text-muted-foreground text-[15px] font-medium rounded-none"
                 />
                 <button 
                   onClick={() => results.length > 0 && router.push(results[0].url)}
-                  className="bg-primary hover:bg-primary/90 text-primary-foreground px-6 py-3 rounded-md font-medium transition-colors cursor-pointer active:scale-[0.98]"
+                  className="bg-primary hover:bg-primary/90 text-white px-8 py-4 font-bold transition-colors cursor-pointer rounded-none border-l-2 border-border"
                 >
                   Search
                 </button>
@@ -110,83 +98,61 @@ export default function Hero() {
 
               {/* Search Results Dropdown */}
               {isFocused && query.length > 0 && (
-                <div className="absolute top-full left-0 right-0 mt-2 bg-white rounded-xl shadow-xl border border-border overflow-hidden max-h-80 overflow-y-auto z-50 animate-in fade-in zoom-in-95 duration-200">
+                <div className="absolute top-full left-0 right-0 mt-0 bg-white border-2 border-t-0 border-border z-50 rounded-none">
                   {results.length > 0 ? (
-                    <div className="py-2">
+                    <div className="py-0">
                       {results.map((item, index) => (
                         <Link 
                           key={index} 
                           href={item.url}
-                          className="flex items-center gap-3 px-4 py-3 hover:bg-muted/50 transition-colors group"
+                          className="flex items-center gap-3 px-4 py-3 hover:bg-black/5 transition-colors border-b border-border last:border-0"
                           onClick={() => setIsFocused(false)}
                         >
-                          <div className="p-2 bg-secondary/50 rounded-lg text-secondary-foreground group-hover:bg-primary/10 group-hover:text-primary transition-colors">
-                            <item.icon className="h-4 w-4" />
-                          </div>
                           <div>
-                            <div className="font-medium text-foreground">{item.title}</div>
-                            <div className="text-xs text-muted-foreground">{item.category}</div>
+                            <div className="text-[15px] font-bold text-foreground">{item.title}</div>
+                            <div className="text-[12px] text-muted-foreground uppercase tracking-wider">{item.category}</div>
                           </div>
                         </Link>
                       ))}
                     </div>
                   ) : (
-                    <div className="p-4 text-center text-muted-foreground">
+                    <div className="p-4 text-left text-muted-foreground text-[13px]">
                       No results found for "{query}"
                     </div>
                   )}
                 </div>
               )}
-
-              <div className="mt-4 flex flex-wrap justify-center lg:justify-start gap-4 text-sm text-muted-foreground">
-                <span className="font-medium text-foreground">Popular:</span>
-                <Link href="/tools/construction-cost-calculator" className="hover:text-accent underline decoration-dotted transition-colors">Construction Cost</Link>
-                <Link href="/tools/stamp-duty-calculator" className="hover:text-accent underline decoration-dotted transition-colors">Stamp Duty</Link>
-                <Link href="/tools/home-loan-emi-calculator" className="hover:text-accent underline decoration-dotted transition-colors">EMI</Link>
-              </div>
             </div>
 
-            <div className="flex flex-wrap justify-center lg:justify-start gap-8 text-muted-foreground">
-              <div className="flex items-center gap-2">
-                <CheckCircle className="h-5 w-5 text-secondary-foreground/70" />
-                <span>50+ Cities Covered</span>
-              </div>
-              <div className="flex items-center gap-2">
-                <CheckCircle className="h-5 w-5 text-secondary-foreground/70" />
-                <span>Updated Daily</span>
-              </div>
+            {/* Primary CTA */}
+            <div className="flex flex-col sm:flex-row items-baseline gap-6">
+              <Link
+                href="/start"
+                className="btn-primary text-[15px]"
+              >
+                Start Your Project Plan
+                <ArrowRight className="h-4 w-4" />
+              </Link>
+              <span className="text-[13px] text-muted-foreground uppercase tracking-[0.06em] font-semibold">Free • 2 min</span>
             </div>
           </div>
 
-          {/* Right Visual - Abstract Representation */}
-          <div className="flex-1 w-full max-w-lg lg:max-w-none relative hidden lg:block">
-            <div className="relative aspect-square rounded-2xl overflow-hidden bg-secondary/30 border border-border/50 p-8">
-               {/* Abstract UI Mockup to replace generic blob */}
-               <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[80%] h-[80%] bg-white rounded-xl shadow-2xl border border-border p-6 transform rotate-[-6deg] hover:rotate-0 transition-transform duration-700 ease-out">
-                  <div className="h-4 w-1/3 bg-secondary rounded mb-6"></div>
-                  <div className="space-y-3">
-                    <div className="h-2 w-full bg-secondary/50 rounded"></div>
-                    <div className="h-2 w-5/6 bg-secondary/50 rounded"></div>
-                    <div className="h-2 w-4/6 bg-secondary/50 rounded"></div>
-                  </div>
-                  <div className="mt-8 grid grid-cols-2 gap-4">
-                     <div className="h-20 bg-primary/5 rounded-lg border border-primary/10"></div>
-                     <div className="h-20 bg-accent/5 rounded-lg border border-accent/10"></div>
-                  </div>
-               </div>
-               
-               {/* Floating Badge */}
-               <div className="absolute bottom-12 right-12 bg-white p-4 rounded-lg shadow-xl border border-border max-w-[200px] animate-bounce duration-[3000ms]">
-                  <div className="flex items-center gap-3 mb-2">
-                    <div className="h-8 w-8 rounded-full bg-green-100 flex items-center justify-center text-green-600">
-                      <ArrowRight className="h-4 w-4 -rotate-45" />
-                    </div>
-                    <div>
-                      <div className="text-xs text-muted-foreground">Market Trend</div>
-                      <div className="text-sm font-bold text-green-600">+12.5%</div>
-                    </div>
-                  </div>
-               </div>
+          {/* Right Visual - Ledger List */}
+          <div className="w-full lg:w-[40%] bg-surface flex flex-col justify-center p-8 md:p-12">
+            <h3 className="text-[14px] uppercase tracking-[0.06em] font-bold mb-6 text-foreground">Top Tools</h3>
+            <div className="flex flex-col border-t border-border">
+              <Link href="/tools/construction-cost-calculator" className="ledger-row py-4 flex justify-between items-center group">
+                <span className="text-[15px] font-bold text-foreground group-hover:text-primary transition-colors">Construction Cost</span>
+                <span className="text-[13px] text-muted-foreground font-mono">01</span>
+              </Link>
+              <Link href="/tools/stamp-duty-calculator" className="ledger-row py-4 flex justify-between items-center group">
+                <span className="text-[15px] font-bold text-foreground group-hover:text-primary transition-colors">Stamp Duty</span>
+                <span className="text-[13px] text-muted-foreground font-mono">02</span>
+              </Link>
+              <Link href="/tools/home-loan-emi-calculator" className="ledger-row py-4 flex justify-between items-center group">
+                <span className="text-[15px] font-bold text-foreground group-hover:text-primary transition-colors">Home Loan EMI</span>
+                <span className="text-[13px] text-muted-foreground font-mono">03</span>
+              </Link>
             </div>
           </div>
           

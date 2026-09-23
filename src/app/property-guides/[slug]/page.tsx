@@ -3,6 +3,8 @@ import { guides } from "@/data/guidesData";
 import { processGuideContent } from "@/lib/guideUtils";
 import GuideViewer from "@/components/guides/GuideViewer";
 
+export const revalidate = 86400; // ISR cache for 24 hours
+
 export async function generateStaticParams() {
   return guides.map((guide) => ({
     slug: guide.slug,

@@ -1,20 +1,31 @@
-import constructionData from "@/data/constructionData.json";
+import { NextResponse } from "next/server";
+import { getConstructionCost } from "@/lib/data-layer";
+export const dynamic = 'force-dynamic'; // Prevent static generation error
 
 export async function GET(request: Request) {
-  const { searchParams } = new URL(request.url);
-  const city = searchParams.get("city");
+  try {
+    const { searchParams } = new URL(request.url);
+    const city = searchParams.get("city");
 
-  if (city) {
-    const cityData = constructionData.cities.find(
-      (c) => c.city.toLowerCase() === city.toLowerCase()
-    );
-    
-    if (cityData) {
-      return Response.json(cityData);
-    } else {
-      return Response.json({ error: "City not found" }, { status: 404 });
+    if (city) {
+      if (typeof city !== "string" || city.trim() === "") {
+        return NextResponse.json({ error: "Invalid city parameter" }, { status: 400 });
+      }
+
+      const data = await getConstructionCost(city);
+      
+      if (!data) {
+         return NextResponse.json({ error: "City not found" }, { status: 404 });
+      }
+      
+      return NextResponse.json(data);
     }
-  }
 
-  return Response.json(constructionData);
+    const cities = await getConstructionCost();
+
+    return NextResponse.json({ cities });
+  } catch (error) {
+    console.error("API Error (construction-cost):", error);
+    return NextResponse.json({ error: "Internal Server Error" }, { status: 500 });
+  }
 }
